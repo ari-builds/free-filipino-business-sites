@@ -174,7 +174,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       ${a.business?`<p style="margin-top:14px;font-size:15px">Building: <b>${a.business.replace(/</g,'')}</b>${a.City?' · '+a.City.replace(/</g,''):''}</p>`:''}`;
     },
     async submit(a,hp){
-      const answers={};for(const k in a)if(!['name','phone','email','business'].includes(k))answers[k]=a[k];
+      const answers={};const src=new URLSearchParams(location.search).get('src');if(src)answers['Came from']=src.slice(0,30);for(const k in a)if(!['name','phone','email','business'].includes(k))answers[k]=a[k];
       const r=await fetch('https://superagent-bd01ce0e.base44.app/functions/filipinoSignup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:a.name,business:a.business,phone:a.phone||'',email:a.email||'',answers,ref:ref(),company_fax:hp||''})});
       const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Could not send. Please email netclicksbyari@gmail.com.');
       const link=location.origin+location.pathname+'?ref='+(j.code||'');
@@ -188,5 +188,6 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 })();
 </script>
 <script src="estimator.js"></script>
+<script src="nc-track.js" data-site="kabayan-landing" defer></script>
 </body>
 </html>

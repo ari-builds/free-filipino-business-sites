@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Your website dashboard | NetClicks by Ari</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%227%22 fill=%22%23f2b705%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1917;--muted:#6b6460;--line:#ebe6dd;--bg:#f7f4ee;--card:#fff;--blue:#0038a8;--sun:#f2b705;--red:#c8102e;--green:#15803d}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.15}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:#10213f;color:#fff;padding:26px 0 70px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;opacity:.85;margin-bottom:22px}
+.top a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+header h1{font-size:clamp(28px,4vw,40px)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.pill{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.pill.y{background:var(--sun);color:#1c1917;font-weight:600}
+main{margin-top:-46px;padding-bottom:60px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 12px 30px -24px rgba(16,33,63,.4)}
+.kpi .l{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}.kpi .v{font-family:Fraunces,serif;font-size:34px;margin-top:4px}.kpi .s{font-size:13px;color:var(--muted)}
+.hero-stat{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:12px 0;background:linear-gradient(135deg,#fff,#fff8e1)}
+.hero-stat b{font-family:Fraunces,serif;font-size:46px;color:var(--blue);line-height:1}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:12px}
+.card h2{font-size:20px;margin-bottom:4px}.card .sub{font-size:14px;color:var(--muted);margin:0 0 12px}
+svg.chart{width:100%;height:220px;display:block}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--muted)}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars .row{display:grid;grid-template-columns:110px 1fr 40px;gap:10px;align-items:center;font-size:14px;padding:6px 0}
+.bars .track{height:10px;background:#f1ede6;border-radius:6px;overflow:hidden}.bars .fill{height:100%;background:var(--blue);border-radius:6px}
+.bars .n{text-align:right;font-weight:600}
+.ref .big{font-family:Fraunces,serif;font-size:40px;color:var(--green)}
+.copy{display:flex;gap:8px;margin-top:10px}.copy input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:10px;padding:10px;font:inherit;font-size:14px}
+.copy button,.btn{border:0;border-radius:10px;background:var(--blue);color:#fff;font:inherit;font-weight:600;padding:0 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.next{background:#10213f;color:#f4f6fb}.next h2{color:#fff}.next p{color:#c9d2e6;font-size:15px}
+.next ul{padding-left:18px;margin:8px 0 14px;color:#e6ebf5;font-size:15px}
+.demo{background:var(--sun);color:#1c1917;text-align:center;font-size:14px;padding:8px;font-weight:600}
+.err{max-width:520px;margin:80px auto;text-align:center}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:20px}
+.skel{height:120px;border-radius:16px;background:linear-gradient(90deg,#eee8de,#f6f2ea,#eee8de);background-size:200%;animation:sh 1.2s infinite}@keyframes sh{to{background-position:-200% 0}}
+@media(max-width:860px){.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.bars .row{grid-template-columns:90px 1fr 34px}.kpi .v{font-size:28px}.hero-stat b{font-size:38px}}
+</style>
+</head>
+<body>
+<div id="app"><header><div class="wrap"><div class="top"><span>NetClicks by Ari</span></div><h1>Loading your dashboard...</h1></div></header><main class="wrap"><div class="skel"></div></main></div>
+<script>
+(function(){
+  const q=new URLSearchParams(location.search),s=q.get('s')||'',k=q.get('k')||'';
+  const app=document.getElementById('app'),esc=v=>String(v==null?'':v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fail=m=>app.innerHTML=`<div class="err card"><h2>We couldn't open this dashboard</h2><p>${esc(m)}</p><p>Text or email Ari and she'll send you a fresh link: <a href="mailto:netclicksbyari@gmail.com">netclicksbyari@gmail.com</a></p></div>`;
+  if(!s||!k)return fail('This link is missing its key.');
+  fetch('https://superagent-bd01ce0e.base44.app/functions/clientDash',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({s,k})})
+   .then(r=>r.json()).then(d=>d.error?fail(d.error):render(d)).catch(()=>fail('The connection dropped. Try again in a minute.'));
+  function chart(days){
+    const W=700,H=220,P=28,max=Math.max(4,...days.map(x=>x.views)),amax=Math.max(2,...days.map(x=>x.actions)),bw=(W-P*2)/days.length;
+    const pts=days.map((x,i)=>[P+i*bw+bw/2,H-P-(x.views/max)*(H-P*2)]);
+    const line=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+    const area=line+` L ${pts[pts.length-1][0].toFixed(1)} ${H-P} L ${pts[0][0].toFixed(1)} ${H-P} Z`;
+    const bars=days.map((x,i)=>{const h=(x.actions/amax)*(H-P*2)*.45;return `<rect x="${(P+i*bw+bw*.25).toFixed(1)}" y="${(H-P-h).toFixed(1)}" width="${(bw*.5).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="#f2b705"><title>${x.d}: ${x.actions} actions</title></rect>`}).join('');
+    const lab=[0,14,29].map(i=>`<text x="${pts[i][0]}" y="${H-8}" font-size="11" fill="#6b6460" text-anchor="middle">${new Date(days[i].d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</text>`).join('');
+    const dots=pts.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="9" fill="transparent"><title>${days[i].d}: ${days[i].views} visits</title></circle>`).join('');
+    return `<svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Visits and actions over the last 30 days"><defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0038a8" stop-opacity=".22"/><stop offset="1" stop-color="#0038a8" stop-opacity="0"/></linearGradient></defs><line x1="${P}" x2="${W-P}" y1="${H-P}" y2="${H-P}" stroke="#ebe6dd"/>${bars}<path d="${area}" fill="url(#g)"/><path d="${line}" fill="none" stroke="#0038a8" stroke-width="2.5" vector-effect="non-scaling-stroke"/>${dots}${lab}</svg>`;
+  }
+  const barList=(arr,label)=>{if(!arr.length)return `<p class="sub">No ${label} yet. This fills in as people visit.</p>`;const m=arr[0][1];return '<div class="bars">'+arr.map(([n,v])=>`<div class="row"><span>${esc(n==='/'?'Home':n.replace(/^\//,'').replace(/[-_]/g,' '))}</span><div class="track"><div class="fill" style="width:${(v/m*100).toFixed(0)}%"></div></div><span class="n">${v}</span></div>`).join('')+'</div>'};
+  function render(d){
+    const t=d.totals,actions=t.call+t.directions+t.form+t.order+t.email,link=`https://ari-builds.github.io/free-filipino-business-sites/?ref=${encodeURIComponent(d.ref_code)}`;
+    const earned=d.referrals.paying*100,isFree=/free|demo/i.test(d.plan||'');
+    document.title=d.business+' | Website dashboard';
+    app.innerHTML=`${d.status==='demo'?'<div class="demo">Sample dashboard with example numbers. Your real one looks just like this.</div>':''}
+    <header><div class="wrap"><div class="top"><span>NetClicks by Ari</span>${d.site_url?`<a href="${esc(d.site_url)}" target="_blank" rel="noopener">View your site ↗</a>`:''}</div>
+      <h1>${esc(d.business)}</h1><div class="meta">${d.city?`<span class="pill">${esc(d.city)}</span>`:''}<span class="pill">Last 30 days</span><span class="pill y">${esc(d.plan==='demo'?'Free site':d.plan||'Free site')}</span></div></div></header>
+    <main class="wrap">
+      <div class="kpis">
+        <div class="card kpi"><div class="l">👀 Visitors</div><div class="v">${t.view}</div><div class="s">${d.phone_share}% on a phone</div></div>
+        <div class="card kpi"><div class="l">📞 Calls</div><div class="v">${t.call}</div><div class="s">tapped your number</div></div>
+        <div class="card kpi"><div class="l">📍 Directions</div><div class="v">${t.directions}</div><div class="s">asked for directions</div></div>
+        <div class="card kpi"><div class="l">🛍️ Orders and forms</div><div class="v">${t.order+t.form}</div><div class="s">started an order or sent a message</div></div>
+      </div>
+      <div class="card hero-stat"><div><h2>People who reached out</h2><p class="sub" style="margin:4px 0 0">Calls, directions, orders, messages and emails from your site.</p></div><b>${actions}</b></div>
+      <div class="grid">
+        <div class="card"><h2>Visits and actions</h2><p class="sub">Each day for the last 30 days.</p>${chart(d.byDay)}<div class="legend"><span><i style="background:#0038a8"></i>Visits</span><span><i style="background:#f2b705"></i>Calls, directions, orders</span></div></div>
+        <div class="card"><h2>How people find you</h2><p class="sub">Where visitors came from.</p>${barList(d.sources,'visits')}</div>
+      </div>
+      <div class="grid">
+        <div class="card"><h2>Most visited pages</h2><p class="sub">What people look at most.</p>${barList(d.pages,'page views')}</div>
+        <div class="card ref"><h2>Your referrals</h2><p class="sub">$100 for every business you send that becomes a paying client.</p>
+          <div style="display:flex;gap:24px"><div><div class="big">${d.referrals.signups}</div><div class="sub">signed up</div></div><div><div class="big">$${earned}</div><div class="sub">earned</div></div></div>
+          ${d.ref_code?`<div class="copy"><input readonly value="${esc(link)}" aria-label="Your referral link"><button type="button" id="cp">Copy</button></div>`:''}</div>
+      </div>
+      ${isFree?`<div class="card next" style="margin-top:12px"><h2>Want more people finding you?</h2><p>Your site is live and working. The next step is showing up when people nearby search.</p><ul><li>Show up on Google Maps for searches like "Filipino bakery near me"</li><li>Get recommended when people ask ChatGPT or Google AI</li><li>Text your customers for reviews after each sale</li></ul><a class="btn" style="background:#f2b705;color:#1c1917" href="mailto:netclicksbyari@gmail.com?subject=More%20customers%20for%20${encodeURIComponent(d.business)}">Ask Ari about it</a></div>`:''}
+    </main><footer>Built and tracked by NetClicks by Ari · We count visits without cookies and never collect your customers' personal info.</footer>`;
+    const cp=document.getElementById('cp');if(cp)cp.onclick=()=>{navigator.clipboard.writeText(link);cp.textContent='Copied'};
+  }
+})();
+</script>
+</body>
+</html>

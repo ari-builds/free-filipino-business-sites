@@ -1,0 +1,221 @@
+{
+  "claritas": {
+    "index.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/claritas/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":335,\"height\":36},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/claritas/img/p5.jpg"
+      ]
+    },
+    "menu.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":335,\"height\":36},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/claritas/img/p6.jpg, file:///tmp/ffbs/demo/claritas/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":335,\"height\":36},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "catering.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":335,\"height\":36},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":335,\"height\":36},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  },
+  "dnew-aristocrat": {
+    "index.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/dnew-aristocrat/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/dnew-aristocrat/img/p5.jpg"
+      ]
+    },
+    "menu.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/dnew-aristocrat/img/p6.jpg, file:///tmp/ffbs/demo/dnew-aristocrat/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "catering.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  },
+  "barrio-fiesta": {
+    "index.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/barrio-fiesta/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Kamayan\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/barrio-fiesta/img/p5.jpg"
+      ]
+    },
+    "menu.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Kamayan\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/barrio-fiesta/img/p6.jpg, file:///tmp/ffbs/demo/barrio-fiesta/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Kamayan\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "catering.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Kamayan\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Kamayan\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  },
+  "noypi-grocery": {
+    "index.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/noypi-grocery/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Shop\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Order Online\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/noypi-grocery/img/p5.jpg"
+      ]
+    },
+    "shop.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Shop\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Order Online\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "order.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Shop\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Order Online\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/noypi-grocery/img/p4.jpg, file:///tmp/ffbs/demo/noypi-grocery/img/p5.jpg, file:///tmp/ffbs/demo/noypi-grocery/img/p6.jpg, file:///tmp/ffbs/demo/noypi-grocery/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Shop\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Order Online\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Shop\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Order Online\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  },
+  "pilipino-grill": {
+    "index.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/pilipino-grill/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/pilipino-grill/img/p5.jpg"
+      ]
+    },
+    "menu.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/pilipino-grill/img/p4.jpg, file:///tmp/ffbs/demo/pilipino-grill/img/p5.jpg, file:///tmp/ffbs/demo/pilipino-grill/img/p6.jpg, file:///tmp/ffbs/demo/pilipino-grill/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "catering.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Menu\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Catering\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  },
+  "fbf-long-beach": {
+    "index.html": {
+      "mobile": [
+        "Horizontal overflow detected",
+        "Broken images: file:///tmp/ffbs/demo/fbf-long-beach/img/p5.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Services\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Give\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/fbf-long-beach/img/p5.jpg"
+      ]
+    },
+    "services.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Services\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Give\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "about.html": {
+      "mobile": [
+        "Broken images: file:///tmp/ffbs/demo/fbf-long-beach/img/p0.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p1.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p2.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p3.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p4.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p5.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p6.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p7.jpg",
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Services\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Give\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": [
+        "Broken images: file:///tmp/ffbs/demo/fbf-long-beach/img/p0.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p1.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p2.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p3.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p4.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p5.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p6.jpg, file:///tmp/ffbs/demo/fbf-long-beach/img/p7.jpg"
+      ]
+    },
+    "visit.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Services\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Give\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    },
+    "give.html": {
+      "mobile": [
+        "Tiny tap targets: [{\"tag\":\"A\",\"text\":\"NetClicks by Ari\",\"width\":95,\"height\":15},{\"tag\":\"A\",\"text\":\"Services\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"About\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Visit\",\"width\":0,\"height\":0},{\"tag\":\"A\",\"text\":\"Give\",\"width\":0,\"height\":0}]"
+      ],
+      "desktop": []
+    }
+  }
+}

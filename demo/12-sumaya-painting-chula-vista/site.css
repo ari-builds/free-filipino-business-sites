@@ -108,3 +108,11 @@ body{padding-bottom:56px}}
 @media(max-width:900px){.menu,.locs{grid-template-columns:1fr}}
 
 .review-card{color:var(--ink)}
+/* chunk6 mobile fixes */
+html,body{overflow-x:hidden}
+.logo span{overflow-wrap:anywhere}
+.proof-strip .wrap{grid-template-columns:1fr 1fr}
+.proof__item{min-width:0}
+.proof__item b{font-size:24px;overflow-wrap:anywhere}
+.hero__bg{animation:none}
+.marquee{overflow:hidden}

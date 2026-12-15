@@ -17,11 +17,14 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:5;background:rgba(251,248,243,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .logo{font-weight:600;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
 .logo svg{width:22px;height:22px}
 .cta{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
 .cta.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.lang-toggle{display:flex;align-items:center;gap:6px;padding:6px 10px;border:1.5px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:14px;font-weight:500;min-height:40px}
+.lang-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.lang-toggle[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .hero{padding:72px 0 56px;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:14px}
@@ -75,6 +78,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <body>
 <header><div class="wrap">
   <a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f2b705"/><g stroke="#f2b705" stroke-width="2" stroke-linecap="round"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg>NetClicks by Ari</a>
+  <button class="lang-toggle" id="langToggle" aria-pressed="false" aria-label="Switch to Tagalog">EN</button>
   <a class="cta" href="#start">Get my free site</a>
 </div></header>
 
@@ -121,6 +125,16 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </div>
 </div></section>
 
+<section class="no-fees"><div class="wrap">
+  <h2 class="rise">No hidden fees, ever</h2>
+  <p class="sub rise">The site is free. The only possible cost is a domain if you want your own, about $12 a year. Never required.</p>
+  <div class="grid3">
+    <div class="tile rise"><h3>Build and host</h3><p>$0. We design, build, and host your site. No monthly charge, no setup fee, no trial that expires.</p></div>
+    <div class="tile rise"><h3>Your domain (optional)</h3><p>About $12 a year, paid to the domain company in your name. You own it. We walk you through buying it.</p></div>
+    <div class="tile rise"><h3>Paid upgrades (optional)</h3><p>Local SEO, AI search visibility, review requests. Only if you ask. No pressure, no auto-enroll.</p></div>
+  </div>
+</div></section>
+
 <section id="start"><div class="wrap">
   <h2 class="rise">Get your free site</h2>
   <p class="sub rise">One question at a time. Ari reads every one personally.</p>
@@ -136,13 +150,14 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="questions"><div class="wrap">
   <h2 class="rise">Questions</h2>
   <details class="rise"><summary>Why is it free?</summary><p>Most small businesses never get found online, and a website is the first step. If you later want help getting more customers, we offer that as a paid add-on. If you don't, you keep the free site anyway.</p></details>
   <details class="rise"><summary>Do I need a website already?</summary><p>No. If you have one that's broken, slow or looks old, we can rebuild it for free too.</p></details>
   <details class="rise"><summary>What do I actually pay?</summary><p>Only your domain, about $12 a year, paid to the domain company in your own name. That's it unless you ask for more.</p></details>
   <details class="rise"><summary>Who owns the site?</summary><p>You do. If you ever want to move it, we hand it over.</p></details>
   <details class="rise"><summary>Do you work in Canada?</summary><p>Yes. US and Canada.</p></details>
+  <details class="rise"><summary>What if I'm busy or away at college?</summary><p>You own your site and files. Hosting stays free. If you ever want to move it or take over, we hand over everything — no strings.</p></details>
 </div></section>
 
 <section id="demos"><div class="wrap">
@@ -247,34 +262,494 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   const ref=()=>localStorage.getItem('kb_ref')||'';
   const pages={'Restaurant or kitchen':['Menu','Order or call','Catering'],'Bakery or desserts':['Menu','Pre-orders','Catering'],'Store or grocery':['What we carry','Hours and directions','Specials'],'Salon or beauty':['Services and prices','Book a visit','Gallery'],'Contractor or trades':['Services','Past work','Free quote'],'Health or care':['Services','Insurance and visits','Book'],'Real estate or finance':['About you','Listings or services','Contact'],'Something else':['Services','About','Contact']};
   const icons={'Restaurant or kitchen':'🍲','Bakery or desserts':'🥐','Store or grocery':'🛒','Salon or beauty':'💇','Contractor or trades':'🔨','Health or care':'🩺','Real estate or finance':'🏠','Something else':'✨'};
-  window.NC_ESTIMATORS={kabayan:{
-    submitLabel:'Send it to Ari',
-    steps:[
-      {key:'Business type',type:'choice',q:'What kind of business is it?',options:Object.keys(pages).map(k=>({label:k,icon:icons[k]}))},
-      {key:'Website now',type:'choice',q:'Do you have a website now?',options:[{label:'No website yet'},{label:'Yes, but it needs work'},{label:'Only Facebook or Instagram'},{label:'Not sure'}]},
-      {key:'Customers from',type:'multi',q:'Where do customers find you today?',help:'Pick all that fit.',options:[{label:'Word of mouth'},{label:'Facebook groups'},{label:'Google Maps'},{label:'Walk-ins'},{label:'Church or community'},{label:'Not sure'}]},
-      {key:'Want',type:'multi',q:'What would help most?',help:'Pick all that fit.',options:[{label:'Just a good website'},{label:'Show up on Google Maps'},{label:'More reviews'},{label:'Online orders or bookings'},{label:'Show up in AI answers'}]},
-      {key:'_biz',type:'text',q:'Tell us about the business',fields:[{key:'business',label:'Business name',ac:'organization'},{key:'City',label:'City and state or province',ac:'address-level2'},{key:'Current website',label:'Current website or Facebook page',optional:true,ac:'url'}]},
-      {key:'_you',type:'text',q:'How do we reach you?',help:'We only use this to talk about your site.',fields:[{key:'name',label:'Your name',ac:'name'},{key:'phone',label:'Phone',type:'tel',ac:'tel',optional:true},{key:'email',label:'Email',type:'email',ac:'email',optional:true}],validate:a=>(a.phone||'').trim()||(a.email||'').trim()}
-    ],
-    panel(a){
-      const t=a['Business type'];const p=['Home'].concat(pages[t]||['Services','About']).concat(['Contact']);
-      const extras=(a['Want']||[]).filter(x=>x!=='Just a good website');
-      return `<h4>Your free site</h4><ul class="panel-list">${p.map(x=>`<li><span>${x} page</span><span>Free</span></li>`).join('')}<li><span>Phone-friendly, tap to call</span><span>Free</span></li><li><span>Your domain</span><span>~$12/yr</span></li></ul>
-      <div style="font-size:13px;opacity:.75">You pay</div><div class="panel-total">$0 to build</div>
-      ${extras.length?`<p style="font-size:14px;opacity:.85;margin-top:14px">You also want: ${extras.join(', ')}. Ari will tell you what that takes, no pressure.</p>`:''}
-      ${a.business?`<p style="margin-top:14px;font-size:15px">Building: <b>${a.business.replace(/</g,'')}</b>${a.City?' · '+a.City.replace(/</g,''):''}</p>`:''}`;
+
+  // Translation data
+  const translations = {
+    en: {
+      // Header
+      getSite: 'Get my free site',
+      // Hero
+      eyebrow: 'For Filipino-owned businesses in the US and Canada',
+      heroTitle: 'A real website for your business. <em>Built free.</em>',
+      heroLead: 'Your bakery, store, salon, kitchen or contracting crew deserves to show up when people search. We build the site for free. You only pay for your own domain, about $12 a year.',
+      howItWorks: 'How it works',
+      factsBuild: 'to build',
+      factsDomain: 'your domain',
+      factsOwn: 'You own it',
+      factsNoContract: 'no contract',
+      // How it works
+      howTitle: 'How it works',
+      howSub: 'Three steps. Most sites go live within a week.',
+      step1Title: 'Tell us about your business',
+      step1Desc: 'Answer a few quick questions below. Takes about two minutes.',
+      step2Title: 'We build it',
+      step2Desc: 'A clean, fast site that works on phones, with your hours, menu or services, photos and a tap-to-call button.',
+      step3Title: 'You go live',
+      step3Desc: 'You buy your domain (we walk you through it). The site is yours. No monthly fee to keep it.',
+      // What's free
+      freeTitle: "What's free, and what's not",
+      freeSub: 'No surprises. Here is exactly what you get.',
+      freeFree: 'Free',
+      freeFreeItems: [
+        'Your website, designed and built',
+        'Works great on phones',
+        'Tap to call, directions and hours',
+        'Your menu, products or services',
+        'Hosting, free for as long as the site is up'
+      ],
+      freeOptional: 'Optional, only if you want more customers',
+      freeOptionalItems: [
+        'Your domain name, about $12 a year (you buy it, you own it)',
+        'Local SEO so you show up on Google Maps and search',
+        'Showing up when people ask ChatGPT or Google AI for a recommendation',
+        'Review requests by text after each sale'
+      ],
+      // No hidden fees
+      noFeesTitle: 'No hidden fees, ever',
+      noFeesSub: 'The site is free. The only possible cost is a domain if you want your own, about $12 a year. Never required.',
+      noFeesBuild: 'Build and host',
+      noFeesBuildDesc: '$0. We design, build, and host your site. No monthly charge, no setup fee, no trial that expires.',
+      noFeesDomain: 'Your domain (optional)',
+      noFeesDomainDesc: 'About $12 a year, paid to the domain company in your name. You own it. We walk you through buying it.',
+      noFeesUpgrades: 'Paid upgrades (optional)',
+      noFeesUpgradesDesc: 'Local SEO, AI search visibility, review requests. Only if you ask. No pressure, no auto-enroll.',
+      // Get started
+      startTitle: 'Get your free site',
+      startSub: 'One question at a time. Ari reads every one personally.',
+      // Referral
+      referTitle: 'Know another kababayan with a business?',
+      referDesc: 'Every business you send us gets a free site too. When one of them becomes a paying client, we send you $100. No limit.',
+      referNote: 'You get your personal referral link right after you sign up.',
+      referAmount: '$100',
+      referDetail: 'per paying client you refer, paid after their first paid month.',
+      // Questions
+      questionsTitle: 'Questions',
+      q1Title: 'Why is it free?',
+      q1Desc: 'Most small businesses never get found online, and a website is the first step. If you later want help getting more customers, we offer that as a paid add-on. If you don\'t, you keep the free site anyway.',
+      q2Title: 'Do I need a website already?',
+      q2Desc: 'No. If you have one that\'s broken, slow or looks old, we can rebuild it for free too.',
+      q3Title: 'What do I actually pay?',
+      q3Desc: 'Only your domain, about $12 a year, paid to the domain company in your own name. That\'s it unless you ask for more.',
+      q4Title: 'Who owns the site?',
+      q4Desc: 'You do. If you ever want to move it, we hand it over.',
+      q5Title: 'Do you work in Canada?',
+      q5Desc: 'Yes. US and Canada.',
+      q6Title: "What if I'm busy or away at college?",
+      q6Desc: 'You own your site and files. Hosting stays free. If you ever want to move it or take over, we hand over everything — no strings.',
+      // Demos
+      demosTitle: 'Live demo sites',
+      demosSub: 'Real businesses, real previews. Click any to explore.',
+      // Footer
+      footerEmail: 'netclicksbyari@gmail.com',
+      // Estimator form
+      estSubmit: 'Send it to Ari',
+      estStep1Q: 'What kind of business is it?',
+      estStep2Q: 'Do you have a website now?',
+      estStep2Opts: ['No website yet', 'Yes, but it needs work', 'Only Facebook or Instagram', 'Not sure'],
+      estStep3Q: 'Where do customers find you today?',
+      estStep3Help: 'Pick all that fit.',
+      estStep3Opts: ['Word of mouth', 'Facebook groups', 'Google Maps', 'Walk-ins', 'Church or community', 'Not sure'],
+      estStep4Q: 'What would help most?',
+      estStep4Help: 'Pick all that fit.',
+      estStep4Opts: ['Just a good website', 'Show up on Google Maps', 'More reviews', 'Online orders or bookings', 'Show up in AI answers'],
+      estStep5Q: 'Tell us about the business',
+      estStep5Biz: 'Business name',
+      estStep5City: 'City and state or province',
+      estStep5Website: 'Current website or Facebook page',
+      estStep5WebsiteOpt: '(optional)',
+      estStep6Q: 'How do we reach you?',
+      estStep6Help: 'We only use this to talk about your site.',
+      estStep6Name: 'Your name',
+      estStep6Phone: 'Phone',
+      estStep6PhoneOpt: '(optional)',
+      estStep6Email: 'Email',
+      estStep6EmailOpt: '(optional)',
+      // Panel
+      panelTitle: 'Your free site',
+      panelPage: 'page',
+      panelFree: 'Free',
+      panelPhone: 'Phone-friendly, tap to call',
+      panelDomain: 'Your domain',
+      panelDomainPrice: '~$12/yr',
+      panelYouPay: 'You pay',
+      panelTotal: '$0 to build',
+      panelExtras: 'You also want: ',
+      panelExtrasSuffix: '. Ari will tell you what that takes, no pressure.',
+      panelBuilding: 'Building: ',
+      // Success
+      successSalamat: 'Salamat, ',
+      successDesc: 'Ari got your info and will reach out within two days to start ',
+      successSite: '\'s site.',
+      successRefTitle: 'Your referral link.',
+      successRefDesc: 'Share it with other Filipino business owners. You get $100 for each one that becomes a paying client.',
+      successCopyLabel: 'Your referral link',
+      successCopyBtn: 'Copy',
+      successText: 'Text it',
+      successFacebook: 'Share on Facebook',
+      successEmail: 'Email it',
+      // Language toggle
+      langEN: 'EN',
+      langTL: 'TL',
+      langAriaEN: 'Switch to English',
+      langAriaTL: 'Switch to Tagalog',
+      // Page labels (for panel)
+      pageHome: 'Home',
+      pageContact: 'Contact',
+      pageServices: 'Services',
+      pageAbout: 'About',
+      pageMenu: 'Menu',
+      pageOrder: 'Order or call',
+      pageCatering: 'Catering',
+      pagePreorders: 'Pre-orders',
+      pageCarry: 'What we carry',
+      pageHours: 'Hours and directions',
+      pageSpecials: 'Specials',
+      pagePrices: 'Services and prices',
+      pageBook: 'Book a visit',
+      pageGallery: 'Gallery',
+      pagePastWork: 'Past work',
+      pageFreeQuote: 'Free quote',
+      pageInsurance: 'Insurance and visits',
+      pageListings: 'Listings or services',
     },
-    async submit(a,hp){
-      const answers={};const src=new URLSearchParams(location.search).get('src');if(src)answers['Came from']=src.slice(0,30);for(const k in a)if(!['name','phone','email','business'].includes(k))answers[k]=a[k];
-      const r=await fetch('https://superagent-bd01ce0e.base44.app/functions/filipinoSignup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:a.name,business:a.business,phone:a.phone||'',email:a.email||'',answers,ref:ref(),company_fax:hp||''})});
-      const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Could not send. Please email netclicksbyari@gmail.com.');
-      const link=location.origin+location.pathname+'?ref='+(j.code||'');
-      const msg=encodeURIComponent('I signed my business up for a free website from NetClicks by Ari. You should too: '+link);
-      document.querySelector('[data-estimator=kabayan] .nce-main').innerHTML=`<div class="done"><h3>Salamat, ${a.name.replace(/</g,'')}!</h3><p>Ari got your info and will reach out within two days to start ${a.business.replace(/</g,'')}'s site.</p><p><b>Your referral link.</b> Share it with other Filipino business owners. You get $100 for each one that becomes a paying client.</p><div class="copy"><input readonly value="${link}" aria-label="Your referral link"><button type="button" id="cp">Copy</button></div><div class="share"><a href="sms:?&body=${msg}">Text it</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}" target="_blank" rel="noopener">Share on Facebook</a><a href="mailto:?subject=Free%20website%20for%20your%20business&body=${msg}">Email it</a></div></div>`;
-      document.getElementById('cp').onclick=e=>{navigator.clipboard.writeText(link);e.target.textContent='Copied'};
+    tl: {
+      // Header
+      getSite: 'Kumuha ng libreng site',
+      // Hero
+      eyebrow: 'Para sa mga negosyong Pinoy sa US at Canada',
+      heroTitle: 'Tunay na website para sa iyong negosyo. <em>Gawa nang libre.</em>',
+      heroLead: 'Ang iyong panaderya, tindahan, salon, kusina o koponan sa contracting ay karapat-dapat makita kapag naghahanap ang tao. Ginagawa namin ang site nang libre. Babayaran mo lang ang iyong domain, mga $12 taon.',
+      howItWorks: 'Paano ito gumagana',
+      factsBuild: 'para gawin',
+      factsDomain: 'iyong domain',
+      factsOwn: 'Iyo ito',
+      factsNoContract: 'walang kontrata',
+      // How it works
+      howTitle: 'Paano ito gumagana',
+      howSub: 'Tatlong hakbang. Karamihan sa mga site ay live loob ng isang linggo.',
+      step1Title: 'Sabihin mo sa amin ang tungkol sa iyong negosyo',
+      step1Desc: 'Sagutin ang ilang mabilis na tanong sa ibaba. Mga dalawang minuto lang.',
+      step2Title: 'Gagawa kami nito',
+      step2Desc: 'Malinis, mabilis na site na gumagana sa phone, may oras, menu o serbisyo, larawan, at tap-to-call button.',
+      step3Title: 'Ikaw ay live na',
+      step3Desc: 'Bibili mo ang domain (tutulungan ka namin). Ang site ay sa iyo. Walang monthly fee para mapanatili ito.',
+      // What's free
+      freeTitle: 'Ano ang libre, at ano ang hindi',
+      freeSub: 'Walang surprise. Narito ang eksaktong makukuha mo.',
+      freeFree: 'Libre',
+      freeFreeItems: [
+        'Iyong website, dinisenyo at ginawa',
+        'Gumagana nang maayos sa phone',
+        'Tap to call, directions at oras',
+        'Iyong menu, produkto o serbisyo',
+        'Hosting, libre habang buhay ng site'
+      ],
+      freeOptional: 'Opsyonal, kung gusto mo pang dagdag na customer',
+      freeOptionalItems: [
+        'Iyong domain name, mga $12 taon (ikaw ang bumili, iyo ito)',
+        'Local SEO para lumabas sa Google Maps at search',
+        'Lumabas kapag nagtatanong sa ChatGPT o Google AI para sa rekomendasyon',
+        'Review requests sa text pagkatapos ng benta'
+      ],
+      // No hidden fees
+      noFeesTitle: 'Walang hidden fees, kailanman',
+      noFeesSub: 'Libre ang site. Ang tanging posibleng gastos ay domain kung gusto mo ng sarili, mga $12 taon. Hindi kailanman required.',
+      noFeesBuild: 'Gawa at host',
+      noFeesBuildDesc: '$0. Dinisenyo, ginawa, at ni-host namin ang site. Walang monthly charge, walang setup fee, walang trial na mag-eexpire.',
+      noFeesDomain: 'Iyong domain (opsyonal)',
+      noFeesDomainDesc: 'Mga $12 taon, binabayaran sa domain company sa iyong pangalan. Iyo ito. Tutulungan ka namin sa pagbili.',
+      noFeesUpgrades: 'Paid upgrades (opsyonal)',
+      noFeesUpgradesDesc: 'Local SEO, AI search visibility, review requests. Kung hihilingin mo lang. Walang pressure, walang auto-enroll.',
+      // Get started
+      startTitle: 'Kumuha ng iyong libreng site',
+      startSub: 'Isang tanong sa bawat oras. Personal binabasa ni Ari ang bawat isa.',
+      // Referral
+      referTitle: 'Kilala mo bang ibang kababayan may negosyo?',
+      referDesc: 'Bawat negosyong i-rerefer mo ay makakakuha rin ng libreng site. Kapag naging paying client ang isa sa kanila, ibibigay namin sa iyo ang $100. Walang limit.',
+      referNote: 'Makukuha mo ang personal referral link mo agad pagkatapos mag-sign up.',
+      referAmount: '$100',
+      referDetail: 'bawat paying client na i-refer mo, babayaran pagkatapos ng unang paid month nila.',
+      // Questions
+      questionsTitle: 'Mga Tanong',
+      q1Title: 'Bakit libre?',
+      q1Desc: 'Karamihan sa maliliit na negosyo ay hindi natatagpuan online, at ang website ang unang hakbang. Kung gusto mo pang tulong para sa dagdag na customer, opsyonal na paid add-on iyan. Kung hindi, mananatili mo pa rin ang libreng site.',
+      q2Title: 'Kailangan ko na bang website?',
+      q2Desc: 'Hindi. Kung mayroon kang sira, mabagal, o lumang website, pwedeng gawin namin ulit nang libre.',
+      q3Title: 'Ano ang talaga kong babayaran?',
+      q3Desc: 'Lang ang domain mo, mga $12 taon, binabayaran sa domain company sa iyong pangalan. Yun lang kung hindi ka humihiling ng ibang bagay.',
+      q4Title: 'Sino ang may-ari ng site?',
+      q4Desc: 'Ikaw. Kung gusto mo itong ilipat, ibibigay namin sa iyo.',
+      q5Title: 'Gumagawa kayo sa Canada?',
+      q5Desc: 'Oo. US at Canada.',
+      q6Title: 'Ano kung abala ako o nasa college ako?',
+      q6Desc: 'Ikaw ang may-ari ng site at files. Libre pa rin ang hosting. Kung gusto mo itong kunin o patakbuhin, ibibigay namin ang lahat — walang strings.',
+      // Demos
+      demosTitle: 'Live demo sites',
+      demosSub: 'Tunay na negosyo, tunay na preview. I-click ang anumang site para masurve.',
+      // Footer
+      footerEmail: 'netclicksbyari@gmail.com',
+      // Estimator form
+      estSubmit: 'Ipapadala kay Ari',
+      estStep1Q: 'Anong uri ng negosyo ito?',
+      estStep2Q: 'May website ka na ba?',
+      estStep2Opts: ['Wala pang website', 'Mayroon, pero kailangan ayusin', 'Facebook o Instagram lang', 'Hindi sigurado'],
+      estStep3Q: 'Saan natatagpuan ang mga customer ngayon?',
+      estStep3Help: 'Piliin ang lahat na angkop.',
+      estStep3Opts: ['Word of mouth', 'Facebook groups', 'Google Maps', 'Walk-ins', 'Simbahan o komunidad', 'Hindi sigurado'],
+      estStep4Q: 'Ano ang pinakamakatulong?',
+      estStep4Help: 'Piliin ang lahat na angkop.',
+      estStep4Opts: ['Mabuti lang na website', 'Lumabas sa Google Maps', 'Dagdag na review', 'Online orders o bookings', 'Lumabas sa AI answers'],
+      estStep5Q: 'Sabihin mo sa amin ang tungkol sa negosyo',
+      estStep5Biz: 'Pangalan ng negosyo',
+      estStep5City: 'Lungsod at estado o probinsya',
+      estStep5Website: 'Kasalukuyang website o Facebook page',
+      estStep5WebsiteOpt: '(opsyonal)',
+      estStep6Q: 'Paano kami makakakilala sa iyo?',
+      estStep6Help: 'Gagamitin lang namin ito para usapan ang site mo.',
+      estStep6Name: 'Iyong pangalan',
+      estStep6Phone: 'Telepono',
+      estStep6PhoneOpt: '(opsyonal)',
+      estStep6Email: 'Email',
+      estStep6EmailOpt: '(opsyonal)',
+      // Panel
+      panelTitle: 'Iyong libreng site',
+      panelPage: 'page',
+      panelFree: 'Libre',
+      panelPhone: 'Phone-friendly, tap to call',
+      panelDomain: 'Iyong domain',
+      panelDomainPrice: '~$12/taon',
+      panelYouPay: 'Babayaran mo',
+      panelTotal: '$0 para gawin',
+      panelExtras: 'Gusto mo rin: ',
+      panelExtrasSuffix: '. Sasabihin ni Ari kung ano ang kailangan, walang pressure.',
+      panelBuilding: 'Ginagawa: ',
+      // Success
+      successSalamat: 'Salamat, ',
+      successDesc: 'Nakuha ni Ari ang info mo at makikipag-ugnayan sa loob ng dalawang araw para simulan ang ',
+      successSite: '\'s site.',
+      successRefTitle: 'Iyong referral link.',
+      successRefDesc: 'Ibahagi ito sa ibang Pinoy business owner. Makakakuha ka ng $100 bawat isa na maging paying client.',
+      successCopyLabel: 'Iyong referral link',
+      successCopyBtn: 'Kopyahin',
+      successText: 'I-text',
+      successFacebook: 'I-share sa Facebook',
+      successEmail: 'I-email',
+      // Language toggle
+      langEN: 'EN',
+      langTL: 'TL',
+      langAriaEN: 'Switch to English',
+      langAriaTL: 'Switch to Tagalog',
+      // Page labels (for panel)
+      pageHome: 'Home',
+      pageContact: 'Contact',
+      pageServices: 'Serbisyo',
+      pageAbout: 'Tungkol',
+      pageMenu: 'Menu',
+      pageOrder: 'Order o tawag',
+      pageCatering: 'Catering',
+      pagePreorders: 'Pre-orders',
+      pageCarry: 'Ano ang meron',
+      pageHours: 'Oras at directions',
+      pageSpecials: 'Specials',
+      pagePrices: 'Serbisyo at presyo',
+      pageBook: 'Book a visit',
+      pageGallery: 'Gallery',
+      pagePastWork: 'Nakaraang gawa',
+      pageFreeQuote: 'Libreng quote',
+      pageInsurance: 'Insurance at bisita',
+      pageListings: 'Listings o serbisyo',
     }
-  }};
+  };
+
+  let currentLang = 'en';
+  const toggleBtn = document.getElementById('langToggle');
+
+  function t(key) {
+    return translations[currentLang][key] || translations.en[key] || key;
+  }
+
+  function applyTranslations() {
+    const tl = translations[currentLang];
+
+    // Header
+    document.querySelector('header .cta[href="#start"]').textContent = tl.getSite;
+
+    // Hero
+    document.querySelector('.hero .eyebrow').textContent = tl.eyebrow;
+    document.querySelector('.hero h1').innerHTML = tl.heroTitle;
+    document.querySelector('.hero .lead').textContent = tl.heroLead;
+    document.querySelector('.hero .cta.ghost').textContent = tl.howItWorks;
+    const facts = document.querySelectorAll('.facts div');
+    if (facts[0]) facts[0].innerHTML = `<b>$0</b>${tl.factsBuild}`;
+    if (facts[1]) facts[1].innerHTML = `<b>~$12/yr</b>${tl.factsDomain}`;
+    if (facts[2]) facts[2].innerHTML = `<b>${tl.factsOwn}</b>${tl.factsNoContract}`;
+
+    // How it works
+    document.querySelector('#how h2').textContent = tl.howTitle;
+    document.querySelector('#how .sub').textContent = tl.howSub;
+    const howTiles = document.querySelectorAll('#how .tile');
+    if (howTiles[0]) { howTiles[0].querySelector('h3').textContent = tl.step1Title; howTiles[0].querySelector('p').textContent = tl.step1Desc; }
+    if (howTiles[1]) { howTiles[1].querySelector('h3').textContent = tl.step2Title; howTiles[1].querySelector('p').textContent = tl.step2Desc; }
+    if (howTiles[2]) { howTiles[2].querySelector('h3').textContent = tl.step3Title; howTiles[2].querySelector('p').textContent = tl.step3Desc; }
+
+    // What's free
+    document.querySelector('.free h2').textContent = tl.freeTitle;
+    document.querySelector('.free .sub').textContent = tl.freeSub;
+    const freeTiles = document.querySelectorAll('.free .tile');
+    if (freeTiles[0]) {
+      freeTiles[0].querySelector('h3').textContent = tl.freeFree;
+      const items = freeTiles[0].querySelectorAll('li');
+      tl.freeFreeItems.forEach((txt, i) => { if (items[i]) items[i].textContent = txt; });
+    }
+    if (freeTiles[1]) {
+      freeTiles[1].querySelector('h3').textContent = tl.freeOptional;
+      const items = freeTiles[1].querySelectorAll('li');
+      tl.freeOptionalItems.forEach((txt, i) => { if (items[i]) items[i].textContent = txt; });
+    }
+
+    // No hidden fees
+    document.querySelector('.no-fees h2').textContent = tl.noFeesTitle;
+    document.querySelector('.no-fees .sub').textContent = tl.noFeesSub;
+    const feeTiles = document.querySelectorAll('.no-fees .tile');
+    if (feeTiles[0]) { feeTiles[0].querySelector('h3').textContent = tl.noFeesBuild; feeTiles[0].querySelector('p').textContent = tl.noFeesBuildDesc; }
+    if (feeTiles[1]) { feeTiles[1].querySelector('h3').textContent = tl.noFeesDomain; feeTiles[1].querySelector('p').textContent = tl.noFeesDomainDesc; }
+    if (feeTiles[2]) { feeTiles[2].querySelector('h3').textContent = tl.noFeesUpgrades; feeTiles[2].querySelector('p').textContent = tl.noFeesUpgradesDesc; }
+
+    // Get started
+    document.querySelector('#start h2').textContent = tl.startTitle;
+    document.querySelector('#start .sub').textContent = tl.startSub;
+
+    // Referral
+    document.querySelector('#refer h2').textContent = tl.referTitle;
+    const referPs = document.querySelectorAll('#refer p');
+    if (referPs[0]) referPs[0].textContent = tl.referDesc;
+    if (referPs[1]) referPs[1].textContent = tl.referNote;
+    document.querySelector('#refer .big').textContent = tl.referAmount;
+    document.querySelector('#refer .big + p').textContent = tl.referDetail;
+
+    // Questions
+    document.querySelector('#questions h2').textContent = tl.questionsTitle;
+    const details = document.querySelectorAll('#questions details');
+    const qTitles = ['q1Title','q2Title','q3Title','q4Title','q5Title','q6Title'];
+    const qDescs = ['q1Desc','q2Desc','q3Desc','q4Desc','q5Desc','q6Desc'];
+    details.forEach((det, i) => {
+      if (qTitles[i]) det.querySelector('summary').textContent = tl[qTitles[i]];
+      if (qDescs[i]) det.querySelector('p').textContent = tl[qDescs[i]];
+    });
+
+    // Demos
+    document.querySelector('#demos h2').textContent = tl.demosTitle;
+    document.querySelector('#demos .sub').textContent = tl.demosSub;
+
+    // Footer email (text only, keep link)
+    // Note: footer has email link, we don't translate the email address
+
+    // Mobile bar CTA
+    document.querySelector('.mbar .cta').textContent = tl.getSite;
+
+    // Update toggle button
+    toggleBtn.textContent = currentLang === 'en' ? tl.langTL : tl.langEN;
+    toggleBtn.setAttribute('aria-label', currentLang === 'en' ? tl.langAriaTL : tl.langAriaEN);
+    toggleBtn.setAttribute('aria-pressed', currentLang === 'tl');
+
+    // Update estimator if it exists - re-mount with new config
+    if (window.NCEstimator && window.NCEstimator.mount) {
+      const estEl = document.querySelector('[data-estimator=kabayan]');
+      if (estEl) {
+        // Rebuild config with new language and re-mount
+        window.NC_ESTIMATORS.kabayan = buildEstimatorConfig();
+        estEl.innerHTML = '';
+        window.NCEstimator.mount(estEl);
+      }
+    }
+  }
+
+  // Language toggle handler
+  toggleBtn.addEventListener('click', () => {
+    currentLang = currentLang === 'en' ? 'tl' : 'en';
+    applyTranslations();
+  });
+
+  // Build estimator config with current language
+  function buildEstimatorConfig() {
+    const tl = translations[currentLang];
+    const pageLabels = {
+      'Restaurant or kitchen': [tl.pageMenu, tl.pageOrder, tl.pageCatering],
+      'Bakery or desserts': [tl.pageMenu, tl.pagePreorders, tl.pageCatering],
+      'Store or grocery': [tl.pageCarry, tl.pageHours, tl.pageSpecials],
+      'Salon or beauty': [tl.pagePrices, tl.pageBook, tl.pageGallery],
+      'Contractor or trades': [tl.pageServices, tl.pagePastWork, tl.pageFreeQuote],
+      'Health or care': [tl.pageServices, tl.pageInsurance, tl.pageBook],
+      'Real estate or finance': [tl.pageAbout, tl.pageListings, tl.pageContact],
+      'Something else': [tl.pageServices, tl.pageAbout, tl.pageContact]
+    };
+    const pageIcons = {
+      'Restaurant or kitchen': '🍲',
+      'Bakery or desserts': '🥐',
+      'Store or grocery': '🛒',
+      'Salon or beauty': '💇',
+      'Contractor or trades': '🔨',
+      'Health or care': '🩺',
+      'Real estate or finance': '🏠',
+      'Something else': '✨'
+    };
+
+    return {
+      submitLabel: tl.estSubmit,
+      steps: [
+        {key:'Business type',type:'choice',q:tl.estStep1Q,options:Object.keys(pageLabels).map(k=>({label:k,icon:pageIcons[k]}))},
+        {key:'Website now',type:'choice',q:tl.estStep2Q,options:tl.estStep2Opts.map(l=>({label:l}))},
+        {key:'Customers from',type:'multi',q:tl.estStep3Q,help:tl.estStep3Help,options:tl.estStep3Opts.map(l=>({label:l}))},
+        {key:'Want',type:'multi',q:tl.estStep4Q,help:tl.estStep4Help,options:tl.estStep4Opts.map(l=>({label:l}))},
+        {key:'_biz',type:'text',q:tl.estStep5Q,fields:[
+          {key:'business',label:tl.estStep5Biz,ac:'organization'},
+          {key:'City',label:tl.estStep5City,ac:'address-level2'},
+          {key:'Current website',label:tl.estStep5Website + ' ' + tl.estStep5WebsiteOpt,optional:true,ac:'url'}
+        ]},
+        {key:'_you',type:'text',q:tl.estStep6Q,help:tl.estStep6Help,fields:[
+          {key:'name',label:tl.estStep6Name,ac:'name'},
+          {key:'phone',label:tl.estStep6Phone + ' ' + tl.estStep6PhoneOpt,type:'tel',ac:'tel',optional:true},
+          {key:'email',label:tl.estStep6Email + ' ' + tl.estStep6EmailOpt,type:'email',ac:'email',optional:true}
+        ],validate:a=>(a.phone||'').trim()||(a.email||'').trim()}
+      ],
+      panel(a){
+        const t=a['Business type'];
+        const p=[tl.pageHome].concat(pageLabels[t]||[tl.pageServices,tl.pageAbout]).concat([tl.pageContact]);
+        const extras=(a['Want']||[]).filter(x=>x!==tl.estStep4Opts[0]);
+        return `<h4>${tl.panelTitle}</h4><ul class="panel-list">${p.map(x=>`<li><span>${x} ${tl.panelPage}</span><span>${tl.panelFree}</span></li>`).join('')}<li><span>${tl.panelPhone}</span><span>${tl.panelFree}</span></li><li><span>${tl.panelDomain}</span><span>${tl.panelDomainPrice}</span></li></ul>
+        <div style="font-size:13px;opacity:.75">${tl.panelYouPay}</div><div class="panel-total">${tl.panelTotal}</div>
+        ${extras.length?`<p style="font-size:14px;opacity:.85;margin-top:14px">${tl.panelExtras}${extras.join(', ')}${tl.panelExtrasSuffix}</p>`:''}
+        ${a.business?`<p style="margin-top:14px;font-size:15px">${tl.panelBuilding}<b>${a.business.replace(/</g,'')}</b>${a.City?' · '+a.City.replace(/</g,''):''}</p>`:''}`;
+      },
+      async submit(a,hp){
+        const answers={};const src=new URLSearchParams(location.search).get('src');if(src)answers['Came from']=src.slice(0,30);for(const k in a)if(!['name','phone','email','business'].includes(k))answers[k]=a[k];
+        const r=await fetch('https://superagent-bd01ce0e.base44.app/functions/filipinoSignup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:a.name,business:a.business,phone:a.phone||'',email:a.email||'',answers,ref:ref(),company_fax:hp||''})});
+        const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Could not send. Please email netclicksbyari@gmail.com.');
+        const link=location.origin+location.pathname+'?ref='+(j.code||'');
+        const msg=encodeURIComponent('I signed my business up for a free website from NetClicks by Ari. You should too: '+link);
+        document.querySelector('[data-estimator=kabayan] .nce-main').innerHTML=`<div class="done"><h3>${tl.successSalamat}${a.name.replace(/</g,'')}</h3><p>${tl.successDesc}${a.business.replace(/</g,'')}${tl.successSite}</p><p><b>${tl.successRefTitle}</b> ${tl.successRefDesc}</p><div class="copy"><input readonly value="${link}" aria-label="${tl.successCopyLabel}"><button type="button" id="cp">${tl.successCopyBtn}</button></div><div class="share"><a href="sms:?&body=${msg}">${tl.successText}</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}" target="_blank" rel="noopener">${tl.successFacebook}</a><a href="mailto:?subject=Free%20website%20for%20your%20business&body=${msg}">${tl.successEmail}</a></div></div>`;
+        document.getElementById('cp').onclick=e=>{navigator.clipboard.writeText(link);e.target.textContent=currentLang==='en'?'Copied':'Nakopya na'};
+      }
+    };
+  }
+
+  // Initialize estimator config
+  window.NC_ESTIMATORS = { kabayan: buildEstimatorConfig() };
+
+  // Re-build estimator config when language changes
+  const originalMount = window.NCEstimator?.mount;
+  if (originalMount) {
+    const estEl = document.querySelector('[data-estimator=kabayan]');
+    const observer = new MutationObserver(() => {
+      if (estEl && estEl.querySelector('.nce')) {
+        // Estimator is mounted, watch for language change
+      }
+    });
+  }
+
+  // Apply initial translations
+  applyTranslations();
+
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rise').forEach(el=>io.observe(el));
 })();

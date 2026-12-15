@@ -1,0 +1,2 @@
+p0.webp: storefront photo from the business's own site http://www.karilagan.com/wp-content/uploads/2022/02/Karilagan_Front2.jpg (business-owned)
+p1.webp, p2.webp, p3.webp, p4.webp: real customer food photos of Karilagan from its Restaurant Guru listing https://restaurantguru.com/Karilagan-San-Francisco (user-uploaded photos of the restaurant's dishes)

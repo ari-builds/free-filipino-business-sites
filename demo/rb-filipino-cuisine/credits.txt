@@ -1,0 +1,22 @@
+Photo sources (real business photos, not stock)
+
+R & B Filipino Cuisine storefront (Google Maps place photo)
+https://www.google.com/maps/search/R%20%26%20B%20Filipino%20Cuisine%2011257%20Camino%20Ruiz%20San%20Diego%20CA%2092126
+Original image request:
+https://lh3.googleusercontent.com/grass-cs/AABkmLfeCZbnvGvNgmo2z5LbIGDDE1rao5WNAyVlxl-YYMH2BHJDcPzhtOpAx-2hLZYy_unqSxyI9dIHMn5v4l6rwKaCwvFqowO-wCmBPVPrIE4PzTPHb5lJvR48Jkla_8GfYuoI_K47=s2048-v1
+
+R & B Filipino Cuisine food display (PinoyFoodFinder)
+https://www.pinoyfoodfinder.com/cities/ca/san-diego
+Original image request:
+https://pub-12a0163b9e554e3e8404dc69c817e075.r2.dev/businesses/1766602651533-sm7hra.jpg
+
+Business info and menu from public listings:
+- Eater San Diego "Best Filipino Restaurants" guide: https://sandiego.eater.com/maps/best-filipino-food-san-diego-restaurants
+- PinoyFoodFinder: https://www.pinoyfoodfinder.com/cities/ca/san-diego
+
+Review quotes:
+"This turo-turo (point-point) Filipino restaurant in Mira Mesa is a gem." — Eater San Diego guide
+"Listed among the best Filipino restaurants in San Diego." — Eater San Diego guide
+"A turo-turo Filipino restaurant in Mira Mesa. Chicken adobo, pork adobo, pancit, lechon kawali, dilis, sinigang, kare-kare." — PinoyFoodFinder
+
+Images were resized and converted to WebP without cropping or stretching.

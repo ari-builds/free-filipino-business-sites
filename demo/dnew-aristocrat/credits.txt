@@ -1,0 +1,18 @@
+Photo sources (real business photos, not stock)
+
+D'New Aristocrat storefront (Google Maps place photo)
+https://www.google.com/maps/search/D%27New%20Aristocrat%20Filipino%20Restaurant%2013752%20Roscoe%20Blvd%20Panorama%20City%20CA%2091402
+Original image request:
+https://lh3.googleusercontent.com/grass-cs/AABkmLdPJ9-MSHSJ0vH7Eje3Ui5S1qFOyCMrZMgDYXhWTwzE_fa7EGOSqeYPaCkjzpKFxh14gtyQ5mP_qNaa0bVGiFKRD2ZUaIj4YnZOr9VZlpi_B3A5x6nz3cm0fHq72PhysDC3l-60=s3072-v1
+
+D'New Aristocrat food collage and menu (Restaurantji)
+https://www.restaurantji.com/ca/panorama-city/d-new-aristocrat-filipino-restaurant-/
+Food image:
+https://cdn6.localdatacdn.com/images/3508907/d_dnew_aristocrat_filipino_restaurant_photo.jpg?q=6af86b6624101
+Menu image:
+https://cdn6.localdatacdn.com/images/3508907/d_dnew_aristocrat_filipino_restaurant_menu.jpg?q=6af86b6624104
+
+Review quotes and current hours checked against the public Google Maps listing:
+https://www.google.com/maps/search/D%27New%20Aristocrat%20Filipino%20Restaurant%2013752%20Roscoe%20Blvd%20Panorama%20City%20CA%2091402
+
+Images were resized and converted to WebP without cropping or stretching.

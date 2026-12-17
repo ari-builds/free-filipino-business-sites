@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postcard</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  @page {
+    size: 6in 4.25in; /* US postcard size 6" x 4.25" */
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe Print', 'Bradley Hand', cursive;
+    background: #fdfcf8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .postcard {
+    width: 100%;
+    max-width: 576px;
+    aspect-ratio: 6 / 4.25;
+    background: #fffdf5;
+    border: 1px solid #e8dcc8;
+    border-radius: 8px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06), inset 0 0 0 1px rgba(255,255,255,0.5);
+    position: relative;
+    overflow: hidden;
+  }
+  .postcard::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8dcc8' fill-opacity='0.3'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 36v-4H0v4H0v2h4v4h2v-4h4v-2H6zM6 6V0H0v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .stamp {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 70px;
+    height: 70px;
+    border: 3px dashed #c47a4a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 9px;
+    color: #c47a4a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    z-index: 10;
+  }
+  .stamp span { font-weight: 600; }
+  .front {
+    padding: 40px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+  }
+  .greeting {
+    font-size: 22px;
+    line-height: 1.4;
+    color: #2c241a;
+    text-align: left;
+    font-weight: 400;
+  }
+  .greeting strong { font-weight: 600; }
+  .message {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #3d3226;
+    text-align: left;
+    font-style: normal;
+  }
+  .message p { margin-bottom: 12px; }
+  .signature {
+    font-size: 20px;
+    color: #2c241a;
+    font-weight: 400;
+    margin-top: 8px;
+    text-align: left;
+  }
+  .back {
+    position: absolute;
+    inset: 0;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+    z-index: 1;
+  }
+  .postcard.flipped .front { transform: rotateY(180deg); }
+  .postcard.flipped .back { transform: rotateY(0); }
+  .qr-section {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .qr-code {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    background: #fff;
+    border: 2px solid #c47a4a;
+    border-radius: 8px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .qr-code img { width: 100%; height: 100%; }
+  .qr-info {
+    flex: 1;
+  }
+  .qr-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c241a;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .qr-desc {
+    font-size: 14px;
+    color: #5a4d3a;
+    line-height: 1.5;
+  }
+  .qr-url {
+    font-size: 11px;
+    color: #8a7d68;
+    font-family: monospace;
+    word-break: break-all;
+    margin-top: 8px;
+  }
+  .footer-note {
+    font-size: 11px;
+    color: #9a8d78;
+    text-align: center;
+    line-height: 1.5;
+    border-top: 1px dashed #e8dcc8;
+    padding-top: 16px;
+  }
+  .address-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #5a4d3a;
+  }
+  .address-line { font-family: 'Segoe Print', cursive; }
+  .btn-flip {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2c241a;
+    color: #fffdf5;
+    border: none;
+    padding: 12px 28px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 50px;
+    z-index: 100;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  }
+  .btn-flip:hover { background: #3d3226; }
+  .btn-print {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #c47a4a;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 50px;
+    z-index: 100;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  }
+  .btn-print:hover { background: #b06a3a; }
+  @media print {
+    .btn-flip, .btn-print { display: none !important; }
+    .postcard { box-shadow: none; border: 1px solid #c47a4a; }
+    body { background: none; }
+  }
+</style>
+</head>
+<body>
+<article class="postcard" id="postcard">
+  <div class="stamp" aria-hidden="true">
+    <span>FREE</span><br><span>DEMO</span>
+  </div>
+  <div class="front" id="front">
+    <div class="greeting">
+      Hi <strong id="orgNameFront">Friend</strong>,
+    </div>
+    <div class="message" id="messageFront">
+      <p>We built a free demo website for your organization — no strings, no cost, no obligation.</p>
+      <p>It's mobile-first, fast, and yours to keep. Scan the QR code on the back to see it live.</p>
+    </div>
+    <div class="signature">Warmly,<br>Ariana</div>
+  </div>
+  <div class="back" id="back">
+    <div class="qr-section">
+      <div class="qr-code" id="qrCode">
+        <img id="qrImg" src="" alt="QR code to demo site">
+      </div>
+      <div class="qr-info">
+        <div class="qr-title">Your Demo Site</div>
+        <div class="qr-desc">Tap or scan to visit your free demo. The code is yours to keep, modify, and deploy anywhere.</div>
+        <div class="qr-url" id="demoUrl"></div>
+      </div>
+    </div>
+    <div class="footer-note">
+      "100 Sites in 100 Days" — Filipino-owned businesses & community nonprofits<br>
+      <span id="certIdFooter"></span> · ariana-builds.github.io/free-filipino-business-sites
+    </div>
+  </div>
+</article>
+<button class="btn-flip" onclick="document.getElementById('postcard').classList.toggle('flipped')">Flip Card</button>
+<button class="btn-print" onclick="window.print()">Print Postcard</button>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const org = params.get('org') || 'Friend';
+  const slug = params.get('slug') || '';
+  const demoUrl = slug ? `https://ari-builds.github.io/free-filipino-business-sites/demo/${slug}/` : '';
+  const certId = 'PC-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).substr(2, 4).toUpperCase();
+  document.getElementById('orgNameFront').textContent = org;
+  document.getElementById('demoUrl').textContent = demoUrl || 'https://ari-builds.github.io/free-filipino-business-sites/';
+  document.getElementById('certIdFooter').textContent = certId;
+  if (demoUrl) {
+    document.getElementById('qrImg').src = `https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=${encodeURIComponent(demoUrl)}`;
+  } else {
+    document.getElementById('qrImg').src = 'https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://ari-builds.github.io/free-filipino-business-sites/';
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate of Ownership</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+  @page {
+    size: letter portrait;
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Georgia', serif;
+    background: #faf9f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  .certificate {
+    width: 100%;
+    max-width: 816px;
+    aspect-ratio: 816 / 1056; /* US Letter 8.5x11 at 96dpi */
+    background: #fff;
+    border: 8px double #b89b5e;
+    border-radius: 4px;
+    padding: 60px 50px;
+    position: relative;
+    box-shadow: 0 0 0 1px #e8e4dc, 0 4px 24px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+  .certificate::before,
+  .certificate::after {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border: 2px solid #b89b5e;
+    border-radius: 50%;
+    opacity: 0.15;
+  }
+  .certificate::before { top: -60px; left: -60px; }
+  .certificate::after { bottom: -60px; right: -60px; }
+  .seal {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 100px;
+    height: 100px;
+    border: 3px solid #b89b5e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 10px;
+    color: #b89b5e;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .seal span { line-height: 1.2; }
+  .header {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  .header::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #b89b5e, transparent);
+    margin: 20px auto 0;
+  }
+  .badge {
+    display: inline-block;
+    background: #b89b5e;
+    color: #fff;
+    padding: 6px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-radius: 50px;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 36px;
+    font-weight: 400;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+    font-family: 'Georgia', serif;
+  }
+  .subtitle {
+    font-size: 16px;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 8px;
+  }
+  .org-name {
+    font-size: 28px;
+    font-weight: 400;
+    color: #2c2c2c;
+    margin: 30px 0;
+    font-family: 'Georgia', serif;
+    text-transform: capitalize;
+  }
+  .body-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .body-text strong { font-weight: 600; color: #1a1a1a; }
+  .highlights {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+  }
+  .highlight {
+    text-align: center;
+  }
+  .highlight-icon {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #b89b5e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    color: #b89b5e;
+    font-size: 20px;
+  }
+  .highlight-label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+    font-weight: 500;
+  }
+  .highlight-value {
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 500;
+    margin-top: 4px;
+  }
+  .footer {
+    border-top: 1px solid #e8e4dc;
+    padding-top: 30px;
+    margin-top: 30px;
+  }
+  .signature-block {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+  }
+  .sig-line {
+    width: 280px;
+    border-bottom: 1px solid #999;
+    padding-bottom: 8px;
+  }
+  .sig-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-top: 6px;
+  }
+  .sig-name {
+    font-size: 18px;
+    font-weight: 400;
+    color: #1a1a1a;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+  }
+  .date-line {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+  }
+  .qr-code {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+  .qr-code img { width: 80px; height: 80px; }
+  .qr-code p { font-size: 11px; color: #888; margin-top: 6px; text-transform: uppercase; letter-spacing: 1px; }
+  .note {
+    font-size: 12px;
+    color: #888;
+    text-align: center;
+    margin-top: 16px;
+    font-style: italic;
+  }
+  @media print {
+    body { background: none; padding: 0; }
+    .certificate { box-shadow: none; border: 8px double #b89b5e; max-width: none; width: 100%; }
+    .no-print { display: none !important; }
+  }
+  .btn-print {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 14px 36px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 50px;
+    z-index: 100;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    transition: background 0.2s;
+  }
+  .btn-print:hover { background: #333; }
+  .btn-print:focus { outline: 3px solid #b89b5e; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<article class="certificate" id="certificate">
+  <div class="seal" aria-hidden="true">
+    <span>OFFICIAL</span><br><span>SEAL</span>
+  </div>
+  <header class="header">
+    <span class="badge">Certificate of Ownership</span>
+    <h1>Your Website Is Yours</h1>
+    <p class="subtitle">Free. No strings. Forever.</p>
+  </header>
+  <div class="org-name" id="orgName">Organization Name</div>
+  <p class="body-text">
+    This certifies that <strong><span id="orgName2">Organization Name</span></strong> is the sole owner
+    of the custom demo website built by <strong>Ariana Builds</strong> as part of the
+    <em>"100 Sites in 100 Days"</em> initiative for Filipino-owned businesses and community nonprofits.
+  </p>
+  <div class="highlights">
+    <div class="highlight">
+      <div class="highlight-icon" aria-hidden="true">✓</div>
+      <div class="highlight-label">No Monthly Fees</div>
+      <div class="highlight-value">$0 / month</div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon" aria-hidden="true">✓</div>
+      <div class="highlight-label">No Contracts</div>
+      <div class="highlight-value">Cancel anytime</div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon" aria-hidden="true">✓</div>
+      <div class="highlight-label">Full Ownership</div>
+      <div class="highlight-value">Code & content</div>
+    </div>
+    <div class="highlight">
+      <div class="highlight-icon" aria-hidden="true">✓</div>
+      <div class="highlight-label">Host Anywhere</div>
+      <div class="highlight-value">GitHub Pages, Netlify, your server</div>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="signature-block">
+      <div>
+        <div class="sig-line"></div>
+        <div class="sig-label">Presented by</div>
+        <div class="sig-name">Ariana</div>
+      </div>
+      <div>
+        <div class="sig-line"></div>
+        <div class="sig-label">Date</div>
+        <div class="sig-name" id="certDate"></div>
+      </div>
+    </div>
+    <div class="date-line">
+      Certificate ID: <span id="certId"></span>
+    </div>
+    <p class="note">This certificate represents a good-faith demo build. The live site code is yours to keep, modify, and deploy freely. No obligations, no upsells, no hidden terms.</p>
+  </footer>
+  <div class="qr-code" id="qrContainer" aria-hidden="true"></div>
+</article>
+<button class="btn-print no-print" onclick="window.print()">Print / Save as PDF</button>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const org = params.get('org') || 'Your Organization';
+  const slug = params.get('slug') || '';
+  const demoUrl = slug ? `https://ari-builds.github.io/free-filipino-business-sites/demo/${slug}/` : '';
+  const certId = 'CERT-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).substr(2, 4).toUpperCase();
+  const today = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  document.getElementById('orgName').textContent = org;
+  document.getElementById('orgName2').textContent = org;
+  document.getElementById('certDate').textContent = today;
+  document.getElementById('certId').textContent = certId;
+  if (demoUrl) {
+    const qr = document.getElementById('qrContainer');
+    qr.innerHTML = `<img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=${encodeURIComponent(demoUrl)}" alt="QR code to demo site"><p>Scan to visit demo</p>`;
+  }
+</script>
+</body>
+</html>

@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A letter from Ari | Free websites for Filipino-owned businesses</title>
 <meta name="description" content="A personal letter from Ariana, a Filipino-American teenager who builds free websites for Filipino-owned businesses. Real sites, no strings, you own it.">
-<meta property="og:title" content="A letter from Ari — Free websites for Filipino-owned businesses">
+<meta property="og:title" content="A letter from Ari -- Free websites for Filipino-owned businesses">
 <meta property="og:description" content="Real sites built by one of us, for all of us. Free to start. You only pay for your domain.">
 <link rel="icon" href="../data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%227%22 fill=%22%23f2b705%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+<script>(function(){var l=document.documentElement;if(!l.classList.contains('js')){l.className+=' js'}})()</script>
 <style>
 :root {
   --ink: #1c1917;
@@ -136,9 +137,11 @@ header { padding: 24px 0 8px }
 footer { padding: 32px 0 60px; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--line); margin-top: 16px }
 footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 0 8px }
 
+/* Fade-ins only when JS has confirmed it is running (html.js class added inline in head).
+   Without JS everything stays visible: standing rule, iPhone Safari early fade-in fix. */
 @media (prefers-reduced-motion: no-preference) {
-  .fade-in { opacity: 0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease }
-  .fade-in.in { opacity: 1; transform: none }
+  html.js .fade-in { opacity: 0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease }
+  html.js .fade-in.in { opacity: 1; transform: none }
 }
 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0 }
@@ -156,7 +159,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 
 
 <main>
   <div class="wrap">
-    <article class="letter fade-in">
+    <article class="letter">
       <div class="letter-inner">
         <div class="photo-frame" aria-hidden="true">
           <span class="photo-label">Ari's photo goes here</span>
@@ -165,17 +168,17 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 
         <p class="salutation">Hi there,</p>
 
         <div class="body-text">
-          <p>My name is Ariana. I am a Filipino-American teenager who runs NetClicks by Ari, where I build websites for real businesses — bakeries, auto shops, contractors, restaurants, grocery stores — across the US and Canada.</p>
+          <p>My name is Ariana. I am a Filipino-American teenager who runs NetClicks by Ari, where I build websites for real businesses -- bakeries, auto shops, contractors, restaurants, grocery stores -- across the US and Canada.</p>
 
-          <p>My family's ancestral home is in the Philippines. I go back to train with the national team's coach as an honorary team member. Those trips taught me what kapwa means — that we are not separate from each other. When one of us wins, we all win.</p>
+          <p>My family's ancestral home is in the Philippines. I go back to train with the national team's coach as an honorary team member. Those trips taught me what kapwa means -- that we are not separate from each other. When one of us wins, we all win.</p>
 
-          <p>I started this because too many Filipino-owned businesses are invisible online. People search for pandesal, for a mechanic who speaks Tagalog, for a turo-turo nearby — and they find nothing. Or they find a broken Facebook page. That costs our community money every single day.</p>
+          <p>I started this because too many Filipino-owned businesses are invisible online. People search for pandesal, for a mechanic who speaks Tagalog, for a turo-turo nearby -- and they find nothing. Or they find a broken Facebook page. That costs our community money every single day.</p>
 
           <p>So I build you a real website. Free. You own it. The only cost is your domain, about twelve dollars a year, paid to the domain company in your name. No monthly fee. No contract. No upsell unless you ask for one.</p>
 
-          <p>Why free? Honestly: it builds my portfolio, it helps my community, and sometimes the people I help send me referrals. If you later want help getting more customers — local SEO, showing up in AI search, review requests — that is a paid add-on. Only if you want it. No pressure.</p>
+          <p>Why free? Honestly: it builds my portfolio, it helps my community, and sometimes the people I help send me referrals. If you later want help getting more customers -- local SEO, showing up in AI search, review requests -- that is a paid add-on. Only if you want it. No pressure.</p>
 
-          <p>You also get a printed ownership certificate mailed to you after the site goes live. Your domain, your login, a QR code to edit — on cardstock, signed by me. It is yours to keep.</p>
+          <p>You also get a printed ownership certificate mailed to you after the site goes live. Your domain, your login, a QR code to edit -- on cardstock, signed by me. It is yours to keep.</p>
         </div>
 
         <div class="signature-block">
@@ -188,7 +191,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 
 
     <section class="proof-section fade-in">
       <div class="wrap">
-        <h2 style="text-align:center;margin-bottom:8px">Proof — live sites I have rebuilt</h2>
+        <h2 style="text-align:center;margin-bottom:8px">Proof -- live sites I have rebuilt</h2>
         <p style="text-align:center;color:var(--muted);max-width:520px;margin:0 auto 24px">Real Filipino organizations. Real photos. Click any to explore.</p>
         <div class="proof-grid">
           <a class="proof-card" href="../demo/fanhs-san-francisco/" target="_blank" rel="noopener">

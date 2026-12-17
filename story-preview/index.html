@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A letter from Ari | Free websites for Filipino-owned businesses</title>
+<meta name="description" content="A personal letter from Ariana, a Filipino-American teenager who builds free websites for Filipino-owned businesses. Real sites, no strings, you own it.">
+<meta property="og:title" content="A letter from Ari — Free websites for Filipino-owned businesses">
+<meta property="og:description" content="Real sites built by one of us, for all of us. Free to start. You only pay for your domain.">
+<link rel="icon" href="../data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%227%22 fill=%22%23f2b705%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1c1917;
+  --muted: #57534e;
+  --line: #e7e2d9;
+  --bg: #fbf8f3;
+  --sun: #f2b705;
+  --red: #c8102e;
+  --blue: #0038a8;
+  --card: #ffffff;
+  --paper: #fefcf7;
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.2; margin: 0 }
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
+a:hover { color: var(--blue) }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px }
+header { padding: 24px 0 8px }
+.logo { font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-size: 16px }
+.logo svg { width: 20px; height: 20px }
+
+.letter { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; margin: 0 0 32px; position: relative }
+.letter-inner { padding: 48px 40px 56px; max-width: 100% }
+
+@media (max-width: 640px) {
+  .letter-inner { padding: 32px 20px 40px }
+}
+
+.salutation { margin-bottom: 24px; font-size: 18px }
+.body-text { font-size: 18px; line-height: 1.8; color: var(--ink) }
+.body-text p { margin: 0 0 18px }
+.body-text p:last-child { margin-bottom: 0 }
+.body-text strong { font-weight: 600 }
+
+.photo-frame {
+  float: right;
+  width: 160px;
+  height: 200px;
+  border: 2px solid var(--line);
+  border-radius: 4px;
+  margin-left: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #faf8f3;
+  position: relative;
+}
+.photo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px dashed var(--muted);
+  border-radius: 2px;
+}
+.photo-label {
+  position: relative;
+  z-index: 1;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.4;
+  padding: 0 12px;
+  font-style: italic;
+}
+@media (max-width: 480px) {
+  .photo-frame { float: none; width: 100%; max-width: 280px; height: 180px; margin: 0 auto 24px; display: block }
+}
+
+.signature-block { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line) }
+.signature-img { max-width: 220px; height: auto; display: block }
+.signature-name { font-family: 'Dancing Script', cursive; font-size: 28px; font-weight: 600; color: var(--ink); margin-top: 8px; display: block; line-height: 1.2 }
+.signature-title { font-size: 13px; color: var(--muted); margin-top: 2px; display: block }
+
+.cta-section { text-align: center; padding: 32px 0 16px }
+.cta {
+  display: inline-block;
+  min-height: 52px;
+  padding: 0 32px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 52px;
+  border: 0;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.cta:hover { background: #002d8a }
+.cta:active { transform: scale(0.98) }
+.cta:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px }
+
+.proof-section { padding: 40px 0 0 }
+.proof-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px }
+.proof-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.proof-card:hover { border-color: var(--blue); box-shadow: 0 8px 24px -8px rgba(0,56,168,0.3) }
+.proof-img { width: 100%; height: 160px; object-fit: cover; background: #f3efe8 }
+.proof-info { padding: 16px }
+.proof-info h3 { font-size: 18px; margin-bottom: 4px }
+.proof-info p { font-size: 14px; color: var(--muted); margin: 0 }
+.proof-info .url { font-size: 12px; color: var(--blue); margin-top: 6px; font-family: monospace }
+
+footer { padding: 32px 0 60px; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--line); margin-top: 16px }
+footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 0 8px }
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in { opacity: 0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease }
+  .fade-in.in { opacity: 1; transform: none }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0 }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="Back to main site">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f2b705"/><g stroke="#f2b705" stroke-width="2" stroke-linecap="round"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg>
+      NetClicks by Ari
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article class="letter fade-in">
+      <div class="letter-inner">
+        <div class="photo-frame" aria-hidden="true">
+          <span class="photo-label">Ari's photo goes here</span>
+        </div>
+
+        <p class="salutation">Hi there,</p>
+
+        <div class="body-text">
+          <p>My name is Ariana. I am a Filipino-American teenager who runs NetClicks by Ari, where I build websites for real businesses — bakeries, auto shops, contractors, restaurants, grocery stores — across the US and Canada.</p>
+
+          <p>My family's ancestral home is in the Philippines. I go back to train with the national team's coach as an honorary team member. Those trips taught me what kapwa means — that we are not separate from each other. When one of us wins, we all win.</p>
+
+          <p>I started this because too many Filipino-owned businesses are invisible online. People search for pandesal, for a mechanic who speaks Tagalog, for a turo-turo nearby — and they find nothing. Or they find a broken Facebook page. That costs our community money every single day.</p>
+
+          <p>So I build you a real website. Free. You own it. The only cost is your domain, about twelve dollars a year, paid to the domain company in your name. No monthly fee. No contract. No upsell unless you ask for one.</p>
+
+          <p>Why free? Honestly: it builds my portfolio, it helps my community, and sometimes the people I help send me referrals. If you later want help getting more customers — local SEO, showing up in AI search, review requests — that is a paid add-on. Only if you want it. No pressure.</p>
+
+          <p>You also get a printed ownership certificate mailed to you after the site goes live. Your domain, your login, a QR code to edit — on cardstock, signed by me. It is yours to keep.</p>
+        </div>
+
+        <div class="signature-block">
+          <img class="signature-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120'%3E%3Cpath d='M20 80 Q60 30 100 50 T180 40 T260 60 T340 50 T380 70' stroke='%231c1917' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" alt="Ariana" aria-hidden="true">
+          <span class="signature-name">Ariana</span>
+          <span class="signature-title">NetClicks by Ari</span>
+        </div>
+      </div>
+    </article>
+
+    <section class="proof-section fade-in">
+      <div class="wrap">
+        <h2 style="text-align:center;margin-bottom:8px">Proof — live sites I have rebuilt</h2>
+        <p style="text-align:center;color:var(--muted);max-width:520px;margin:0 auto 24px">Real Filipino organizations. Real photos. Click any to explore.</p>
+        <div class="proof-grid">
+          <a class="proof-card" href="../demo/fanhs-san-francisco/" target="_blank" rel="noopener">
+            <img class="proof-img" src="../demo/fanhs-san-francisco/img/p0.jpg" alt="FANHS San Francisco chapter event" loading="lazy">
+            <div class="proof-info">
+              <h3>FANHS San Francisco</h3>
+              <p>Filipino American National Historical Society chapter</p>
+              <span class="url">ari-builds.github.io/free-filipino-business-sites/demo/fanhs-san-francisco/</span>
+            </div>
+          </a>
+          <a class="proof-card" href="../demo/fanhs-new-jersey/" target="_blank" rel="noopener">
+            <img class="proof-img" src="../demo/fanhs-new-jersey/img/p0.jpg" alt="FANHS New Jersey chapter event" loading="lazy">
+            <div class="proof-info">
+              <h3>FANHS New Jersey</h3>
+              <p>Filipino American National Historical Society chapter</p>
+              <span class="url">ari-builds.github.io/free-filipino-business-sites/demo/fanhs-new-jersey/</span>
+            </div>
+          </a>
+          <a class="proof-card" href="../demo/fanhs-sacramento-delta/" target="_blank" rel="noopener">
+            <img class="proof-img" src="../demo/fanhs-sacramento-delta/img/p0.jpg" alt="FANHS Sacramento Delta chapter event" loading="lazy">
+            <div class="proof-info">
+              <h3>FANHS Sacramento Delta</h3>
+              <p>Filipino American National Historical Society chapter</p>
+              <span class="url">ari-builds.github.io/free-filipino-business-sites/demo/fanhs-sacramento-delta/</span>
+            </div>
+          </a>
+          <a class="proof-card" href="../demo/fanhs-oregon/" target="_blank" rel="noopener">
+            <img class="proof-img" src="../demo/fanhs-oregon/img/p0.jpg" alt="FANHS Oregon chapter event" loading="lazy">
+            <div class="proof-info">
+              <h3>FANHS Oregon</h3>
+              <p>Filipino American National Historical Society chapter</p>
+              <span class="url">ari-builds.github.io/free-filipino-business-sites/demo/fanhs-oregon/</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section fade-in">
+      <a class="cta" href="../#start">Get my free site</a>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    NetClicks by Ari &middot; <a href="mailto:netclicksbyari@gmail.com">netclicksbyari@gmail.com</a> &middot; <a href="https://netclicksbyari.tech">netclicksbyari.tech</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

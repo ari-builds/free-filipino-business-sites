@@ -1,0 +1,4 @@
+panel.webp: https://commons.wikimedia.org/w/index.php?curid=25772231 | License: BY-SA 3.0 | Creator: Kevin Kiefuik | via Openverse/Flickr
+evcharger.webp: https://commons.wikimedia.org/wiki/File:03.09.13_Brighton_442.417_(9676308264).jpg | License: CC BY-SA 2.0 | Creator: Phil Richards from London, UK | via Wikimedia Commons
+wiring.webp: https://commons.wikimedia.org/w/index.php?curid=130775924 | License: BY-SA 4.0 | Creator: Fredquint | via Openverse/Flickr
+lighting.webp: https://commons.wikimedia.org/w/index.php?curid=175988120 | License: BY-SA 2.0 | Creator: Warren LeMay from Chicago, IL, United States | via Openverse/Flickr

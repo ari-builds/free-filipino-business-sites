@@ -1,0 +1,4 @@
+dining.webp: https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1910)_(18156185431).jpg | License: No restrictions | Creator: Internet Archive Book Images
+exterior2.webp: https://commons.wikimedia.org/wiki/File:Beath_Dickey_House_Exterior_2018.jpg | License: CC BY-SA 4.0 | Creator: Atlien1996
+hero.webp: https://commons.wikimedia.org/wiki/File:-House_Painter_Wearing_a_Cap_and_Holding_a_Paint_Brush-_MET_DP700199.jpg | License: CC0 | Creator: Unknown authorUnknown author
+prep.webp: https://commons.wikimedia.org/w/index.php?curid=68435701 | License: by-sa | Creator: Madhuribhaduri | License URL: https://creativecommons.org/licenses/by-sa/4.0/

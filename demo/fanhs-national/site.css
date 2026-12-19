@@ -1,0 +1,30 @@
+/* FANHS National - Generated unique styles */
+:root { --accent: #6dd5ed; --soft: #2a9d8f; --muted: #1d3557; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { font-family: var(--font-body), system-ui, -apple-system, sans-serif; background: var(--muted); color: #111; min-height: 100vh; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
+section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 768px) { section { padding: 5rem 2rem; } }
+
+
+/* FANHS - Vertical timeline pillar */
+:root { --font-display: 'Fraunces', serif; --font-body: 'DM Sans', sans-serif; }
+.timeline { list-style: none; padding-left: 2rem; border-left: 3px solid var(--accent); }
+.timeline__item { position: relative; padding-bottom: 2.5rem; }
+.timeline__item::before { content: ''; position: absolute; left: -2.7rem; top: 0.5rem; width: 1rem; height: 1rem; background: var(--accent); border-radius: 50%; }
+.timeline__num { position: absolute; left: -2.5rem; top: 0.5rem; font: 700 1.2rem var(--font-display); color: var(--muted); }
+.timeline__title { font: 700 1.3rem var(--font-display); color: var(--soft); margin-bottom: 0.5rem; }
+.timeline__desc { color: #444; line-height: 1.7; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s cubic-bezier(0.4,0,0.2,1), transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
+button:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--accent); color: var(--muted); }
+.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }
+button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
+button:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--accent); color: var(--muted); }
+.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }

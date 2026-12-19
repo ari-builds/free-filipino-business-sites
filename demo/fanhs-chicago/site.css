@@ -1,0 +1,24 @@
+/* FANHS Greater Chicago - Generated unique styles */
+:root { --accent: #9b59b6; --soft: #8e44ad; --muted: #2c3e50; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { font-family: var(--font-body), system-ui, -apple-system, sans-serif; background: var(--muted); color: #111; min-height: 100vh; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
+section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 768px) { section { padding: 5rem 2rem; } }
+
+
+/* FANHS San Francisco - Manilatown memory map */
+:root { --font-display: 'Merriweather', serif; --font-body: 'Source Sans 3', sans-serif; }
+.timeline.horizontal { display: flex; gap: 2rem; padding: 1rem 0; scroll-snap-type: x mandatory; }
+.timeline__item { flex: 0 0 280px; scroll-snap-align: start; padding: 1.5rem; background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); text-align: center; }
+.timeline__item h3 { font: 700 1.1rem var(--font-display); color: var(--soft); margin-bottom: 0.5rem; }
+.timeline__item p { color: #555; font-size: 0.95rem; }
+.map-strip { overflow-x: auto; padding: 1rem 0; }
+.map-strip img { height: 200px; border-radius: 8px; }
+button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
+button:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--accent); color: var(--muted); }
+.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }

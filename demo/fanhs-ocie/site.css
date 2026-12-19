@@ -1,0 +1,25 @@
+/* FANHS Orange County & IE - Generated unique styles */
+:root { --accent: #95a5a6; --soft: #7f8c8d; --muted: #2c3e50; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { font-family: var(--font-body), system-ui, -apple-system, sans-serif; background: var(--muted); color: #111; min-height: 100vh; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
+section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 768px) { section { padding: 5rem 2rem; } }
+
+
+/* FANHS Sacramento Delta - Delta roots chronicle */
+:root { --font-display: 'Cormorant Garamond', serif; --font-body: 'Inter', sans-serif; }
+.river-timeline { position: relative; padding: 2rem 0; }
+.river-timeline::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 3px; background: linear-gradient(to bottom, var(--accent), var(--soft)); transform: translateX(-50%); border-radius: 2px; }
+.river__point { position: relative; display: flex; align-items: center; padding: 1.5rem; margin: 1rem 0; }
+.river__point:nth-child(odd) { justify-content: flex-end; padding-right: calc(50% + 2rem); }
+.river__point:nth-child(even) { justify-content: flex-start; padding-left: calc(50% + 2rem); }
+.river__point::before { content: ''; position: absolute; left: 50%; transform: translateX(-50%); width: 1.5rem; height: 1.5rem; background: var(--accent); border: 4px solid white; border-radius: 50%; box-shadow: 0 0 0 3px var(--accent); z-index: 1; }
+.river__point span { background: white; padding: 1rem 1.5rem; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); font: 500 1rem var(--font-body); color: var(--muted); white-space: nowrap; }
+button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
+button:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--accent); color: var(--muted); }
+.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }

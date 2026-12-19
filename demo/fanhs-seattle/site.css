@@ -1,0 +1,26 @@
+/* FANHS Greater Seattle - Generated unique styles */
+:root { --accent: #3498db; --soft: #2980b9; --muted: #2c3e50; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { font-family: var(--font-body), system-ui, -apple-system, sans-serif; background: var(--muted); color: #111; min-height: 100vh; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
+section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
+@media (min-width: 768px) { section { padding: 5rem 2rem; } }
+
+
+/* FANHS Santa Clara - Silicon Valley storylab */
+:root { --font-display: 'Syne', sans-serif; --font-body: 'Inter', sans-serif; }
+.tabs { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.tab-btn { padding: 0.75rem 1.5rem; background: var(--soft); border: none; border-radius: 999px; font: 600 1rem var(--font-body); color: var(--muted); cursor: pointer; transition: all 0.2s; }
+.tab-btn.active, .tab-btn:hover { background: var(--accent); color: white; }
+.metrics { display: grid; gap: 1.5rem; }
+@media (min-width: 700px) { .metrics { grid-template-columns: repeat(3, 1fr); } }
+.metric { text-align: center; padding: 2rem; background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+.metric strong { display: block; font: 800 3rem var(--font-display); color: var(--accent); line-height: 1; }
+.metric span { font: 500 1rem var(--font-body); color: #666; }
+button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
+button:hover { transform: translateY(-2px); }
+.btn--primary { background: var(--accent); color: var(--muted); }
+.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }

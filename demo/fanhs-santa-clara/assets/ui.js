@@ -1,0 +1,87 @@
+/* Shared site UI: chat assistant. Needs <body data-site="..."> */
+(function(){
+  const d=document,site=d.body.dataset.site,API='https://superagent-bd01ce0e.base44.app/functions/siteChat';
+  const CFG={
+    fanhs-national:{
+      name:'FANHS National',
+      hi:"Hi! Ask me about Filipino American history, FANHS programs, or how to join.",
+      chips:['What is FAH Month?','How do I join FANHS?','Where are the archives?'],
+      cta:['Contact us','contact.html']
+    },
+    grandascension:{
+      name:'Grand Ascension',
+      hi:"Hi! Ask me how credit restoration works here.",
+      chips:['When do I pay?','How does it work?','Do you serve Boston?'],
+      cta:['Book a free review','contact.html']
+    },
+    netclicks:{
+      name:'NetClicks by Ari',
+      hi:"Hi, I'm Ari's assistant. Ask about sites, leads or how we get paid.",
+      chips:['How do result-based ads work?','What is Permit Watch?','Is this a fit for my business?'],
+      cta:['Apply','apply.html']
+    }
+  }[site]||{name:'',hi:'Hi! How can I help?',chips:[],cta:['Contact','contact.html']};
+
+  /* ---- chat ---- */
+  const w=d.createElement('div');w.className='cw';w.innerHTML=`<button class="cw-btn" aria-label="Chat"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Ask a question</span></button>
+  <div class="cw-pan" role="dialog" aria-label="Chat"><div class="cw-top"><b>${CFG.name}</b><small><i></i>Usually replies instantly</small><button class="cw-x" aria-label="Close">&times;</button></div>
+  <div class="cw-log"></div><div class="cw-chips">${CFG.chips.map(c=>`<button>${c}</button>`).join('')}</div>
+  <form class="cw-in"><input placeholder="Type a question&hellip;" maxlength="500" aria-label="Message"><button aria-label="Send">&rsaquo;</button></form><div class="cw-note">AI assistant. For anything important, <a href="${CFG.cta[1]}">${CFG.cta[0].toLowerCase()}</a>.</div></div>`;
+  d.body.appendChild(w);
+  const log=w.querySelector('.cw-log'),inp=w.querySelector('input'),hist=JSON.parse(sessionStorage.getItem('cw-'+site)||'[]');
+  const add=(r,t)=>{const p=d.createElement('div');p.className='m '+r;p.textContent=t;log.appendChild(p);log.scrollTop=log.scrollHeight;return p};
+  if(!hist.length)add('assistant',CFG.hi);else hist.forEach(m=>add(m.role,m.content));
+  const open=o=>{w.classList.toggle('open',o);if(o)setTimeout(()=>inp.focus(),200)};
+  w.querySelector('.cw-btn').onclick=()=>open(true);w.querySelector('.cw-x').onclick=()=>open(false);
+  async function send(t){t=t.trim();if(!t)return;w.querySelector('.cw-chips').style.display='none';add('user',t);hist.push({role:'user',content:t});inp.value='';
+    const ty=add('assistant typing','');ty.innerHTML='<i></i><i></i><i></i>';
+    try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({site,messages:hist})});const j=await r.json();ty.remove();const msg=j.reply||'Sorry, try the contact page.';add('assistant',msg);hist.push({role:'assistant',content:msg})}
+    catch(e){ty.remove();add('assistant',"I can't connect right now. Please use the contact page.")}
+    sessionStorage.setItem('cw-'+site,JSON.stringify(hist.slice(-20)))};
+  w.querySelector('form').onsubmit=e=>{e.preventDefault();send(inp.value)};w.querySelectorAll('.cw-chips button').forEach(c=>c.onclick=()=>send(c.textContent));
+})();
+
+/* smooth inertia scroll, same settings Azends uses (Lenis lerp .1) */
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(pointer:coarse)').matches)return;const s=document.createElement('script');s.src='https://unpkg.com/lenis@1.1.13/dist/lenis.min.js';s.onload=()=>{const l=new Lenis({lerp:.1});const raf=t=>{l.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);window.__lenis=l};document.head.appendChild(s)})();
+
+/* Flip cards: tap to flip, tap again to flip back, on every page */
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.flip').forEach(function(f){f.onclick=function(){f.classList.toggle('on')};});});
+
+/* Dec 13: fade floating buttons while scrolling so they never sit on top of text */
+(function(){var t;addEventListener('scroll',function(){document.body.classList.add('ga-scrolling');clearTimeout(t);t=setTimeout(function(){document.body.classList.remove('ga-scrolling')},500)},{passive:true})})();
+
+/* Dec 15: Google pill fades while scrolling on phones (no body-class observers, no loops) */
+(function(){var t;addEventListener('scroll',function(){if(innerWidth>768)return;var p=document.querySelector('.gpref');if(!p)return;p.style.opacity='0';clearTimeout(t);t=setTimeout(function(){p.style.opacity=''},600)},{passive:true})})();
+
+/* Dec 15: global reveal. Plays early, replays when a section re-enters (down and up), never leaves content hidden. */
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.rv,.map,.gauge,.letter,.case .cs,.steps li,.flip,.city,.review-card'));
+  if(!els.length)return;
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});return;
+  }
+  var isFullyOut=function(el){
+    var r=el.getBoundingClientRect();
+    return r.bottom<=0||r.top>=window.innerHeight;
+  };
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var target=e.target;
+      if(e.isIntersecting){
+        target.classList.add('in');
+      }else if(isFullyOut(target)){
+        target.classList.remove('in');
+      }
+    });
+  },{threshold:0.02,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+  // Immediate check for elements already in view
+  setTimeout(function(){
+    els.forEach(function(e){
+      var r=e.getBoundingClientRect();
+      if(r.top<innerHeight&&r.bottom>0)e.classList.add('in');
+    });
+  },0);
+  // Failsafe: reveal all after 3s
+  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3000);
+})();

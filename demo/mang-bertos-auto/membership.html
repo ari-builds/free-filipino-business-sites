@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mang Berto's Service Reminders - Free maintenance tracking for your vehicle. Get email/text reminders for oil changes, tire rotations, inspections, and more. Never miss service again.">
+  <title>Service Reminders | Mang Berto's Auto Repair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/mobile-menu.css">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    :root { --hero-image: url('img/hero.webp'); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Mang Berto's Auto Repair",
+    "description": "Free vehicle maintenance reminder service for San Jose drivers.",
+    "url": "https://mangbertosauto.example.com/membership.html",
+    "telephone": "+1-408-555-0199",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1845 S Winchester Blvd",
+      "addressLocality": "San Jose",
+      "addressRegion": "CA",
+      "postalCode": "95128",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+</head>
+<body data-page="membership" data-site="mangbertos">
+  <header>
+    <div class="wrap">
+      <a href="index.html" class="site-brand" aria-label="Mang Berto's Auto Repair - home">
+        <span class="brand-mark" aria-hidden="true">MB</span>
+        <span class="brand-name">Mang Berto's<span>Auto Repair</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="nav-group">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="reviews.html">Reviews</a>
+        </div>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <div class="nav-group">
+          <a href="about.html">Our Story</a>
+          <a href="membership.html" class="current">Service Reminders</a>
+        </div>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <div class="nav-group">
+          <a href="visit.html">Location &amp; Hours</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__overlay"></div>
+      <div class="hero__content wrap">
+        <div class="hero__kicker">Free for All Drivers</div>
+        <h1 id="hero-title" class="hero__title">Service Reminders</h1>
+        <p class="hero__sub">Never miss an oil change, tire rotation, or inspection again. We'll track your maintenance schedule and notify you when service is due.</p>
+      </div>
+    </section>
+
+    <section class="section rv" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <header class="section__header">
+          <div class="section__kicker">Why Sign Up?</div>
+          <h2 id="benefits-title" class="section__title">Your Vehicle's Personal Assistant</h2>
+        </header>
+        <div class="grid grid--3">
+          <article class="rv" style="text-align:center; padding: 2rem; background: var(--bg-elevated); border: 1px solid var(--line); border-radius: 16px;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">📅</div>
+            <h3 style="font-size:1.25rem; margin-bottom:0.5rem;">Automatic Scheduling</h3>
+            <p style="color:var(--mute);">We calculate intervals based on your vehicle, driving habits, and manufacturer recommendations.</p>
+          </article>
+          <article class="rv" style="transition-delay: 0.1s; text-align:center; padding: 2rem; background: var(--bg-elevated); border: 1px solid var(--line); border-radius: 16px;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">📱</div>
+            <h3 style="font-size:1.25rem; margin-bottom:0.5rem;">Multi-Channel Alerts</h3>
+            <p style="color:var(--mute);">Email, SMS, or both. Customize timing: 2 weeks before, 1 week, day of, or overdue only.</p>
+          </article>
+          <article class="rv" style="transition-delay: 0.2s; text-align:center; padding: 2rem; background: var(--bg-elevated); border: 1px solid var(--line); border-radius: 16px;">
+            <div style="font-size:2.5rem; margin-bottom:1rem;">🔧</div>
+            <h3 style="font-size:1.25rem; margin-bottom:0.5rem;">Full Service History</h3>
+            <p style="color:var(--mute);">Digital record of every visit — invoices, photos, recommendations. Great for resale value.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" aria-labelledby="signup-title" style="background: var(--bg-elevated);">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="signup-title" class="section__title">Sign Up in 30 Seconds</h2>
+          <p class="section__desc">Free. No spam. Unsubscribe anytime. Your data stays private — never sold.</p>
+        </header>
+        <form class="membership-form rv" id="reminder-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="owner-name">Your Name</label>
+            <input type="text" class="form-input" id="owner-name" name="owner_name" placeholder="Juan Dela Cruz" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input type="email" class="form-input" id="email" name="email" placeholder="juan@email.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">Phone (Optional — for SMS)</label>
+            <input type="tel" class="form-input" id="phone" name="phone" placeholder="(408) 555-0123" autocomplete="tel">
+          </div>
+          <fieldset class="form-group">
+            <legend class="form-label">Preferred Contact</legend>
+            <div style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
+              <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer; font-weight:400; color:var(--ink);">
+                <input type="radio" name="contact_method" value="email" checked style="accent-color:var(--brand);"> Email only
+              </label>
+              <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer; font-weight:400; color:var(--ink);">
+                <input type="radio" name="contact_method" value="sms" style="accent-color:var(--brand);"> SMS only
+              </label>
+              <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer; font-weight:400; color:var(--ink);">
+                <input type="radio" name="contact_method" value="both" style="accent-color:var(--brand);"> Both
+              </label>
+            </div>
+          </fieldset>
+          <div class="form-group">
+            <label class="form-label" for="vehicle">Vehicle</label>
+            <input type="text" class="form-input" id="vehicle" name="vehicle" placeholder="e.g., 2018 Honda Civic, 85,000 mi" required autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="vin">VIN (Optional — for precise scheduling)</label>
+            <input type="text" class="form-input" id="vin" name="vin" placeholder="1HGCM82633A123456" maxlength="17" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="mileage">Current Mileage</label>
+            <input type="number" class="form-input" id="mileage" name="mileage" placeholder="85000" min="0" max="999999" step="1" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="last-service">Last Service Date (Approximate)</label>
+            <input type="month" class="form-input" id="last-service" name="last_service" autocomplete="off">
+          </div>
+          <button type="submit" class="btn btn--primary form-submit" style="width:100%; margin-top:0.5rem;">Start My Free Reminders</button>
+          <p style="font-size:0.8rem; color:var(--mute); text-align:center; margin-top:1rem;">By signing up, you agree to receive maintenance reminders from Mang Berto's Auto Repair. <a href="#" style="color:var(--brand);">Privacy Policy</a></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section rv" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="features-title" class="section__title">What You'll Get Reminders For</h2>
+        </header>
+        <div class="grid grid--2">
+          <div class="rv" style="background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">🛢️ Oil &amp; Filter</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Every 5,000–7,500 mi (synthetic) or 3,000–5,000 mi (conventional)</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Adjusted for severe driving: short trips, dust, towing, extreme temps</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.1s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">🔄 Tire Rotation</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Every 5,000–7,500 mi (with oil changes)</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Includes balance check and pressure adjustment</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.2s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">🛑 Brake Inspection</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Every 12,000 mi or 12 months</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Pad thickness, rotor condition, fluid level and quality</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.3s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">🔋 Battery Test</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Every 12 months after 3 years</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Load test, terminal cleaning, corrosion prevention</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.2s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">❄️ AC Performance</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Every 24 months / spring</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Pressure check, vent temp measurement, leak scan</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.3s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">📋 State Inspection / Smog</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Per CA DMV schedule (biennial)</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Pre-check available to avoid failures</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.4s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">⚙️ Major Services</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Timing belt, transmission, coolant, spark plugs</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Per manufacturer schedule (30k/60k/90k/105k mi)</p>
+          </div>
+          <div class="rv" style="transition-delay: 0.5s; background:var(--bg-elevated); border:1px solid var(--line); border-radius:16px; padding:1.5rem;">
+            <h3 style="margin-bottom:1rem; color:var(--brand);">🚗 Seasonal Prep</h3>
+            <p style="color:var(--mute); margin-bottom:0.5rem;">Pre-summer AC, pre-winter battery &amp; tires</p>
+            <p style="color:var(--mute); font-size:0.9rem;">Wiper blades, washer fluid, light check</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" aria-labelledby="faq-title">
+      <div class="wrap">
+        <header class="section__header">
+          <div class="section__kicker">Common Questions</div>
+          <h2 id="faq-title" class="section__title">Reminder Program FAQs</h2>
+        </header>
+        <div class="faq" itemscope itemtype="https://schema.org/FAQPage">
+          <div class="faq__item rv" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <button class="faq__question" aria-expanded="false"><span itemprop="name">Is this really free? What's the catch?</span><svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="faq__answer"><div class="faq__answer-inner" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Completely free. No catch. We offer it because well-maintained cars break down less, and when they do need repairs, those customers trust us. It's a long-term relationship builder, not a marketing funnel.</p></div></div>
+          </div>
+          <div class="faq__item rv" style="transition-delay: 0.05s;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <button class="faq__question" aria-expanded="false"><span itemprop="name">Do I have to get service at Mang Berto's?</span><svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="faq__answer"><div class="faq__answer-inner" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">No obligation whatsoever. Reminders are for your benefit — use any shop you prefer. But if you do come to us, your history is already in our system for faster service.</p></div></div>
+          </div>
+          <div class="faq__item rv" style="transition-delay: 0.1s;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <button class="faq__question" aria-expanded="false"><span itemprop="name">How do you know when my service is due?</span><svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="faq__answer"><div class="faq__answer-inner" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">We use manufacturer maintenance schedules for your specific year/make/model/engine, adjusted for your reported mileage and driving conditions. If you provide VIN, it's exact.</p></div></div>
+          </div>
+          <div class="faq__item rv" style="transition-delay: 0.15s;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <button class="faq__question" aria-expanded="false"><span itemprop="name">Can I manage multiple vehicles?</span><svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="faq__answer"><div class="faq__answer-inner" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Yes! After signing up, you can add additional vehicles from your account dashboard. Each gets its own schedule and reminders.</p></div></div>
+          </div>
+          <div class="faq__item rv" style="transition-delay: 0.2s;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <button class="faq__question" aria-expanded="false"><span itemprop="name">What if I sell my car or change email?</span><svg class="faq__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+            <div class="faq__answer"><div class="faq__answer-inner" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">Log in to your dashboard to update vehicle info, contact details, or unsubscribe anytime. One-click unsubscribe in every reminder email/text.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-final">
+          <h2 id="cta-title" class="cta-final__title">Take Control of Your Car's Health</h2>
+          <p class="cta-final__desc">Join 2,800+ San Jose drivers who never miss maintenance. Free, forever.</p>
+          <div class="cta-final__actions">
+            <button type="button" class="btn btn--primary" onclick="document.getElementById('reminder-form').scrollIntoView({behavior:'smooth'})">Sign Up Now</button>
+            <a href="visit.html" class="btn btn--ghost">Schedule Service Instead</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer__grid wrap">
+      <div class="footer__brand">
+        <a href="index.html" class="site-brand">
+          <span class="brand-mark" aria-hidden="true">MB</span>
+          <span class="brand-name">Mang Berto's<span>Auto Repair</span></span>
+        </a>
+        <p class="footer__desc">Family-owned since 1995. Honest repairs, fair prices, no upsells. Serving San Jose and the South Bay.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Services">
+        <h3 class="footer__title">Services</h3>
+        <ul class="footer__links">
+          <li><a href="services.html">Oil Changes</a></li>
+          <li><a href="services.html">Brake Repair</a></li>
+          <li><a href="services.html">Engine Diagnostics</a></li>
+          <li><a href="services.html">AC Repair</a></li>
+          <li><a href="services.html">Transmission Service</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Company">
+        <h3 class="footer__title">Company</h3>
+        <ul class="footer__links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="membership.html">Service Reminders</a></li>
+          <li><a href="visit.html">Location &amp; Hours</a></li>
+        </ul>
+      </nav>
+      <div class="footer__contact">
+        <h3 class="footer__title">Visit Us</h3>
+        <ul class="footer__links">
+          <li>1845 S Winchester Blvd</li>
+          <li>San Jose, CA 95128</li>
+          <li><a href="tel:+14085550199">(408) 555-0199</a></li>
+          <li>Mon–Fri 8am–6pm · Sat 8am–4pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom wrap">
+      <p>&copy; <span id="current-year">2026</span> Mang Berto's Auto Repair. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/mobile-menu.js"></script>
+  <script src="assets/menu-init.js"></script>
+  <script src="assets/ui.js"></script>
+  <script src="assets/pref.js" data-domain="mangbertosauto.example.com"></script>
+  <script src="site.js"></script>
+  <script>
+    // Simple form handling demo
+    document.getElementById('reminder-form')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = this.querySelector('.form-submit');
+      var original = btn.textContent;
+      btn.textContent = 'Subscribed! Check your email.';
+      btn.style.background = '#28a745';
+      btn.disabled = true;
+      setTimeout(function() {
+        btn.textContent = original;
+        btn.style.background = '';
+        btn.disabled = false;
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

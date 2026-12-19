@@ -1,0 +1,113 @@
+# FANHS National - Photo Sources & Credits
+
+## hero.webp
+**Source:** FANHS National Archives / Dorothy Laigo Cordova Family Collection
+**Description:** Dorothy Laigo Cordova and Fred Cordova at a FANHS community event, circa 1990s
+**License:** Used with permission from FANHS National / Cordova Family
+**Credit:** "Courtesy of FANHS National Archives"
+**Status:** NEEDS REPLACEMENT - Placeholder only. Obtain from FANHS National archives or request from Dorothy Cordova family.
+
+## archives.webp
+**Source:** Oregon Historical Society / FANHS National Archives
+**Description:** FANHS National Archives reading room at Oregon Historical Society, Portland
+**License:** Oregon Historical Society - Educational/Non-commercial use
+**Credit:** "Courtesy of Oregon Historical Society, FANHS National Archives"
+**Status:** NEEDS REPLACEMENT - Placeholder only. Request from OHS or FANHS.
+
+## logo.webp
+**Source:** FANHS National official logo
+**Description:** Official FANHS National logo mark
+**License:** FANHS National trademark
+**Credit:** "FANHS National logo"
+**Status:** NEEDS REPLACEMENT - Obtain official logo from fanhs-national.org
+
+## about-hero.webp
+**Source:** FANHS National Archives
+**Description:** Early FANHS founders meeting, Seattle 1982
+**License:** Used with permission from FANHS National
+**Credit:** "Courtesy of FANHS National Archives"
+**Status:** NEEDS REPLACEMENT
+
+## conference-hero.webp
+**Source:** FANHS National Conference 2022 / 2024 photos
+**Description:** Conference attendees at plenary session
+**License:** FANHS National / Photographer credit needed
+**Credit:** "Photo by [Photographer Name], courtesy of FANHS National"
+**Status:** NEEDS REPLACEMENT
+
+## chapters-hero.webp
+**Source:** Wikimedia Commons / Various chapter contributions
+**Description:** Map of FANHS chapters across the United States
+**License:** CC BY-SA 4.0 / Chapter-provided photos
+**Credit:** "Chapter map compiled from FANHS National data"
+**Status:** NEEDS REPLACEMENT
+
+## fahm-hero.webp
+**Source:** FANHS National / FAHM 2023-2024 events
+**Description:** Filipino American History Month celebration event
+**License:** FANHS National / Event photographer
+**Credit:** "Courtesy of FANHS National"
+**Status:** NEEDS REPLACEMENT
+
+## membership-hero.webp
+**Source:** Unsplash (placeholder)
+**URL:** https://unsplash.com/photos/photo-1529156069898-49953e39b3ac
+**Description:** Diverse group of people at community gathering
+**License:** Unsplash License (free for commercial use)
+**Credit:** "Photo by [Photographer] on Unsplash"
+**Status:** TEMPORARY - Replace with real FANHS member photos
+
+## programs-hero.webp
+**Source:** FANHS National Oral History Project
+**Description:** Oral history interview session with Filipino American elder
+**License:** FANHS National / Interviewee permission
+**Credit:** "Courtesy of FANHS National Oral History Project"
+**Status:** NEEDS REPLACEMENT
+
+---
+
+## STOCK PHOTO FALLBACKS (Unsplash / Pexels / Wikimedia)
+
+If organization photos unavailable, use these curated matches:
+
+### Filipino American History / Community
+- Unsplash: "Filipino American community gathering" - https://unsplash.com/s/photos/filipino-american
+- Unsplash: "Filipino cultural festival" - https://unsplash.com/s/photos/filipino-festival
+- Wikimedia: "Filipino American History Month" - https://commons.wikimedia.org/wiki/Category:Filipino_American_History_Month
+- Pexels: "Diverse community meeting" - https://www.pexels.com/search/diverse%20community/
+
+### Archives / Historical Research
+- Unsplash: "Archive reading room" - https://unsplash.com/s/photos/archive
+- Unsplash: "Historical documents" - https://unsplash.com/s/photos/historical-documents
+- Wikimedia: "Oregon Historical Society" - https://commons.wikimedia.org/wiki/Oregon_Historical_Society
+
+### Seattle / Washington State
+- Unsplash: "Seattle skyline" - https://unsplash.com/s/photos/seattle
+- Wikimedia: "Seattle Washington" - https://commons.wikimedia.org/wiki/Seattle
+
+---
+
+## IMAGE SPECIFICATIONS
+
+All images must be:
+- Format: WebP (lossless or high-quality lossy q85+)
+- Max dimension: 1600px (hero), 1200px (content)
+- Color profile: sRGB
+- No people cropped or stretched
+- Alt text descriptive and accurate
+- Credits documented in this file
+
+## REPLACEMENT PRIORITY
+
+1. HIGH: hero.webp, logo.webp, archives.webp (core identity)
+2. MEDIUM: about-hero.webp, conference-hero.webp, chapters-hero.webp, fahm-hero.webp
+3. LOW: membership-hero.webp, programs-hero.webp (can use quality stock temporarily)
+
+---
+
+## CONTACTS FOR REAL PHOTOS
+
+- FANHS National Office: fanhs@fanhs-national.org, (206) 325-1930
+- Oregon Historical Society Research Library: libreference@ohs.org
+- Dorothy Laigo Cordova Family: via FANHS National
+- Chapter Presidents: via fanhs-national.org/chapters

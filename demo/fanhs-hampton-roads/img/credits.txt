@@ -1,0 +1,104 @@
+FANHS Hampton Roads - Image Credits & Source Documentation
+============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS Hampton Roads archives, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino Navy stewards aboard ship at Norfolk Naval Base (1900s-1930s)
+   Source: Hampton Roads Naval Museum / National Archives / Naval History and Heritage Command
+   Fallback: Wikimedia Commons - "Filipino mess attendants US Navy" (public domain)
+   Stock alternative: Not applicable - must be historical naval photo
+   Alt text: "Filipino Navy stewards aboard USS Connecticut at Norfolk Naval Base, circa 1910"
+
+2. about.webp - About section / Wave 1 Stewards
+   Preferred: Photo of early Filipino community in Portsmouth/Norfolk East End (1920s-30s)
+   Source: FANHS Hampton Roads archives / Old Dominion University Special Collections
+   Fallback: Wikimedia Commons - "Norfolk Virginia 1920s Filipino community" (if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Early Filipino American community gathering in Portsmouth, Virginia, circa 1930"
+
+3. naval-heritage.webp - Naval Heritage section / Wave 2 WWII & Nurses
+   Preferred: Filipino nurses at Portsmouth Naval Hospital or WWII Filipino sailors at Norfolk
+   Source: Hampton Roads Naval Museum / Portsmouth Naval Hospital archives / Old Dominion University
+   Fallback: National Archives - "Filipino Navy nurses WWII" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino Navy Nurse Corps members at Portsmouth Naval Hospital, 1950s"
+
+4. archives.webp - Archives section
+   Preferred: Interior of Old Dominion University Special Collections or Hampton Roads Naval Museum archive
+   Source: Old Dominion University Libraries photographer / Hampton Roads Naval Museum
+   Fallback: Wikimedia Commons - "Old Dominion University library" (CC-BY-SA)
+   Stock alternative: Unsplash "university archives special collections"
+   Alt text: "Researcher examining Filipino Navy veteran oral histories at ODU Special Collections"
+
+5. symposium.webp - East Coast Symposium
+   Preferred: Previous East Coast Filipino American History Symposium at ODU
+   Source: FANHS Hampton Roads event archives / Old Dominion University
+   Fallback: Pexels "academic conference panel discussion"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at East Coast Filipino American History Symposium, Old Dominion University"
+
+6. fah-month.webp - FAH Month
+   Preferred: Filipino American History Month celebration in Hampton Roads (cultural performance)
+   Source: FANHS Hampton Roads / Filipino American Association of Hampton Roads photos
+   Fallback: Wikimedia Commons - "Filipino festival Virginia" (CC-BY)
+   Stock alternative: Pexels "cultural dance performance"
+   Alt text: "Traditional Filipino tinikling dance at Hampton Roads FAH Month celebration"
+
+7. festival.webp - HR Filipino Festival
+   Preferred: Hampton Roads Filipino American Festival crowd/activities
+   Source: Filipino American Association of Hampton Roads / FANHS Hampton Roads
+   Fallback: Pexels "community festival outdoor"
+   Stock alternative: Unsplash "street festival crowd"
+   Alt text: "Crowd enjoying Filipino food and culture at Hampton Roads Filipino American Festival"
+
+8. cities.webp - Seven Cities
+   Preferred: Map or photo collage of Filipino communities across the seven cities
+   Source: FANHS Hampton Roads neighborhood documentation project
+   Fallback: Wikimedia Commons - "Hampton Roads Virginia map" (CC-BY-SA)
+   Stock alternative: Unsplash "Chesapeake Bay aerial"
+   Alt text: "Map showing Filipino American communities across the seven cities of Hampton Roads"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Hampton Roads office or community center
+   Source: FANHS Hampton Roads chapter
+   Fallback: Pexels "community center building Virginia"
+   Stock alternative: Unsplash "office building entrance"
+   Alt text: "FANHS Hampton Roads community center entrance in Norfolk"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Hampton Roads logo, tagline, and naval heritage visual
+    Source: Custom designed by FANHS Hampton Roads / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Hampton Roads - Preserving Filipino American Naval Heritage in Coastal Virginia"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Hampton Roads chapter for archive access and member photo permissions
+2. Search Hampton Roads Naval Museum digital collections for steward/nurse photos
+3. Search Old Dominion University Digital Collections for Filipino American materials
+4. Search National Archives for Filipino Navy photos (Norfolk/Portsmouth)
+5. Search Naval History and Heritage Command digital collections
+6. Search Wikimedia Commons for relevant historical naval images
+7. Document all sources in this file as images are replaced

@@ -1,0 +1,104 @@
+FANHS Sacramento Delta - Image Credits & Source Documentation
+===============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS Sacramento Delta archives, Little Manila Rising, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of El Dorado Street in Stockton's Little Manila (1930s-1950s)
+   Source: University of the Pacific Holt-Atherton Special Collections / Little Manila Rising archives / FANHS Sacramento Delta archives
+   Fallback: Wikimedia Commons - "Stockton Little Manila El Dorado Street" (if available, CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "El Dorado Street in Stockton's Little Manila, showing Filipino businesses and community life, circa 1940s"
+
+2. about.webp - About section / Wave 1 Little Manila Rising
+   Preferred: Photo of manongs (Filipino elders) in asparagus fields or at a Little Manila community gathering (1920s-40s)
+   Source: UOP Holt-Atherton Special Collections / Filipino American National Historical Society archives / Family collections
+   Fallback: National Archives - "Filipino farmworkers California 1930s" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino farmworkers (manongs) in Sacramento Delta asparagus fields, circa 1930s"
+
+3. little-manila.webp - Little Manila section
+   Preferred: Historic photo of the Filipino Community Center, Rizal Social Club, or hotels on El Dorado Street
+   Source: Little Manila Rising archives / UOP Holt-Atherton / FANHS Sacramento Delta archives
+   Fallback: Wikimedia Commons - "Filipino Community Center Stockton" (if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino Community Center on El Dorado Street, Stockton's Little Manila, circa 1950s"
+
+4. archives.webp - Archives section
+   Preferred: Interior of University of the Pacific Holt-Atherton Special Collections reading room or archive stacks
+   Source: University of the Pacific Libraries photographer / UOP Holt-Atherton
+   Fallback: Wikimedia Commons - "University of the Pacific library" (CC-BY-SA)
+   Stock alternative: Unsplash "university archives special collections"
+   Alt text: "Researcher examining Little Manila Oral History Project materials at UOP Holt-Atherton Special Collections"
+
+5. symposium.webp - Central Valley Symposium
+   Preferred: Previous Central Valley Filipino American History Symposium at University of the Pacific
+   Source: FANHS Sacramento Delta event archives / University of the Pacific
+   Fallback: Pexels "academic conference panel discussion"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at Central Valley Filipino American History Symposium, University of the Pacific"
+
+6. fah-month.webp - FAH Month / Little Manila Festival
+   Preferred: Little Manila Festival in Stockton (cultural performances, community, food)
+   Source: Little Manila Rising / FANHS Sacramento Delta / Filipino American community organizations
+   Fallback: Wikimedia Commons - "Filipino festival Stockton California" (CC-BY)
+   Stock alternative: Pexels "cultural festival performance"
+   Alt text: "Traditional Filipino dance at Little Manila Festival, Stockton, Filipino American History Month"
+
+7. larry-itliong-day.webp - Larry Itliong Day
+   Preferred: Larry Itliong Day commemoration event (speakers, community, historic markers)
+   Source: Little Manila Rising / FANHS Sacramento Delta / Larry Itliong Foundation
+   Fallback: Wikimedia Commons - "Larry Itliong" (CC-BY-SA, if available)
+   Stock alternative: Pexels "commemoration ceremony speech"
+   Alt text: "Community gathering at Larry Itliong Day commemoration, Stockton, October 25"
+
+8. towns.webp - Delta Towns
+   Preferred: Map or photo collage of Filipino communities across Delta towns (Isleton, Walnut Grove, Locke, etc.)
+   Source: FANHS Sacramento Delta neighborhood documentation project
+   Fallback: Wikimedia Commons - "Sacramento Delta California map" (CC-BY-SA)
+   Stock alternative: Unsplash "California delta farmland aerial"
+   Alt text: "Map showing Filipino American communities across Sacramento Delta towns"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Sacramento Delta office or Little Manila Rising community center
+   Source: FANHS Sacramento Delta chapter / Little Manila Rising
+   Fallback: Pexels "community center California"
+   Stock alternative: Unsplash "office building entrance"
+   Alt text: "Little Manila Rising community center entrance, Stockton"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Sacramento Delta logo, tagline, and Little Manila visual
+    Source: Custom designed by FANHS Sacramento Delta / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Sacramento Delta - Preserving Little Manila Roots & Delta Stories"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Sacramento Delta chapter and Little Manila Rising for archive access and photo permissions
+2. Search University of the Pacific Holt-Atherton Digital Collections for Little Manila materials
+3. Search Filipino American National Historical Society digital archives
+4. Search National Archives for Filipino farmworker photos (California 1930s-60s)
+5. Search Larry Itliong Foundation / Cesar Chavez Foundation archives
+6. Search Wikimedia Commons for relevant historical images
+7. Document all sources in this file as images are replaced

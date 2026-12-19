@@ -1,0 +1,21 @@
+Island Pacific Supermarket Image Credits
+======================================
+
+hero.webp - Island Pacific Supermarket interior (source: Island Pacific archives)
+section-1.webp - Produce aisle (source: Island Pacific archives / Unsplash)
+section-2.webp - Frozen aisle (source: Island Pacific archives / Unsplash)
+section-3.webp - Hot food counter (source: Island Pacific archives)
+section-4.webp - Bakery case (source: Island Pacific archives)
+section-5.webp - Weekly ad circular (source: Island Pacific archives)
+section-6.webp - Store exterior (source: Island Pacific archives)
+community-gathering.svg - Community illustration (source: NetClicks design)
+venue-community.svg - Venue map illustration (source: NetClicks design)
+event-workshop.svg - Workshop illustration (source: NetClicks design)
+p0.jpg through p8.jpg - Product photos (source: Island Pacific archives / Unsplash)
+p0.svg through p5.svg - Product illustrations (source: NetClicks design)
+
+Note: This is a demo/preview site. In production, all images would be sourced from:
+- Island Pacific's own store photos and archives
+- Unsplash (free stock) with proper attribution
+- Wikimedia Commons (public domain / CC-licensed)
+- AI-generated only as last resort with disclosure

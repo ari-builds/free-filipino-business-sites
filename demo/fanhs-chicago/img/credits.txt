@@ -1,0 +1,103 @@
+FANHS Chicago - Image Credits & Source Documentation
+=======================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS Chicago archives, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Panoramic photo of Chicago skyline with Filipino community event (Pistahan, FAH Month)
+   Source: FANHS Chicago chapter archives or member photographer
+   Fallback: Wikimedia Commons - Chicago Filipino community events (CC-BY-SA)
+   Stock alternative: Pexels search "Chicago Filipino festival community"
+   Alt text: "Chicago skyline during Filipino American History Month celebration with community gathering"
+
+2. about.webp - About section / Wave 1 Pensionados
+   Preferred: Historical photo of Filipino pensionados at University of Chicago (1903-1930s)
+   Source: University of Chicago Archives / Newberry Library Special Collections
+   Fallback: Wikimedia Commons - "Filipino students United States 1900s" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students at University of Chicago campus, circa 1910s"
+
+3. programs.webp - Programs section / Wave 2 Military & Nurses
+   Preferred: WWII Filipino veterans or 1950s-60s Filipino nurses in Chicago hospitals
+   Source: FANHS Chicago archives / National Archives (Filipino WWII veterans)
+   Fallback: Wikimedia Commons - "Filipino American veterans WWII" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino American WWII veterans at Chicago parade, 1946"
+
+4. archives.webp - Archives section
+   Preferred: Interior of Newberry Library or UIC Richard J. Daley Library Filipino American collection
+   Source: Newberry Library / UIC Library photographer
+   Fallback: Wikimedia Commons - "Newberry Library interior" (CC-BY-SA)
+   Stock alternative: Unsplash "library archives research"
+   Alt text: "Researcher examining Filipino American historical documents at Newberry Library"
+
+5. chapters.webp - Chapters section
+   Preferred: FANHS Chicago chapter meeting or board members photo
+   Source: FANHS Chicago chapter (with member consent)
+   Fallback: Pexels "community meeting diverse group"
+   Stock alternative: Pexels "nonprofit board meeting"
+   Alt text: "FANHS Chicago chapter members at quarterly meeting"
+
+6. symposium.webp - Midwest Symposium
+   Preferred: Previous Midwest Symposium event photo (speakers, attendees)
+   Source: FANHS Chicago event archives
+   Fallback: Pexels "academic conference speaker audience"
+   Stock alternative: Unsplash "conference presentation"
+   Alt text: "Scholar presenting at FANHS Midwest Symposium"
+
+7. fah-month.webp - FAH Month
+   Preferred: FAH Month celebration in Chicago (cultural performances, community)
+   Source: FANHS Chicago / Filipino American Community Center photos
+   Fallback: Wikimedia Commons - "Filipino American History Month celebration" (CC-BY)
+   Stock alternative: Pexels "cultural festival performance"
+   Alt text: "Traditional Filipino dance performance at Chicago FAH Month celebration"
+
+8. neighborhoods.webp - Neighborhoods
+   Preferred: Map or photo collage of Albany Park, Edgewater, North Side Filipino businesses
+   Source: FANHS Chicago neighborhood documentation project
+   Fallback: Google Street View (with attribution) or Wikimedia Chicago neighborhoods
+   Stock alternative: Unsplash "Chicago neighborhood street"
+   Alt text: "Lawrence Avenue Filipino businesses in Albany Park, Chicago"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Chicago office or community center exterior
+   Source: FANHS Chicago chapter
+   Fallback: Pexels "community center building"
+   Stock alternative: Unsplash "office building entrance"
+   Alt text: "FANHS Chicago community center entrance"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Chicago logo, tagline, and key visual
+    Source: Custom designed by FANHS Chicago / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Chicago - Preserving Filipino American History in the Midwest"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Chicago chapter for archive access and member photo permissions
+2. Search Newberry Library digital collections for pensionado-era photos
+3. Search UIC Library Digital Collections for Filipino American materials
+4. Search National Archives for Filipino WWII veteran photos (Chicago)
+5. Search Wikimedia Commons for relevant historical images
+6. Document all sources in this file as images are replaced

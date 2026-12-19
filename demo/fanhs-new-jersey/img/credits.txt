@@ -1,0 +1,104 @@
+FANHS New Jersey - Image Credits & Source Documentation
+==========================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS NJ archives, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino students at Princeton University or early Filipino community in Jersey City (1910s-1930s)
+   Source: Princeton University Archives / Jersey City Free Public Library / FANHS NJ archives
+   Fallback: Wikimedia Commons - "Filipino students Princeton University" (public domain if pre-1928)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students at Princeton University campus, circa 1920s"
+
+2. about.webp - About section / Wave 1 Students
+   Preferred: Photo of early Filipino professionals in Jersey City/Newark (1920s-40s)
+   Source: Jersey City Free Public Library / Newark Public Library / FANHS NJ archives
+   Fallback: Wikimedia Commons - "Jersey City 1920s Filipino community" (if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Early Filipino American professionals in Jersey City, circa 1930"
+
+3. history.webp - History section / Wave 2 Navy & Nurses
+   Preferred: Filipino nurses at Jersey City Medical Center or Navy families in Bayonne (1950s-60s)
+   Source: Jersey City Medical Center archives / Bayonne Historical Society / FANHS NJ archives
+   Fallback: National Archives - "Filipino Navy nurses New Jersey" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino Navy Nurse Corps members at Jersey City Medical Center, 1960s"
+
+4. archives.webp - Archives section
+   Preferred: Interior of Rutgers University Special Collections or Jersey City Free Public Library archive
+   Source: Rutgers University Libraries photographer / Jersey City Free Public Library
+   Fallback: Wikimedia Commons - "Rutgers University library special collections" (CC-BY-SA)
+   Stock alternative: Unsplash "university archives research"
+   Alt text: "Researcher examining Filipino American community archives at Rutgers Special Collections"
+
+5. symposium.webp - Tri-State Symposium
+   Preferred: Previous Tri-State Filipino American History Symposium at Rutgers University
+   Source: FANHS NJ event archives / Rutgers University
+   Fallback: Pexels "academic conference panel discussion"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at Tri-State Filipino American History Symposium, Rutgers University"
+
+6. fah-month.webp - FAH Month
+   Preferred: Filipino American History Month celebration in Jersey City or Bergen County
+   Source: FANHS NJ / Filipino American Association of NJ / Bergen County Filipino organizations
+   Fallback: Wikimedia Commons - "Filipino festival New Jersey" (CC-BY)
+   Stock alternative: Pexels "cultural dance performance"
+   Alt text: "Traditional Filipino dance at Jersey City FAH Month celebration"
+
+7. festival.webp - NJ Filipino Festival
+   Preferred: NJ Filipino Festival in Jersey City (food, culture, community)
+   Source: Filipino American Association of New Jersey / Jersey City Cultural Affairs
+   Fallback: Pexels "community street festival food"
+   Stock alternative: Unsplash "street festival crowd"
+   Alt text: "Crowd enjoying Filipino food at NJ Filipino Festival, Jersey City"
+
+8. counties.webp - Counties
+   Preferred: Map or photo collage of Filipino communities across NJ counties
+   Source: FANHS NJ neighborhood documentation project
+   Fallback: Wikimedia Commons - "New Jersey counties map" (CC-BY-SA)
+   Stock alternative: Unsplash "New Jersey suburban neighborhood"
+   Alt text: "Map showing Filipino American communities across New Jersey counties"
+
+9. contact.webp - Contact section
+   Preferred: FANHS NJ office or community center in Jersey City
+   Source: FANHS New Jersey chapter
+   Fallback: Pexels "community center New Jersey"
+   Stock alternative: Unsplash "office building entrance"
+   Alt text: "FANHS New Jersey community center entrance in Jersey City"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS NJ logo, tagline, and Garden State visual
+    Source: Custom designed by FANHS New Jersey / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS New Jersey - Preserving Filipino American History in the Garden State"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS New Jersey chapter for archive access and member photo permissions
+2. Search Rutgers University Digital Collections for Filipino American materials
+3. Search Jersey City Free Public Library digital collections
+4. Search Princeton University Archives for pensionado records
+5. Search National Archives for Filipino Navy/Nurse photos (Bayonne/Jersey City)
+6. Search Bell Labs / Nokia archives for Filipino engineer photos
+7. Document all sources in this file as images are replaced

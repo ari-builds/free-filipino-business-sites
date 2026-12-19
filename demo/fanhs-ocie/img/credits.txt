@@ -1,0 +1,106 @@
+FANHS Orange County & IE Chapter - Image Credits & Source Documentation
+==============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS National Archives, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino citrus workers in Orange County groves (1910s-1930s)
+   Source: Orange County Archives / UC Irvine Special Collections / CSU Fullerton Center for Oral and Public History / National Archives - "Filipino citrus workers California" (public domain)
+   Fallback: Wikimedia Commons - "Orange County Filipino farmworkers" (CC-BY-SA if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino citrus workers harvesting oranges in Orange County, circa 1920s"
+
+2. section-1.webp - Wave 1: Citrus Groves & Vineyards (1900-1920)
+   Preferred: Filipino pensionados at UC Berkeley/Stanford or early settlers in Anaheim/Santa Ana
+   Source: UC Berkeley Bancroft Library / Stanford University Archives / Orange County Historical Society
+   Fallback: Wikimedia Commons - "Filipino pensionados California" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students in Southern California, circa 1910s"
+
+3. section-2.webp - Wave 2: Defense Industries & Cannery Workers (1920-1950)
+   Preferred: Filipino defense workers at Douglas Aircraft, Hughes, or El Toro Marine Corps Air Station
+   Source: National Archives - "Filipino defense workers WWII California" / Orange County Archives / San Bernardino County Museum
+   Fallback: Wikimedia Commons - "Filipino aircraft workers WWII" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino American women aircraft workers at Douglas Aircraft, Long Beach, circa 1943"
+
+4. section-3.webp - Wave 3: Suburban Growth & Military Families (1950-1980)
+   Preferred: Filipino military families at El Toro, March AFB, or suburban neighborhoods in Garden Grove/Westminster
+   Source: FANHS OC & IE Chapter archives / March Field Air Museum / Marine Corps Air Station El Toro Historical Foundation
+   Fallback: Pexels "1960s suburban family" / Unsplash "mid-century home California"
+   Stock alternative: Unsplash "suburban neighborhood 1960s"
+   Alt text: "Filipino American family in Garden Grove suburban home, circa 1965"
+
+5. section-4.webp - Wave 4: Cultural Renaissance & Civic Leadership (1980-Present)
+   Preferred: Filipino Cultural Festival at OC Fairgrounds, Little Manila Anaheim, or civic leaders
+   Source: FANHS OC & IE Chapter / Filipino American Library / City of Anaheim archives / OC Register archives
+   Fallback: Pexels "cultural festival California" / Unsplash "community celebration Orange County"
+   Stock alternative: Unsplash "Filipino festival California"
+   Alt text: "Filipino Cultural Festival at OC Fairgrounds, 2010s"
+
+6. about.webp - About section
+   Preferred: FANHS OC & IE Chapter members at work, research, or community event
+   Source: FANHS OC & IE Chapter / Member submissions
+   Fallback: Pexels "nonprofit board meeting" / Unsplash "team collaboration"
+   Stock alternative: Unsplash "diverse team meeting"
+   Alt text: "FANHS Orange County & IE Chapter members preserving Filipino American history"
+
+7. archives.webp - Archives/Research section
+   Preferred: Interior of UC Irvine Special Collections or CSU Fullerton oral history center
+   Source: UC Irvine Libraries / CSU Fullerton Center for Oral and Public History / FANHS National Archives
+   Fallback: Wikimedia Commons - "University of California Irvine library" (CC-BY-SA)
+   Stock alternative: Unsplash "library archives research"
+   Alt text: "Researcher examining Filipino American oral histories at UC Irvine Special Collections"
+
+8. symposium.webp - Events/Symposium section
+   Preferred: Previous Filipino American History Symposium at CSU Fullerton, UCI, or local venue
+   Source: FANHS OC & IE Chapter event archives / CSU Fullerton / UC Irvine
+   Fallback: Pexels "academic conference panel discussion" / Unsplash "university lecture hall"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at Orange County Filipino American History Symposium"
+
+9. contact.webp - Contact section
+   Preferred: FANHS OC & IE Chapter office or Filipino American community center in Anaheim/Garden Grove
+   Source: FANHS OC & IE Chapter / Filipino American Community Center of Orange County
+   Fallback: Pexels "community center California" / Unsplash "office building entrance"
+   Stock alternative: Unsplash "modern office entrance"
+   Alt text: "Filipino American Community Center of Orange County building entrance"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS OC & IE logo, tagline, and SoCal visual (palm trees, citrus, mountains)
+    Source: Custom designed by FANHS OC & IE Chapter / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Orange County & IE Chapter - Preserving Filipino American History from Citrus Groves to Cultural Festivals"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Orange County & IE Chapter for archive access and member photo permissions
+2. Search UC Irvine Libraries Special Collections digital archives
+3. Search CSU Fullerton Center for Oral and Public History digital collections
+3. Search Orange County Archives digital collections
+4. Search San Bernardino County Museum digital archives
+5. Search National Archives for "Filipino defense workers California WWII"
+6. Search March Field Air Museum and MCAS El Toro historical collections
+7. Search Wikimedia Commons for relevant historical images
+8. Document all sources in this file as images are replaced

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tito Rad's Grill reviews - see what guests say about our charcoal-grilled Filipino food, kamayan feasts, and silog breakfasts in Astoria, Queens.">
+  <title>Reviews | Tito Rad's Grill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/mobile-menu.css">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    :root { --hero-image: url('img/hero.webp'); }
+    .review-card { background: var(--bg-elevated); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.5rem; transition: all var(--transition); }
+    .review-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--line-strong); }
+    .review-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    .review-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--brand), var(--gold)); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 1.25rem; flex-shrink: 0; }
+    .review-stars { color: var(--gold); font-size: 1.1rem; letter-spacing: 2px; }
+    .review-text { color: var(--mute); line-height: 1.8; margin-bottom: 1rem; font-style: italic; }
+    .review-meta { display: flex; gap: 1rem; font-size: 0.85rem; color: var(--mute); }
+    .review-meta strong { color: var(--ink); }
+    .platform-badges { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+    .platform-badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--bg-elevated); border: 1px solid var(--line); border-radius: 999px; font-size: 0.9rem; font-weight: 500; color: var(--mute); }
+    .platform-badge:hover { border-color: var(--brand); color: var(--brand); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Tito Rad's Grill",
+    "description": "Guest reviews for Tito Rad's Grill.",
+    "url": "https://titoradsgrill.example.com/reviews.html",
+    "telephone": "+1-718-555-0142",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "42-15 30th Ave",
+      "addressLocality": "Astoria",
+      "addressRegion": "NY",
+      "postalCode": "11103",
+      "addressCountry": "US"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "1247",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Maria Santos"},
+        "datePublished": "2025-11-15",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Best inihaw in Queens! The pork BBQ has that perfect char and the marinade is exactly like my lola's. Kamayan Sunday is a weekly tradition for our family now."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "James Liu"},
+        "datePublished": "2025-10-28",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Kamayan feast is a must-try. We did the for-8 for my birthday and it was incredible — the liempo was melt-in-your-mouth, the bangus perfectly deboned. Staff treated us like family."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Jennifer Park"},
+        "datePublished": "2025-11-03",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Tapsilog at 7 AM hits different. The garlic rice is perfectly crispy, the tapa is tender not tough, and that vinegar dip... chef's kiss. Best breakfast in Astoria hands down."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Carlos Mendez"},
+        "datePublished": "2025-09-22",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Catered our company holiday party — 50 people, on-site grilling. The smell of charcoal and annatto had everyone lined up before it was even ready. Rad and team are pros."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "Aisha Rahman"},
+        "datePublished": "2025-10-12",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Inihaw masterclass with Rad was the best $85 I've spent. Learned the marinade ratios, charcoal zones, basting timing. Then we feasted on what we cooked. 10/10 would do again."
+      },
+      {
+        "@type": "Review",
+        "author": {"@type": "Person", "name": "David Chen"},
+        "datePublished": "2025-08-30",
+        "reviewRating": {"@type": "Rating", "ratingValue": "5", "bestRating": "5"},
+        "reviewBody": "Been coming since the 12-seat counter days. Now they're huge but the food hasn't changed — still the same charcoal kiss, same Lola's marinade. That consistency is rare."
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="reviews" data-site="titorads">
+  <header>
+    <div class="wrap">
+      <a href="index.html" class="site-brand" aria-label="Tito Rad's Grill - home">
+        <span class="brand-mark" aria-hidden="true">TR</span>
+        <span class="brand-name">Tito Rad's<span>Grill</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <div class="nav-group">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="catering.html">Catering</a>
+        </div>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <div class="nav-group">
+          <a href="about.html">Our Story</a>
+          <a href="events.html">Events</a>
+        </div>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <div class="nav-group">
+          <a href="visit.html">Location &amp; Hours</a>
+          <a href="membership.html">VIP Club</a>
+        </div>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__overlay"></div>
+      <div class="hero__content wrap">
+        <div class="hero__kicker">What Our Guests Say</div>
+        <h1 id="hero-title" class="hero__title">Reviews</h1>
+        <p class="hero__sub">4.8★ across 1,200+ reviews. The charcoal doesn't lie.</p>
+      </div>
+    </section>
+
+    <section class="section rv" id="aggregate" style="background: var(--bg-elevated);" aria-labelledby="aggregate-title">
+      <div class="wrap" style="text-align: center; max-width: 600px; margin: 0 auto;">
+        <div style="font-size: 5rem; font-weight: 700; color: var(--brand); line-height: 1; font-family: var(--font-display);">4.8</div>
+        <div class="review-stars" style="font-size: 2rem; margin: 1rem 0;">★★★★★</div>
+        <p style="color: var(--mute); font-size: 1.1rem;">1,247 reviews on Google, Yelp &amp; TripAdvisor</p>
+        <div class="platform-badges" style="justify-content: center; margin-top: 1.5rem;">
+          <span class="platform-badge">Google 4.8★</span>
+          <span class="platform-badge">Yelp 4.7★</span>
+          <span class="platform-badge">TripAdvisor 4.5★</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" id="featured-reviews" aria-labelledby="featured-title">
+      <div class="wrap">
+        <header class="section__header">
+          <h2 id="featured-title" class="section__title">Recent Reviews</h2>
+        </header>
+        <div class="grid grid--2">
+          <article class="review-card rv">
+            <div class="review-header">
+              <div class="review-avatar">MS</div>
+              <div>
+                <div style="font-weight: 600;">Maria Santos</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Best inihaw in Queens! The pork BBQ has that perfect char and the marinade is exactly like my lola's. Kamayan Sunday is a weekly tradition for our family now."</p>
+            <div class="review-meta"><span>Google</span><span>·</span><strong>Nov 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+          <article class="review-card rv" style="transition-delay: 0.1s;">
+            <div class="review-header">
+              <div class="review-avatar">JL</div>
+              <div>
+                <div style="font-weight: 600;">James Liu</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Kamayan feast is a must-try. We did the for-8 for my birthday and it was incredible — the liempo was melt-in-your-mouth, the bangus perfectly deboned. Staff treated us like family."</p>
+            <div class="review-meta"><span>Yelp</span><span>·</span><strong>Oct 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+          <article class="review-card rv" style="transition-delay: 0.2s;">
+            <div class="review-header">
+              <div class="review-avatar">JP</div>
+              <div>
+                <div style="font-weight: 600;">Jennifer Park</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Tapsilog at 7 AM hits different. The garlic rice is perfectly crispy, the tapa is tender not tough, and that vinegar dip... chef's kiss. Best breakfast in Astoria hands down."</p>
+            <div class="review-meta"><span>Google</span><span>·</span><strong>Nov 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+          <article class="review-card rv" style="transition-delay: 0.3s;">
+            <div class="review-header">
+              <div class="review-avatar">CM</div>
+              <div>
+                <div style="font-weight: 600;">Carlos Mendez</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Catered our company holiday party — 50 people, on-site grilling. The smell of charcoal and annatto had everyone lined up before it was even ready. Rad and team are pros."</p>
+            <div class="review-meta"><span>Google</span><span>·</span><strong>Sep 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+          <article class="review-card rv" style="transition-delay: 0.4s;">
+            <div class="review-header">
+              <div class="review-avatar">AR</div>
+              <div>
+                <div style="font-weight: 600;">Aisha Rahman</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Inihaw masterclass with Rad was the best $85 I've spent. Learned the marinade ratios, charcoal zones, basting timing. Then we feasted on what we cooked. 10/10 would do again."</p>
+            <div class="review-meta"><span>TripAdvisor</span><span>·</span><strong>Oct 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+          <article class="review-card rv" style="transition-delay: 0.5s;">
+            <div class="review-header">
+              <div class="review-avatar">DC</div>
+              <div>
+                <div style="font-weight: 600;">David Chen</div>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Been coming since the 12-seat counter days. Now they're huge but the food hasn't changed — still the same charcoal kiss, same Lola's marinade. That consistency is rare."</p>
+            <div class="review-meta"><span>Yelp</span><span>·</span><strong>Aug 2025</strong><span>·</span><span>Verified</span></div>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="https://www.google.com/search?q=tito+rads+grill+reviews" target="_blank" rel="noopener" class="btn btn--ghost">Read All Reviews on Google</a>
+          <a href="https://www.yelp.com/biz/tito-rads-grill-astoria" target="_blank" rel="noopener" class="btn btn--ghost" style="margin-left: 1rem;">Read on Yelp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" id="leave-review" style="background: var(--bg-elevated);" aria-labelledby="leave-title">
+      <div class="wrap" style="max-width: 600px; margin: 0 auto; text-align: center;">
+        <header class="section__header">
+          <h2 id="leave-title" class="section__title">Had a Great Meal?</h2>
+          <p class="section__desc">We'd love to hear about it. Your review helps other families find their new favorite spot.</p>
+        </header>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="https://www.google.com/search?q=tito+rads+grill+review" target="_blank" rel="noopener" class="btn btn--primary">Leave a Google Review</a>
+          <a href="https://www.yelp.com/writeareview/biz/tito-rads-grill-astoria" target="_blank" rel="noopener" class="btn btn--ghost">Leave a Yelp Review</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rv" id="cta" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-final">
+          <h2 id="cta-title" class="cta-final__title">Ready for Your Own Review-Worthy Meal?</h2>
+          <p class="cta-final__desc">Walk in for silog, book a kamayan, or schedule a masterclass. The grill's waiting.</p>
+          <div class="cta-final__actions">
+            <a href="menu.html" class="btn btn--primary">View Menu</a>
+            <a href="visit.html" class="btn btn--ghost">Find Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer__grid wrap">
+      <div class="footer__brand">
+        <a href="index.html" class="site-brand">
+          <span class="brand-mark" aria-hidden="true">TR</span>
+          <span class="brand-name">Tito Rad's<span>Grill</span></span>
+        </a>
+        <p class="footer__desc">Family recipes since 1998. Charcoal-grilled Filipino comfort food in Astoria, Queens.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Menu">
+        <h3 class="footer__title">Menu</h3>
+        <ul class="footer__links">
+          <li><a href="menu.html">Silog Breakfasts</a></li>
+          <li><a href="menu.html">Inihaw BBQ</a></li>
+          <li><a href="menu.html">Kamayan Feasts</a></li>
+          <li><a href="menu.html">Merienda Snacks</a></li>
+          <li><a href="catering.html">Catering &amp; Events</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav" aria-label="Company">
+        <h3 class="footer__title">Company</h3>
+        <ul class="footer__links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="events.html">Events &amp; Pop-ups</a></li>
+          <li><a href="membership.html">VIP Club</a></li>
+          <li><a href="visit.html">Location &amp; Hours</a></li>
+        </ul>
+      </nav>
+      <div class="footer__contact">
+        <h3 class="footer__title">Visit Us</h3>
+        <ul class="footer__links">
+          <li>42-15 30th Ave</li>
+          <li>Astoria, NY 11103</li>
+          <li><a href="tel:+17185550142">(718) 555-0142</a></li>
+          <li>Mon–Fri 7am–9pm · Sat–Sun 8am–10pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom wrap">
+      <p>&copy; <span id="current-year">2026</span> Tito Rad's Grill. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/mobile-menu.js"></script>
+  <script src="assets/menu-init.js"></script>
+  <script src="assets/ui.js"></script>
+  <script src="assets/pref.js" data-domain="titoradsgrill.example.com"></script>
+  <script src="site.js"></script>
+</body>
+</html>

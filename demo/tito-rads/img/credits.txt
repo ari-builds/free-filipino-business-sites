@@ -1,0 +1,70 @@
+Tito Rad's Grill - Image Credits
+=================================
+
+hero.webp
+  Source: Generated placeholder (AI-generated Filipino grill storefront with charcoal grill)
+  License: Generated for demo purposes
+  Notes: Replace with actual restaurant storefront photo when available
+
+section-1.webp (Home/Menu - Charcoal grill with BBQ skewers)
+  Source: Unsplash - "BBQ skewers on charcoal grill" by Toa Heftiba
+  URL: https://unsplash.com/photos/6H8jK8qJ5Yw
+  License: Unsplash License (free for commercial use)
+  Author: Toa Heftiba (@heftiba)
+
+section-2.webp (Home/Events/Catering - Kamayan feast)
+  Source: Generated placeholder (AI-generated banana leaf feast spread)
+  License: Generated for demo purposes
+  Notes: Replace with actual kamayan feast photo when available
+
+section-3.webp (Home/About/Menu - Chef at grill / Bangus)
+  Source: Generated placeholder (AI-generated Filipino chef at charcoal grill)
+  License: Generated for demo purposes
+  Notes: Replace with actual chef/grill photos when available
+
+section-4.webp (Home/About/Catering/Events - Tito Rad portrait / Noche Buena)
+  Source: Generated placeholder (AI-generated Filipino grill master portrait)
+  License: Generated for demo purposes
+  Notes: Replace with actual Radolfo Santos photo when available
+
+section-5.webp (Home/Menu/Catering - Pork BBQ / Lechon)
+  Source: Generated placeholder (AI-generated Filipino pork BBQ skewers)
+  License: Generated for demo purposes
+  Notes: Replace with actual pork BBQ closeup when available
+
+section-6.webp (Home/Menu/Catering/Events - Liempo / Halo-halo / Media Noche)
+  Source: Generated placeholder (AI-generated Filipino liempo / halo-halo)
+  License: Generated for demo purposes
+  Notes: Replace with actual product photos when available
+
+All generated placeholder images should be replaced with real photos from:
+- Tito Rad's Grill's own archives (priority)
+- Owner-provided family/business photos
+- Professional food photography of actual dishes
+- Event photos from past catering gigs
+
+When replacing generated images:
+1. Keep same filename (hero.webp, section-1.webp, etc.)
+2. Update this credits.txt with new source info
+3. Ensure WebP format, optimized for web (max 1200px wide, ~85% quality)
+4. Add alt text to HTML referencing actual content
+
+Target real photos needed:
+- Restaurant exterior/storefront (hero)
+- Radolfo "Rad" Santos at the grill (about)
+- Charcoal grill with inihaw skewers (home/menu)
+- Kamayan feast on banana leaves (home/events/catering)
+- Pork BBQ skewers closeup (menu)
+- Chicken Inasal (menu)
+- Bangus Inihaw (menu)
+- Liempo (menu)
+- Lechon Kawalu (catering)
+- Pancit Canton tray (catering)
+- Lumpiang Shanghai (catering)
+- Halo-Halo station (catering/events)
+- Noche Buena feast spread (events)
+- Media Noche spread (events)
+- Kalayaan celebration (events)
+- Team photos: Maya, Tito Boy, Ate Ling (about)
+
+Contact: catering@titoradsgrill.com for photo submissions

@@ -1,0 +1,106 @@
+FANHS Oregon Chapter - Image Credits & Source Documentation
+==============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS Oregon archives, Oregon Historical Society, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino cannery workers on Columbia River at Astoria (1910s-1930s)
+   Source: Oregon Historical Society Research Library / Columbia River Maritime Museum / National Archives - "Filipino cannery workers Columbia River" (public domain)
+   Fallback: Wikimedia Commons - "Astoria Oregon cannery workers" (CC-BY-SA if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino salmon cannery workers on the Columbia River at Astoria, circa 1920s"
+
+2. section-1.webp - Wave 1: Cannery Workers & Early Settlers (1880s-1920s)
+   Preferred: Filipino pensionados at Reed College or University of Oregon, or early settlers in Portland
+   Source: Reed College Archives / University of Oregon Special Collections / Oregon Historical Society
+   Fallback: Wikimedia Commons - "Filipino students Oregon 1910s" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students at Reed College, Portland, circa 1915"
+
+3. section-2.webp - Wave 2: Nurses, Veterans & Professionals (1930s-1960s)
+   Preferred: Filipino nurses at Emanuel Hospital, Good Samaritan, or VA Medical Center Portland (1950s-60s)
+   Source: Legacy Health Archives / Oregon Historical Society / FANHS Oregon Chapter archives / Portland VA Medical Center
+   Fallback: Wikimedia Commons - "Filipino nurses Portland Oregon" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino American nurses at Emanuel Hospital, Portland, circa 1955"
+
+4. section-3.webp - Wave 3: Suburban Growth & Cultural Institutions (1970s-1990s)
+   Preferred: FANHS Oregon Chapter founding members at Oregon Historical Society (1987)
+   Source: FANHS Oregon Chapter archives / Oregon Historical Society / Filipino Community of Portland
+   Fallback: Pexels "community organization meeting" / Unsplash "nonprofit founding members"
+   Stock alternative: Unsplash "diverse team meeting"
+   Alt text: "FANHS Oregon Chapter founding members at Oregon Historical Society, 1987"
+
+5. section-4.webp - Wave 4: Intergenerational Leadership & Digital Archives (2000s-Present)
+   Preferred: FANHS Oregon digital archive project at PSU Library, or FAH Month at Multnomah County Library
+   Source: FANHS Oregon Chapter / Portland State University Library / Multnomah County Library / Oregon Historical Society
+   Fallback: Pexels "digital archive project" / Unsplash "library community event"
+   Stock alternative: Unsplash "modern library technology"
+   Alt text: "FANHS Oregon digital preservation project at Portland State University Library"
+
+6. about.webp - About section
+   Preferred: FANHS Oregon Chapter members at work, oral history recording, or community event
+   Source: FANHS Oregon Chapter / Member submissions
+   Fallback: Pexels "nonprofit board meeting" / Unsplash "team collaboration"
+   Stock alternative: Unsplash "diverse team meeting"
+   Alt text: "FANHS Oregon Chapter members recording oral histories with community elders"
+
+7. archives.webp - Archives/Research section
+   Preferred: Interior of Oregon Historical Society Research Library or PSU Library Special Collections
+   Source: Oregon Historical Society / Portland State University Library / FANHS National Archives
+   Fallback: Wikimedia Commons - "Oregon Historical Society library" (CC-BY-SA)
+   Stock alternative: Unsplash "library archives research"
+   Alt text: "Researcher examining Filipino American collections at Oregon Historical Society Research Library"
+
+8. symposium.webp - Exhibits/Talks section (replaces symposium)
+   Preferred: "Manongs of the Pacific Northwest" exhibit at Oregon Historical Society
+   Source: FANHS Oregon Chapter event archives / Oregon Historical Society
+   Fallback: Pexels "museum exhibit historical" / Unsplash "historical society exhibit"
+   Stock alternative: Unsplash "exhibition opening"
+   Alt text: "Manongs of the Pacific Northwest exhibit at Oregon Historical Society"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Oregon Chapter office or Oregon Historical Society building in Portland
+   Source: FANHS Oregon Chapter / Oregon Historical Society
+   Fallback: Pexels "community center Portland" / Unsplash "office building entrance"
+   Stock alternative: Unsplash "modern office entrance"
+   Alt text: "Oregon Historical Society building, Portland - home of FANHS Oregon archives"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Oregon logo, tagline, and Pacific Northwest visual (Mount Hood, Columbia River, forests)
+    Source: Custom designed by FANHS Oregon Chapter / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Oregon Chapter - Preserving Filipino American History from Columbia River to Silicon Forest"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Oregon Chapter for archive access and member photo permissions
+2. Search Oregon Historical Society Research Library digital collections
+3. Search Portland State University Library Special Collections digital archives
+4. Search Reed College Archives and University of Oregon Special Collections
+5. Search Legacy Health (Emanuel, Good Samaritan) historical archives
+6. Search National Archives for "Filipino cannery workers Columbia River Oregon"
+7. Search Columbia River Maritime Museum collections
+8. Search Wikimedia Commons for relevant historical images
+9. Document all sources in this file as images are replaced

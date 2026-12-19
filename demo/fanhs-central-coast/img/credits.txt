@@ -1,0 +1,105 @@
+FANHS Central Coast Chapter - Image Credits & Source Documentation
+==============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS National Archives at Stanford/UC Berkeley, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino farmworkers in Salinas Valley or Monterey cannery (1910s-1930s)
+   Source: Stanford University Libraries Special Collections / UC Berkeley Bancroft Library / National Archives - "Filipino farmworkers California" (public domain)
+   Fallback: Wikimedia Commons - "Salinas Valley Filipino workers" (CC-BY-SA if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino farmworkers harvesting lettuce in Salinas Valley, circa 1920s"
+
+2. section-1.webp - Wave 1: Early Immigrants (1900-1920)
+   Preferred: Photo of Filipino pensionados at Stanford/UC or early settlers in Monterey/Santa Cruz
+   Source: Stanford University Archives / UC Berkeley Bancroft Library / Monterey County Historical Society
+   Fallback: Wikimedia Commons - "Filipino pensionados Stanford" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students at Stanford University, circa 1910"
+
+3. section-2.webp - Wave 2: Cannery & Agricultural Workers (1920-1940)
+   Preferred: Filipino cannery workers in Monterey or strawberry harvesters in Watsonville/Salinas
+   Source: Monterey County Historical Society / National Archives - "Filipino cannery workers Monterey" / UC Berkeley Bancroft Library
+   Fallback: Wikimedia Commons - "Watsonville Filipino farmworkers" (CC-BY-SA)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino cannery workers on Cannery Row, Monterey, circa 1930s"
+
+4. section-3.webp - Wave 3: Post-War Professionals & Community Building (1940-1960)
+   Preferred: Filipino veterans, nurses, teachers, or community leaders in Central Coast (1950s)
+   Source: FANHS Central Coast Chapter archives / Filipino Community of Salinas / Monterey Peninsula Filipino American Association
+   Fallback: Wikimedia Commons - "Filipino American veterans California" (CC-BY-SA)
+   Stock alternative: Pexels "1950s community gathering"
+   Alt text: "Filipino American community gathering in Salinas, circa 1950s"
+
+5. section-4.webp - Wave 4: Suburban Growth & Civic Engagement (1970-Present)
+   Preferred: Modern Filipino American civic leaders, cultural festivals, or community events on Central Coast
+   Source: FANHS Central Coast Chapter / Filipino Cultural Festival Monterey / Local newspaper archives
+   Fallback: Pexels "cultural festival California" / Unsplash "community event Monterey"
+   Stock alternative: Unsplash "civic engagement community"
+   Alt text: "Filipino American cultural festival in Monterey County, 2010s"
+
+6. about.webp - About section
+   Preferred: FANHS Central Coast Chapter members at work, research, or community event
+   Source: FANHS Central Coast Chapter / Member submissions
+   Fallback: Pexels "nonprofit board meeting" / Unsplash "team collaboration"
+   Stock alternative: Unsplash "diverse team meeting"
+   Alt text: "FANHS Central Coast Chapter members preserving Filipino American history"
+
+7. archives.webp - Archives/Research section
+   Preferred: Interior of Stanford/UC Berkeley library special collections or FANHS archives
+   Source: Stanford Libraries photographer / UC Berkeley Bancroft Library / FANHS National Archives
+   Fallback: Wikimedia Commons - "Stanford University library special collections" (CC-BY-SA)
+   Stock alternative: Unsplash "library archives research"
+   Alt text: "Researcher examining Filipino American archives at Stanford Special Collections"
+
+8. symposium.webp - Events/Symposium section
+   Preferred: Previous Filipino American History Symposium at CSU Monterey Bay or local university
+   Source: FANHS Central Coast Chapter event archives / CSU Monterey Bay / UC Santa Cruz
+   Fallback: Pexels "academic conference panel discussion" / Unsplash "university lecture hall"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at Central Coast Filipino American History Symposium"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Central Coast Chapter office or Filipino Community Center in Salinas/Monterey
+   Source: FANHS Central Coast Chapter / Filipino Community Center of Salinas Valley
+   Fallback: Pexels "community center California" / Unsplash "office building entrance"
+   Stock alternative: Unsplash "modern office entrance"
+   Alt text: "Filipino Community Center of Salinas Valley building entrance"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Central Coast logo, tagline, and Central Coast visual (coastline, redwoods, agriculture)
+    Source: Custom designed by FANHS Central Coast Chapter / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Central Coast Chapter - Preserving Filipino American History from Fields to Coast"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Central Coast Chapter for archive access and member photo permissions
+2. Search Stanford University Libraries Special Collections digital archives (Filipino American collections)
+3. Search UC Berkeley Bancroft Library digital collections
+4. Search Monterey County Historical Society digital archives
+5. Search CSU Monterey Bay / UC Santa Cruz digital collections
+6. Search National Archives for "Filipino farmworkers California" / "Filipino cannery workers Monterey"
+7. Search Wikimedia Commons for relevant historical images
+8. Document all sources in this file as images are replaced

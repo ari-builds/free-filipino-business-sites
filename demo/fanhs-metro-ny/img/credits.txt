@@ -1,0 +1,105 @@
+FANHS Metro New York - Image Credits & Source Documentation
+==============================================================
+
+REPLACEMENT PRIORITY ORDER:
+1. Organization's own photos (FANHS Metro NY archives, member submissions, event photos)
+2. Wikimedia Commons (public domain / CC-BY-SA historical photos)
+3. Pexels / Unsplash (high-quality relevant stock)
+4. AI-generated (last resort, clearly labeled)
+
+TARGET IMAGES TO REPLACE:
+-------------------------
+
+1. hero.webp - Hero background
+   Preferred: Historic photo of Filipino students at Columbia University or early Filipino community in Woodside (1910s-1930s)
+   Source: Columbia University Archives / Queens Library Archives / FANHS Metro NY archives
+   Fallback: Wikimedia Commons - "Filipino students Columbia University" (public domain if pre-1928)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino pensionado students at Columbia University campus, circa 1920s"
+
+2. about.webp - About section / Wave 1 Scholars & Seafarers
+   Preferred: Photo of early Filipino community near Brooklyn Navy Yard or Manhattan (1920s-40s)
+   Source: Center for Brooklyn History / New-York Historical Society / FANHS Metro NY archives
+   Fallback: Wikimedia Commons - "Brooklyn Navy Yard Filipino" (if available)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Early Filipino American seamen and families near Brooklyn Navy Yard, circa 1930"
+
+3. history.webp - History section / Wave 2 Nurses & UN
+   Preferred: Filipino nurses at Bellevue Hospital or UN Filipino staff (1950s-60s)
+   Source: Bellevue Hospital Archives / UN Archives / NYU Tamiment Library / FANHS Metro NY archives
+   Fallback: National Archives - "Filipino nurses New York City" (public domain)
+   Stock alternative: Not applicable - must be historical
+   Alt text: "Filipino nurses at Bellevue Hospital, New York City, 1960s"
+
+4. archives.webp - Archives section
+   Preferred: Interior of NYU Tamiment Library, Center for Brooklyn History, or Queens Library archive
+   Source: NYU Libraries photographer / Center for Brooklyn History / Queens Library
+   Fallback: Wikimedia Commons - "NYU Tamiment Library" (CC-BY-SA)
+   Stock alternative: Unsplash "university archives research"
+   Alt text: "Researcher examining Filipino American labor archives at NYU Tamiment Library"
+
+5. symposium.webp - Northeast Symposium
+   Preferred: Previous Northeast Filipino American History Symposium at NYU
+   Source: FANHS Metro NY event archives / NYU
+   Fallback: Pexels "academic conference panel discussion"
+   Stock alternative: Unsplash "symposium presentation"
+   Alt text: "Panel discussion at Northeast Filipino American History Symposium, NYU"
+
+6. fah-month.webp - FAH Month
+   Preferred: Filipino American History Month celebration in Woodside or Manhattan
+   Source: FANHS Metro NY / Philippine Independence Day Parade Committee / Filipino American community organizations
+   Fallback: Wikimedia Commons - "Filipino parade New York City" (CC-BY)
+   Stock alternative: Pexels "cultural parade celebration"
+   Alt text: "Filipino cultural performance at FAH Month celebration, Woodside, Queens"
+
+7. parade.webp - Philippine Independence Day Parade
+   Preferred: Philippine Independence Day Parade on Madison Avenue, Manhattan
+   Source: Philippine Independence Day Parade Committee / Filipino American Community organizations / FANHS Metro NY
+   Fallback: Wikimedia Commons - "Philippine Independence Day Parade NYC" (CC-BY-SA)
+   Stock alternative: Unsplash "parade New York City"
+   Alt text: "Philippine Independence Day Parade marching on Madison Avenue, Manhattan"
+
+8. neighborhoods.webp - Neighborhoods
+   Preferred: Map or photo collage of Filipino communities across Metro NY
+   Source: FANHS Metro NY neighborhood documentation project
+   Fallback: Wikimedia Commons - "New York City boroughs map" (CC-BY-SA)
+   Stock alternative: Unsplash "NYC aerial view"
+   Alt text: "Map showing Filipino American communities across the NYC metropolitan area"
+
+9. contact.webp - Contact section
+   Preferred: FANHS Metro NY office or community center in Woodside/Manhattan
+   Source: FANHS Metro NY chapter
+   Fallback: Pexels "community center New York City"
+   Stock alternative: Unsplash "office building entrance NYC"
+   Alt text: "FANHS Metro New York community center entrance in Woodside"
+
+10. og.webp - Open Graph / Social sharing
+    Preferred: Branded graphic with FANHS Metro NY logo, tagline, and NYC visual
+    Source: Custom designed by FANHS Metro NY / NetClicks
+    Fallback: Composite of hero + logo
+    Alt text: "FANHS Metro New York - Preserving Filipino American History in the Tri-State"
+
+ATTRIBUTION TEMPLATE (for each replaced image):
+-----------------------------------------------
+File: [filename].webp
+Source: [Organization / Photographer / Archive / URL]
+License: [CC0 / CC-BY 4.0 / CC-BY-SA 4.0 / Organization Owned / Purchased Stock]
+Date Accessed: [YYYY-MM-DD]
+Replaced Placeholder: [YES/NO]
+Notes: [Any relevant context, permissions, model releases]
+
+CURRENT STATUS:
+---------------
+All 10 images are 1x1 transparent WebP placeholders.
+Replacement tracking: 0/10 replaced with authentic sources.
+
+NEXT ACTIONS:
+-------------
+1. Contact FANHS Metro NY chapter for archive access and member photo permissions
+2. Search Columbia University Archives for pensionado records
+3. Search NYU Tamiment Library digital collections for Filipino American materials
+4. Search Center for Brooklyn History digital collections
+5. Search Queens Library Archives digital collections
+6. Search Bellevue Hospital / NYC Health + Hospitals archives
+7. Search UN Archives for Filipino staff records
+8. Document all sources in this file as images are replaced

@@ -1,45 +1,8 @@
 
-// Shared: Mobile menu + IntersectionObserver reveal (replays on scroll back)
-(function() {
-  var burger = document.querySelector('.menu-btn');
-  var panel = document.querySelector('.mobile-menu');
-  if (!burger || !panel) return;
-  burger.addEventListener('click', function() {
-    var open = panel.classList.toggle('open');
-    burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  panel.addEventListener('click', function(e) {
-    if (e.target.tagName === 'A') panel.classList.remove('open');
-  });
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var end=+el.dataset.count,t0=null,suf=el.dataset.suf||'';function s(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(s)}requestAnimationFrame(s)});o.observe(el)});
+var pr=document.querySelector('.prog');addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.mobileNav');b&&b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.querySelectorAll('form.contact-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'})});
 })();
-
-(function() {
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) { els.forEach(function(el) { el.classList.add('visible'); }); return; }
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(en) {
-      if (en.isIntersecting) { en.target.classList.add('visible'); }
-      else { en.target.classList.remove('visible'); }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-  els.forEach(function(el) { io.observe(el); });
-})();
-
-
-// FANHS Sacramento Delta - River timeline scroll draw, map points
-document.addEventListener('DOMContentLoaded', function() {
-  // River timeline scroll progress
-  const river = document.querySelector('.river-timeline');
-  const points = document.querySelectorAll('.river__point');
-  if (river && points.length) {
-    const riverObserver = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.3 });
-    points.forEach(function(p) { riverObserver.observe(p); });
-  }
-});

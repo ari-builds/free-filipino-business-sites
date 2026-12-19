@@ -1,49 +1,8 @@
 
-// Shared: Mobile menu + IntersectionObserver reveal (replays on scroll back)
-(function() {
-  var burger = document.querySelector('.menu-btn');
-  var panel = document.querySelector('.mobile-menu');
-  if (!burger || !panel) return;
-  burger.addEventListener('click', function() {
-    var open = panel.classList.toggle('open');
-    burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  panel.addEventListener('click', function(e) {
-    if (e.target.tagName === 'A') panel.classList.remove('open');
-  });
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var end=+el.dataset.count,t0=null,suf=el.dataset.suf||'';function s(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(s)}requestAnimationFrame(s)});o.observe(el)});
+var pr=document.querySelector('.prog');addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var b=document.querySelector('.burger'),m=document.querySelector('.mobileNav');b&&b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.querySelectorAll('form.contact-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'})});
 })();
-
-(function() {
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) { els.forEach(function(el) { el.classList.add('visible'); }); return; }
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(en) {
-      if (en.isIntersecting) { en.target.classList.add('visible'); }
-      else { en.target.classList.remove('visible'); }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-  els.forEach(function(el) { io.observe(el); });
-})();
-
-
-// FANHS New Jersey - Chapter flip interaction, volunteer form
-document.addEventListener('DOMContentLoaded', function() {
-  // Chapter card flip
-  document.querySelectorAll('.chapter').forEach(function(chapter) {
-    chapter.addEventListener('click', function() {
-      this.classList.toggle('flipped');
-    });
-  });
-
-  // Volunteer form progressive reveal
-  const formSections = document.querySelectorAll('.form-section');
-  const formObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry, index) {
-      if (entry.isIntersecting) {
-        setTimeout(function() { entry.target.classList.add('visible'); }, index * 200);
-      }
-    });
-  }, { threshold: 0.3 });
-  formSections.forEach(function(s) { formObserver.observe(s); });
-});

@@ -1,3 +1,0 @@
-p0.webp: https://unsplash.com/photos/photo-1581094794329-c8112a89af12  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1541888946425-d81bb19240f5  |  License: https://unsplash.com/license

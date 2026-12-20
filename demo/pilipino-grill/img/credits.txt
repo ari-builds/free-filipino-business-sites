@@ -1,0 +1,10 @@
+Pilipino Grill demo - photo credits
+Photos of Pilipino Grill / Pilipino Ihawan, Sayreville NJ, from public Yelp listing photos mirrored on MapQuest. Upscaled to 1600px long side for preview use. Processed: Lanczos resize, light sharpen/contrast, WebP q82.
+
+hero.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/gtehjJqZe-MJMrhr4J58Sw/o.jpg
+storefront.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/-xcVGRcNCtv9aMrqRohWAA/o.jpg
+line.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/XEGzuC9pfuz16Z2tuwWhMQ/o.jpg
+dining.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/VfsmeEPbscqChZKXyHDJ3w/o.jpg
+counter.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/GHfVSVlMXed2hlzpseXKWw/o.jpg
+halo.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/pRDdnKLBp28J2i9SdCNH4w/o.jpg
+halo-trio.webp: https://www.yelp.com/biz/pilipino-grill-sayreville | Source: Public Yelp listing photo via MapQuest | Image: https://s3-media0.fl.yelpcdn.com/bphoto/aFr90g6-gg14BotfhOECdw/o.jpg

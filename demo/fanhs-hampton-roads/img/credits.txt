@@ -1,0 +1,9 @@
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File%3ADowntown_Norfolk_VA_skyline_Nov_2021.jpg | License: CC BY-SA 4.0 | Creator: TheAnonymous1065 | Title: Downtown Norfolk VA skyline Nov 2021.jpg | Via: Wikimedia Commons
+skyline.webp: https://commons.wikimedia.org/wiki/File%3ANorfolk%2C_Virginia_skyline_2016.jpg | License: CC BY-SA 4.0 | Creator: Antony-22 | Title: Norfolk, Virginia skyline 2016.jpg | Via: Wikimedia Commons
+waterfront.webp: https://commons.wikimedia.org/wiki/File%3AA_panoramic_view_of_Norfolk%2C_VA.jpg | License: CC BY-SA 4.0 | Creator: Bruce Emmerling | Title: A panoramic view of Norfolk, VA.jpg | Via: Wikimedia Commons
+beach.webp: https://commons.wikimedia.org/wiki/File%3AThe_boardwalk_in_Virginia_Beach%2C_VA.jpg | License: CC BY-SA 4.0 | Creator: Bruce Emmerling | Title: The boardwalk in Virginia Beach, VA.jpg | Via: Wikimedia Commons
+macarthur.webp: https://commons.wikimedia.org/wiki/File%3AMacArthur_Memorial.jpg | License: Public domain | Creator: SirFin | Title: MacArthur Memorial.jpg | Via: Wikimedia Commons
+dancers.webp: https://commons.wikimedia.org/wiki/File%3AFilipino_folk_dancers_Pistahan_festival.jpg | License: CC BY 2.0 | Creator: John Martinez Pavliga | Title: Filipino folk dancers Pistahan festival.jpg | Via: Wikimedia Commons
+navy.webp: https://commons.wikimedia.org/wiki/File%3AUSS_Iwo_Jima_Departs_Naval_Station_Norfolk_%289258536%29.jpg | License: Public domain | Creator: U.S. Navy photo by Seaman Andrew Eggert | Title: USS Iwo Jima Departs Naval Station Norfolk (9258536).jpg | Via: Wikimedia Commons
+neptune.webp: https://commons.wikimedia.org/wiki/File%3AKing_Neptune%2C_Virginia_Beach.jpg | License: CC BY-SA 4.0 | Creator: Laura A. Macaluso, Ph.D. | Title: King Neptune, Virginia Beach.jpg | Via: Wikimedia Commons

@@ -20,3 +20,9 @@ Review quotes:
 "A turo-turo Filipino restaurant in Mira Mesa. Chicken adobo, pork adobo, pancit, lechon kawali, dilis, sinigang, kare-kare." — PinoyFoodFinder
 
 Images were resized and converted to WebP without cropping or stretching.
+
+Additional preview food photos (licensed business photos from Karilagan Restaurant, karilagan.com) used as stand-in Filipino dish images until R & B supplies its own:
+rb-party.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering4.jpg | Business-owned photo from karilagan.com
+rb-buffet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering9.jpg | Business-owned photo from karilagan.com
+rb-beef.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu14.jpg | Business-owned photo from karilagan.com
+rb-pinakbet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu13.jpg | Business-owned photo from karilagan.com

@@ -1,0 +1,7 @@
+hero.webp: https://commons.wikimedia.org/w/index.php?curid=32514678 | Building construction site, Amsterdam (Fons Heijnsbroek) | CC0 1.0
+grading.webp: https://commons.wikimedia.org/wiki/File:22ARW%27s_creative_Airmen_save_$567,000_Expand_RV_Lot_(3).jpg | Wikimedia Commons | Senior Airman Zachary Willis | Public domain
+excavation.webp: https://wordpress.org/photos/photo/2246888ec6/ | Openverse (WordPress Photo Directory) | Moses Cursor Ssebunya | CC0 1.0
+pipeline.webp: https://commons.wikimedia.org/w/index.php?curid=6811773 | Sewer pipe installation (Tomas Castelazo) | CC BY-SA 3.0
+paving.webp: https://commons.wikimedia.org/wiki/File:0048Hot-mix_asphalt_concrete_manual_pouring-paving_09.jpg | Wikimedia Commons | Judgefloro | CC0
+sidewalk.webp: https://commons.wikimedia.org/w/index.php?curid=176234839 | Sidewalk construction (Gayest Frogs) | CC BY-SA 4.0
+concrete.webp: https://commons.wikimedia.org/wiki/File:20250926_124840_South_288th_Street_-_completed_sidewalk_construction_-_concrete_forms.jpg | Wikimedia Commons | Gayest Frogs | CC BY-SA 4.0

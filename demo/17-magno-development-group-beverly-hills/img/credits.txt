@@ -1,0 +1,11 @@
+Magno Development Group demo - photo credits
+Representative licensed photos of custom residential architecture and interiors (not project photos of Magno Development Group). Processed: light sharpen/contrast, WebP q78-80. Long side >= 1600px.
+
+hero.webp: https://images.unsplash.com/photo-1600585154340-be6161a56a0c | License: Unsplash License (https://unsplash.com/license) | Creator: Unsplash contributor | Title: Modern luxury house exterior at dusk
+custom-home.webp: https://commons.wikimedia.org/wiki/File:Ohara_House,_Richard_Neutra_1959_1_-_Copy_-_Copy.jpg | License: CC BY-SA 4.0 | Creator: MichaelJLocke | Title: Ohara House, Richard Neutra 1959
+glass-house.webp: https://commons.wikimedia.org/wiki/File:Donald_and_Helen_Olsen_House.jpg | License: CC0 | Creator: Derrick Coetzee | Title: Donald and Helen Olsen House
+hillside.webp: https://commons.wikimedia.org/wiki/File:Case_Study_House_22_(Stahl_House)_(49841751833).jpg | License: CC BY 2.0 | Creator: Kyle | Title: Case Study House 22 (Stahl House) terrace and pool
+interior.webp: https://commons.wikimedia.org/wiki/File:Case_Study_House_22_(Stahl_House)_(49841751433).jpg | License: CC BY 2.0 | Creator: Kyle | Title: Case Study House 22 (Stahl House) interior view
+palm-springs.webp: https://commons.wikimedia.org/wiki/File:LOEWY_HOUSE_PALM_SPRINGS_RIVERSIDE_COUNTY_CA.jpg | License: CC BY-SA 4.0 | Creator: JERRYE & ROY KLOTZ, M.D. | Title: Loewy House, Palm Springs
+courtyard.webp: https://commons.wikimedia.org/wiki/File:MAURICE_SMITH_AND_DINAH_SHORE_HOUSE_RIVERSIDE_COUNTY_CA.jpg | License: CC BY-SA 4.0 | Creator: JERRYE & ROY KLOTZ, M.D. | Title: Maurice Smith and Dinah Shore House courtyard
+exterior.webp: https://commons.wikimedia.org/wiki/File:Case_Study_House_25_Exterior.jpg | License: CC0 | Creator: Blervis | Title: Case Study House 25 exterior

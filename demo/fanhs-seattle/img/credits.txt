@@ -1,0 +1,6 @@
+hero.webp: https://fanhs-seattle.org/wp-json/wp/v2/media (official chapter media library) | License: Own public photo, FANHS Greater Seattle official website | Subject: Community table at a Filipino American event in Seattle
+event-1.webp: https://fanhs-seattle.org/wp-json/wp/v2/media (official chapter media library) | License: Own public photo, FANHS Greater Seattle official website | Subject: Visitors at the FANHS Greater Seattle community booth
+event-2.webp: https://fanhs-seattle.org/wp-json/wp/v2/media (official chapter media library) | License: Own public photo, FANHS Greater Seattle official website | Subject: Community members talking at the chapter table
+event-3.webp: https://fanhs-seattle.org/wp-json/wp/v2/media (official chapter media library) | License: Own public photo, FANHS Greater Seattle official website | Subject: FANHS Greater Seattle shirts on display
+parade.webp: https://fanhs-seattle.org/wp-json/wp/v2/media (official chapter media library) | License: Own public photo, FANHS Greater Seattle official website | Subject: Filipino American community parade in Seattle
+portrait.webp: https://fanhs-seattle.org/wp-content/uploads/2022/08/ww.jpg | License: Own public photo, FANHS Greater Seattle official website | Subject: Community portrait from chapter archives

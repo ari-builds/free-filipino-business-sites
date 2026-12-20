@@ -1,59 +1,47 @@
-// Shared: Mobile menu + IntersectionObserver reveal
-(function() {
-  var burger = document.querySelector('.menu-btn');
-  var panel = document.querySelector('.mobile-menu');
-  if (!burger || !panel) return;
-  burger.addEventListener('click', function() {
-    var open = panel.classList.toggle('open');
-    burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  panel.addEventListener('click', function(e) {
-    if (e.target.tagName === 'A') panel.classList.remove('open');
-  });
-})();
-
-(function() {
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) { els.forEach(function(el) { el.classList.add('visible'); }); return; }
-  var io = new IntersectionObserver(function(entries) {
-    entries.forEach(function(en) {
-      if (en.isIntersecting) { en.target.classList.add('visible'); }
-      else { en.target.classList.remove('visible'); }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-  els.forEach(function(el) { io.observe(el); });
-})();
-
-// Count-up animation for metrics
-const metricObservers = document.querySelectorAll('.metric');
-metricObservers.forEach(function(el) {
-  if (IntersectionObserver) {
-    var io = new IntersectionObserver(function(entries) {
-      entries.forEach(function(en) {
-        if (en.isIntersecting) { en.target.style.animation = 'pulse 1s ease-out'; }
-      });
-    }, { threshold: 0.3 });
-    io.observe(el);
-  });
-});
-
-// NetClicks site tracker
+/* Shared demo site JS: mobile menu, scroll reveal (replays down + up), form stub. */
 (function(){
-  var me=document.currentScript,slug=me&&me.getAttribute('data-site');if(!slug||navigator.webdriver)return;
-  var U='https://superagent-bd01ce0e.base44.app/functions/trackSite';
-  function send(t){var b=JSON.stringify({s:slug,t:t,p:location.pathname.replace(/\/index\.html$/,'/'),r:t==='view'?(new URLSearchParams(location.search).get('src')?'https://'+new URLSearchParams(location.search).get('src').replace(/[^a-z0-9-]/gi,'')+'.src':document.referrer):''});
-    try{if(navigator.sendBeacon&&navigator.sendBeacon(U,new Blob([b],{type:'text/plain'})))return}catch(e){}
-    fetch(U,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}
-  send('view');
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button,[data-nc]');if(!a)return;
-    var n=a.getAttribute('data-nc'),h=(a.getAttribute('href')||'').toLowerCase();
-    if(n)return send(n);
-    if(h.indexOf('tel:')===0||h.indexOf('sms:')===0)return send('call');
-    if(/maps\.google|google\.[a-z.]+\/maps|maps\.apple|goo\.gl\/maps|waze/.test(h))return send('directions');
-    if(h.indexOf('mailto:')===0)return send('email');
-    if(/facebook\.com|instagram\.com|tiktok\.com/.test(h))return send('social');
-    if(/doordash|ubereats|grubhub|square\.site|toasttab|order/.test(h))return send('order');
-  },true);
-  document.addEventListener('submit',function(){send('form')},true);
+  var d=document;
+  /* ---- mobile menu ---- */
+  var burger=d.querySelector('.burger'), mnav=d.querySelector('.mnav');
+  if(burger&&mnav){
+    var open=function(o){
+      mnav.classList.toggle('open',o);
+      d.body.classList.toggle('menu-open',o);
+      burger.setAttribute('aria-expanded',o?'true':'false');
+      d.body.style.overflow=o?'hidden':'';
+    };
+    burger.addEventListener('click',function(){open(!mnav.classList.contains('open'))});
+    mnav.querySelector('.scrim').addEventListener('click',function(){open(false)});
+    var x=mnav.querySelector('.x'); if(x)x.addEventListener('click',function(){open(false)});
+    mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){open(false)})});
+    d.addEventListener('keydown',function(e){if(e.key==='Escape'&&mnav.classList.contains('open'))open(false)});
+  }
+  /* ---- reveal: early trigger, replays when a block fully leaves viewport ---- */
+  var els=[].slice.call(d.querySelectorAll('.rv'));
+  if(els.length){
+    if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});
+    }else{
+      var fullyOut=function(el){var r=el.getBoundingClientRect();return r.bottom<=0||r.top>=window.innerHeight};
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){e.target.classList.add('in')}
+          else if(fullyOut(e.target)){e.target.classList.remove('in')}
+        });
+      },{threshold:0.1,rootMargin:'0px 0px -5% 0px'});
+      els.forEach(function(e){io.observe(e)});
+      setTimeout(function(){
+        els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)e.classList.add('in')});
+      },0);
+      setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3000);
+    }
+  }
+  /* ---- preview forms: confirm locally, never send ---- */
+  d.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var ok=f.querySelector('.ok');
+      if(ok){ok.textContent='Thanks. This is a free preview site, so nothing was sent. Call us and we will help right away.';}
+    });
+  });
 })();

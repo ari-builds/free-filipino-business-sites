@@ -1,0 +1,6 @@
+hero.webp: https://commons.wikimedia.org/w/index.php?curid=160073593 | License: BY 4.0 | Creator: W.carter | via Wikimedia Commons
+oilfield.webp: https://commons.wikimedia.org/w/index.php?curid=6322057 | License: BY-SA 3.0 | Creator: Techcollector | via Wikimedia Commons
+geotech.webp: https://commons.wikimedia.org/w/index.php?curid=60568772 | License: BY-SA 3.0 | Creator: Pollinator | via Wikimedia Commons
+pile.webp: https://commons.wikimedia.org/wiki/File:%27Concrete_work_in_the_Assembly_and_Integration_Areas._Pile_driving_for_underwater_launch_platform;_right_foreground._Level_Luffing_Crane_erection;_left_foreground._Looking_North._1-23-70.%27_(21371688194).jpg | License: No restrictions | Creator: Mississippi Department of Archives and History | via Wikimedia Commons
+foundation.webp: https://commons.wikimedia.org/wiki/File:Drilling_rig_and_a_digger_at_a_construction_site_in_Tuntorp.jpg | License: CC BY 4.0 | Creator: W.carter | via Wikimedia Commons
+driller.webp: https://commons.wikimedia.org/w/index.php?curid=44776318 | License: CC BY 2.0 | Creator: Michael Elleray | via Wikimedia Commons

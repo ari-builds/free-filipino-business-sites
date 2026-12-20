@@ -1,0 +1,12 @@
+Pasion Painting Inc demo - photo credits
+Licensed representative photos of painting work (not job photos of Pasion Painting Inc). Processed: light sharpen/exposure, WebP q82. Long side >= 1600px.
+
+hero.webp: https://commons.wikimedia.org/wiki/File:E_Lansing_House_being_Painted.jpg | License: CC BY 2.0 | Creator: Infrogmation of New Orleans
+interior.webp: https://commons.wikimedia.org/wiki/File:Painter_paints_a_room_arp.jpg | License: Public domain | Creator: Adrian Pingstone (Arpingstone)
+exterior.webp: https://commons.wikimedia.org/wiki/File:House_painting.jpg | License: CC BY-SA 4.0 | Creator: Kottakkalnet
+house.webp: https://commons.wikimedia.org/wiki/File:Homes_pintant_una_casa_(Puigcerd%C3%A0).jpg | License: CC BY-SA 4.0 | Creator: Judesba
+cabinet.webp: https://commons.wikimedia.org/wiki/File:2014-365-202_Kitchen_Project_Completion_(14714432392).jpg | License: CC BY 2.0 | Creator: cogdogblog
+prep.webp: https://commons.wikimedia.org/wiki/File:Tray,_brush,_roller,_paint_(4116925693).jpg | License: CC BY 2.0 | Creator: whereareyousimon
+trim.webp: https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg | License: CC BY 2.0 | Creator: Bart Everson
+crew.webp: https://commons.wikimedia.org/wiki/File:A_home_painter_at_work.jpg | License: CC BY-SA 4.0 | Creator: E. Stanley Ukeni
+supplies.webp: https://commons.wikimedia.org/wiki/File:Finish_Line_(4477301427).jpg | License: CC BY 2.0 | Creator: James Lee

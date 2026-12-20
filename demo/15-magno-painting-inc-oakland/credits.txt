@@ -1,3 +1,9 @@
-p0.webp: https://unsplash.com/photos/photo-1562259949-e8e7689d7828  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1589939705384-5185137a7f0f  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1501183638710-841dd1904471  |  License: https://unsplash.com/license
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:House_painting.jpg | License: CC BY-SA 4.0 | Creator: Kottakkalnet | Title: House painting.jpg | Via: Wikimedia Commons
+trim.webp: https://commons.wikimedia.org/wiki/File:A_home_painter_at_work.jpg | License: CC BY-SA 4.0 | Creator: E. Stanley Ukeni | Title: A home painter at work.jpg | Via: Wikimedia Commons
+exterior.webp: https://commons.wikimedia.org/wiki/File:Homes_pintant_una_casa_(Puigcerd%C3%A0).jpg | License: CC BY-SA 4.0 | Creator: Judesba | Title: Homes pintant una casa (Puigcerdà).jpg | Via: Wikimedia Commons
+exterior2.webp: https://commons.wikimedia.org/wiki/File:E_Lansing_House_being_Painted.jpg | License: CC BY 2.0 | Creator: Infrogmation of New Orleans | Title: E Lansing House being Painted.jpg | Via: Wikimedia Commons
+supplies.webp: https://commons.wikimedia.org/wiki/File:Finish_Line_(4477301427).jpg | License: CC BY 2.0 | Creator: James Lee from Chester, NH, USA | Title: Finish Line (4477301427).jpg | Via: Wikimedia Commons
+prep.webp: https://commons.wikimedia.org/wiki/File:D%C3%A9capage_peinture.jpg | License: CC BY-SA 4.0 | Creator: Nupur Tron | Title: Décapage peinture.jpg | Via: Wikimedia Commons
+room.webp: https://commons.wikimedia.org/wiki/File:Malovan%C3%AD_vnit%C5%99n%C3%ADch_prostor%C5%AF,_Sbor_C%C3%ADrkve_bratrsk%C3%A9_v_Ostrav%C4%9B-Porub%C4%9B,_%C5%BDilinsk%C3%A1_ulice,_Ostrava-Poruba,_Moravskoslezsk%C3%BD_kraj,_Horn%C3%AD_Slezsko_01.jpg | License: CC BY-SA 4.0 | Creator: Fry72 (Karel Frydrýšek) | Title: Malovaní vnitřních prostorů, Sbor Církve bratrské v Ostravě-Porubě, Žilinská ulice, Ostrava-Poruba, Moravskoslezský kraj, Horní Sl | Via: Wikimedia Commons
+detail.webp: https://commons.wikimedia.org/wiki/File:Onze_Woning_apartment_renovation,_Hillegersberg,_Rotterdam_(2020)_73.jpg | License: CC BY-SA 4.0 | Creator: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use | Title: Onze Woning apartment renovation, Hillegersberg, Rotterdam (2020) 73.jpg | Via: Wikimedia Commons

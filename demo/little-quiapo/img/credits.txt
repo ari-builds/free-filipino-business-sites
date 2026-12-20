@@ -1,0 +1,13 @@
+Little Quiapo demo - photo credits
+Photos of Little Quiapo from the public Corner.inc / Google Maps listing gallery (gallery 616320). Processed: light sharpen/contrast, WebP q82, long side 1600-2000px.
+
+hero.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/36f679c3e14938d9516e30260461c9ce-2048.jpeg
+storefront.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/d2b774469a5219bce8327f35d45f2dd0-2048.jpeg
+counter.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/8796db6c20a7abadf83f258ebfb0dd17.jpeg
+dining.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/5df80b1c9d1fb6a180e3b1cd37c08a83-2047.jpeg
+sisig.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/f402e1296abbac82b9af7555e96461d9-2048.jpeg
+halo.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/aa1fde911c3f20bc067b280d8ea91879-2048.jpeg
+turon.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/53002bc558aab20012a6c55c512818cf-2048.jpeg
+palabok.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/45a9e2178160ead639382e7a167beeee-2048.jpeg
+tocino.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/8960930690e9d4b5da4e7163586d3297.jpeg
+adobo.webp: https://cdn.corner.inc/place-photo/google-gallery/616320/ | Source: Corner.inc / Google Maps public listing photo | Image: https://cdn.corner.inc/place-photo/google-gallery/616320/bfaa0e5d76f4cf5e458262327f5433c3.jpeg

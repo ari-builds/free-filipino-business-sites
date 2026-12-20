@@ -1,9 +1,8 @@
-Photo credits: All images from Wikimedia Commons, CC0 or CC BY-SA licenses.
-File:American Legion post (former Barnabas H. Booth House) and Soldiers' Monument, Southold, New York - 20221124.jpg — CC BY-SA 4.0, photographer: Andre Carrotflower
-File:Dillsboro Road, Sylva, NC (46578825192).jpg — CC0
-File:Frederick W. Carter House, Buffalo, New York - 20210729.jpg — CC BY-SA 4.0
-File:Olmstead house by Gervase Wheeler, 1851.jpg — Public domain
-File:SCCC Wood Construction Facility - carpentry shop 01.jpg — CC BY-SA 3.0
-File:Home renovation - DPLA - 0731e6dd8e5af4ed96a7bad7a8733135.jpg — Public domain
-File:Kitchen Renovation Marlton New Jersey.jpg — CC BY-SA 4.0
-File:Kitchen preparation with plastic covering before renovation work starts in a home setting.jpg — CC BY 2.0
+hero.webp: https://commons.wikimedia.org/wiki/File:Lucy_Saw_Home_under_renovation,_September_2021_01.jpg | License: CC BY-SA 4.0 | Creator: Calistemon | Title: Lucy Saw Home under renovation, September 2021 01.jpg | Search: title
+kitchen.webp: https://commons.wikimedia.org/wiki/File:Kitchen_Renovation_Before_and_After_(24663489583).jpg | License: CC BY 2.0 | Creator: terri_bateman | Title: Kitchen Renovation Before and After (24663489583).jpg | Search: title
+bath.webp: https://commons.wikimedia.org/wiki/File:Bathroom_Renovation_(15156403963).jpg | License: CC BY-SA 2.0 | Creator: marsupium photography | Title: Bathroom Renovation (15156403963).jpg | Search: title
+addition.webp: https://commons.wikimedia.org/wiki/File:Construction_worker_measuring_framing_at_hollywoodHUB,_Portland,_Oregon.jpg | License: CC BY-SA 4.0 | Creator: PortlandAppraisalBlog | Title: Construction worker measuring framing at hollywoodHUB, Portland, Oregon.jpg | Search: title
+exterior.webp: https://commons.wikimedia.org/wiki/File:Modern-Trade-Painter.jpg | License: CC BY-SA 2.5 | Creator: Lukeroberts | Title: Modern-Trade-Painter.jpg | Search: title
+worker.webp: https://commons.wikimedia.org/wiki/File:Construction_Photography_of_Workers_on_Site_by_Construction_Photographer_Daniel_Mekis.jpg | License: CC BY 4.0 | Creator: Boudoirphotographyguide | Title: Construction Photography of Workers on Site by Construction Photographer Daniel Mekis.jpg | Search: title
+hero.webp: https://commons.wikimedia.org/wiki/File:Remodelled_house_-_geograph.org.uk_-_6487658.jpg | License: CC BY-SA 2.0 | Creator: Bob Harvey | Title: Remodelled house - geograph.org.uk - 6487658.jpg | Search: title
+kitchen.webp: https://commons.wikimedia.org/wiki/File:Kitchen_preparation_with_plastic_covering_before_renovation_work_starts_in_a_home_setting.jpg | License: CC BY 2.0 | Creator: Shixart1985 | Title: Kitchen preparation with plastic covering before renovation work starts in a home setting.jpg | Search: title

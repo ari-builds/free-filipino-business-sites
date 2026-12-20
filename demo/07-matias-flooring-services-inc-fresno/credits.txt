@@ -1,3 +1,3 @@
-p0.webp: https://unsplash.com/photos/photo-1581858726788-75bc0f6a952d  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1600585154340-be6161a56a0c  |  License: https://unsplash.com/license
-p2.webp: placeholder (download failed)  |  License: https://unsplash.com/license
+can0.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Floor_Tiles_01.jpg  |  License: CC BY-SA 4.0  |  by Stilfehler
+can1.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Floor_Tiles_02.jpg  |  License: CC BY-SA 4.0  |  by Stilfehler
+can2.webp: https://commons.wikimedia.org/w/index.php?curid=99484719  |  License: BY-SA 4.0  |  by BestRugPrices

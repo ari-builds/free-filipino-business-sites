@@ -1,0 +1,2 @@
+p0-p6.webp: real photos of Chibog from its public Google Maps listing (lh3.googleusercontent.com); upscaled 750px to 1600px (Lanczos + unsharp), WebP q82
+Details verified from chibogrestaurant.com, restaurantjump.com/chibog-94015, restaurantguru.com, yelp.com

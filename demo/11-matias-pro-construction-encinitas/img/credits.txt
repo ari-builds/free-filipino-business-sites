@@ -1,0 +1,9 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:Architecture-villa-house-building-home-construction-542165.jpg | License: CC0 | Creator: https://pxhere.com/es/photo/542165 | Title: Architecture-villa-house-building-home-construction-542165.jpg | via Wikimedia Commons
+kitchen.webp: https://commons.wikimedia.org/wiki/File:8527-Brier-Dr-1.jpg | License: CC BY-SA 4.0 | Creator: ChrisCaparro | Title: 8527-Brier-Dr-1.jpg | via Wikimedia Commons
+kitchen2.webp: https://commons.wikimedia.org/wiki/File:Blat_kuchenny_o%C5%9Bwietlony_ta%C5%9Bm%C4%85_LED_3000K.jpg | License: CC BY-SA 4.0 | Creator: MickelPL | Title: Blat kuchenny oświetlony taśmą LED 3000K.jpg | via Wikimedia Commons
+bath.webp: https://commons.wikimedia.org/wiki/File:A_modern_styled_hotel_bathroom.jpg | License: CC BY-SA 3.0 | Creator: Tim36272 | Title: A modern styled hotel bathroom.jpg | via Wikimedia Commons
+framing.webp: https://commons.wikimedia.org/wiki/File:Byggnadsstomme2.jpg | License: CC BY-SA 3.0 | Creator: Entheta | Title: Byggnadsstomme2.jpg | via Wikimedia Commons
+renovation.webp: https://commons.wikimedia.org/wiki/File:Casa_en_Chicureo.jpg | License: CC BY-SA 4.0 | Creator: Muebles aguasanta | Title: Casa en Chicureo.jpg | via Wikimedia Commons
+crew.webp: https://commons.wikimedia.org/wiki/File:Building_house.jpg | License: CC BY-SA 4.0 | Creator: Haithem Elgasi | Title: Building house.jpg | via Wikimedia Commons
+exterior.webp: https://commons.wikimedia.org/wiki/File:CIMG0332_(207638565).jpg | License: CC BY-SA 2.0 | Creator: William J Sisti from Morristown, NJ, USA | Title: CIMG0332 (207638565).jpg | via Wikimedia Commons
+living.webp: https://commons.wikimedia.org/wiki/File:At_La_Palma_2021_1854.jpg | License: CC BY-SA 4.0 | Creator: Photograph by Mike Peel (www.mikepeel.net). | Title: At La Palma 2021 1854.jpg | via Wikimedia Commons

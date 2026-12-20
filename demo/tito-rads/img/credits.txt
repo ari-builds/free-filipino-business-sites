@@ -1,0 +1,14 @@
+
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+tinikling.webp: https://commons.wikimedia.org/wiki/File:Tinikling_at_Filipino_American_History_Month_Little_Manila_Block_Party,_Woodside,_Queens_2026_1.jpg | License: CC BY 4.0 | Creator: CastIronSeasoner | Title: Tinikling at Filipino American History Month Little Manila Block Party, Woodside, Queens 2026 1.jpg | Via: Wikimedia Commons
+parade.webp: https://commons.wikimedia.org/wiki/File:Malaya_NY_Bayan_Northeast_Filipino_American_History_Month_Little_Manila_Parade,_Woodside,_2026.jpg | License: CC BY 4.0 | Creator: CastIronSeasoner | Title: Malaya NY Bayan Northeast Filipino American History Month Little Manila Parade, Woodside, 2026.jpg | Via: Wikimedia Commons
+
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+panga.webp: https://commons.wikimedia.org/wiki/File:Inihaw_Na_Panga_Ng_Tuna_(grilled_tuna_jaw),_Philippines_01.jpg | License: CC BY-SA 4.0 | Creator: Obsidian Soul | Title: Inihaw Na Panga Ng Tuna (grilled tuna jaw), Philippines 01.jpg | Via: Wikimedia Commons
+karekare.webp: https://commons.wikimedia.org/wiki/File:Kare-kare_(Philippines)_01.jpg | License: CC0 | Creator: Obsidian Soul | Title: Kare-kare (Philippines) 01.jpg | Via: Wikimedia Commons
+lumpia.webp: https://commons.wikimedia.org/wiki/File:Traditional_Filipino_lumpia.jpg | License: CC BY-SA 4.0 | Creator: Irvin (PH-WC) | Title: Traditional Filipino lumpia.jpg | Via: Wikimedia Commons
+lechon.webp: https://commons.wikimedia.org/wiki/File:Lechon_Kawali,_Mar_2024.jpg | License: CC BY-SA 4.0 | Creator: Ralff Nestor Nacor | Title: Lechon Kawali, Mar 2024.jpg | Via: Wikimedia Commons
+halo.webp: https://commons.wikimedia.org/wiki/File:Filipino_halo_halo.jpg | License: CC BY-SA 3.0 | Creator: DiwangPingkian | Title: Filipino halo halo.jpg | Via: Wikimedia Commons
+
+# Business photo from the restaurant ordering site
+bbq.webp: https://ordertitorads.com/food/hero-bbq.webp | Source: Tito Rad's Grill online ordering site (ordertitorads.com) | Note: replaced with restaurant-supplied photos on launch

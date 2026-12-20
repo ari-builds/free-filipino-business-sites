@@ -205,4 +205,4 @@ footer .fine a{display:inline;color:var(--accent2);text-decoration:underline}
 
 .band:after{background:linear-gradient(180deg,rgba(17,13,10,.5),rgba(17,13,10,.9))}
 
-@media(max-width:760px){.ph-hero .wrap{padding-bottom:120px}}
+@media(max-width:760px){.ph-hero{min-height:auto}.ph-hero .wrap{padding-top:44px;padding-bottom:120px}}

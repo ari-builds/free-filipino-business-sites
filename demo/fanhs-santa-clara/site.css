@@ -209,7 +209,7 @@ footer .fine a{display:inline;color:var(--accent2);text-decoration:underline}
 .event h3{font-size:1.25rem;margin-bottom:8px}
 .event p{color:var(--mute);font-size:.95rem}
 .event a{color:var(--accent2);text-decoration:underline}
-@media(max-width:760px){.events-list{grid-template-columns:1fr}.ph-hero .wrap{padding-bottom:120px}}
+@media(max-width:760px){.events-list{grid-template-columns:1fr}.ph-hero{min-height:auto}.ph-hero .wrap{padding-top:44px;padding-bottom:120px}}
 .logo span{display:flex;flex-direction:column;gap:2px}
 .logo small{display:block;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:600}
 .logo i{width:42px;font-size:.78rem;letter-spacing:.02em}

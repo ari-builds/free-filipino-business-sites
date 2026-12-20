@@ -1,0 +1,7 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:0118Philippine_Independence_Day_35.jpg | Wikimedia Commons | Judgefloro | CC0
+celebration.webp: https://commons.wikimedia.org/wiki/File:0118Philippine_Independence_Day_34.jpg | Wikimedia Commons | Judgefloro | CC0
+filipiniana.webp: https://commons.wikimedia.org/wiki/File:Best_of_Filipiniana.jpg | Wikimedia Commons | EvanCarroll | CC BY-SA 4.0
+festivity.webp: https://commons.wikimedia.org/wiki/File:A_Woman%27s_Festivity.jpg | Wikimedia Commons | Fdrnxxx | CC BY-SA 4.0
+dance.webp: https://commons.wikimedia.org/wiki/File:Filipino_Pinoy_dance_folk_dance_in_dallas_Texas_(13).jpg | Wikimedia Commons | Gerardolagunes | CC BY-SA 4.0
+rizal.webp: https://commons.wikimedia.org/wiki/File:Jose_Rizal_Chicago.JPG | Wikimedia Commons | Alanscottwalker | CC BY-SA 3.0
+rizal-sign.webp: https://commons.wikimedia.org/wiki/File:Rizal_Street_sign.jpg | Wikimedia Commons | Zol87 from Chicago, Illinois, USA | CC BY-SA 2.0

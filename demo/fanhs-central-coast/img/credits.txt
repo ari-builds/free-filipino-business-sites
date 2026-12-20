@@ -1,0 +1,10 @@
+
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:Morro_Bay_from_Marina_Peninsula.jpg | License: CC BY-SA 4.0 | Creator: Eric Polk | Title: Morro Bay from Marina Peninsula.jpg | Via: Wikimedia Commons
+morro.webp: https://commons.wikimedia.org/wiki/File:Morro_Rock_-_September_2023_-_Sarah_Stierch_04.jpg | License: CC BY 4.0 | Creator: Missvain | Title: Morro Rock - September 2023 - Sarah Stierch 04.jpg | Via: Wikimedia Commons
+bay.webp: https://commons.wikimedia.org/wiki/File:Morro_Bay,_California,_US_-_panoramio_(3).jpg | License: CC BY 3.0 | Creator: MARELBU | Title: Morro Bay, California, US - panoramio (3).jpg | Via: Wikimedia Commons
+guadalupe.webp: https://commons.wikimedia.org/wiki/File:Downtown_in_Guadalupe,_California_LCCN2013631456.tif | License: Public domain | Creator: Carol M. Highsmith | Title: Downtown in Guadalupe, California LCCN2013631456.tif | Via: Wikimedia Commons
+lompoc.webp: https://commons.wikimedia.org/wiki/File:Downtown_Lompoc_2009.jpg | License: CC BY-SA 3.0 | Creator: Mona Eshaiker | Title: Downtown Lompoc 2009.jpg | Via: Wikimedia Commons
+cannery.webp: https://commons.wikimedia.org/wiki/File:Historic_cannery_row_-_filipino_community.png | License: CC BY-SA 4.0 | Creator: Eric Polk | Title: Historic cannery row - filipino community.png | Via: Wikimedia Commons
+lettuce.webp: https://commons.wikimedia.org/wiki/File:Filipino_crew_of_fifty-five_boys_cutting_and_loading_lettuce._Imperial_Valley,_California.jpg | License: CC BY-SA 4.0 | Creator: Dorothea Lange | Title: Filipino crew of fifty-five boys cutting and loading lettuce. Imperial Valley, California.jpg | Via: Wikimedia Commons
+dancers.webp: https://commons.wikimedia.org/wiki/File:Filipino_dancers_at_Pistahan_Festival.jpg | License: CC BY-SA 4.0 | Creator: Pax Ahimsa Gethen | Title: Filipino dancers at Pistahan Festival.jpg | Via: Wikimedia Commons

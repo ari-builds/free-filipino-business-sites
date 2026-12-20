@@ -1,0 +1,15 @@
+=== Real business listing photo (from old demo credits, Google Maps place photo) ===
+counter.webp: DJ Bibingkahan Restaurant public Google Maps listing photo | https://www.google.com/maps/search/DJ%20Bibingkahan%20Restaurant%2014417%20Roscoe%20Blvd%20Panorama%20City%20CA%2091402
+
+=== Licensed stock photos from Wikimedia Commons (replace with own dish photos on launch) ===
+hero.webp: https://commons.wikimedia.org/wiki/File:Filipino_(Visayan)_lechon,_with_white_rice_01.jpg | License: CC0 | Creator: Obsidian Soul | Title: Filipino (Visayan) lechon, with white rice 01.jpg | Search: lechon
+dinuguan.webp: https://commons.wikimedia.org/wiki/File:Adobong_bibe,_dinuguan,_lechon_(Philippines).jpg | License: CC BY 2.0 | Creator: Shubert Ciencia | Title: Adobong bibe, dinuguan, lechon (Philippines).jpg | Search: dinuguan
+halohalo.webp: https://commons.wikimedia.org/wiki/File:Halo-halo_01.jpg | License: CC BY-SA 4.0 | Creator: Marife.altabano | Title: Halo-halo 01.jpg | Search: title
+pancit.webp: https://commons.wikimedia.org/wiki/File:Pancit_Ilonggo_Style_-_12110747826.jpg | License: CC BY 2.0 | Creator: pulaw | Title: Pancit Ilonggo Style - 12110747826.jpg | Search: pancit
+lumpia.webp: https://commons.wikimedia.org/wiki/File:Fresh_Lumpia_01.jpg | License: CC BY-SA 4.0 | Creator: Marife.altabano | Title: Fresh Lumpia 01.jpg | Search: lumpia
+adobo.webp: https://commons.wikimedia.org/wiki/File:Adobo_Filipino_sa_%27gata%27.jpg | License: CC BY-SA 3.0 | Creator: Dandy1022 | Title: Adobo Filipino sa 'gata'.jpg | Search: filipino adobo
+sisig.webp: https://commons.wikimedia.org/wiki/File:Authentic_Kapampangan_Sisig.jpg | License: CC BY-SA 4.0 | Creator: Joy L. Cruz | Title: Authentic Kapampangan Sisig.jpg | Search: sisig
+karekare.webp: https://commons.wikimedia.org/wiki/File:Kare-kare_(Philippines)_01.jpg | License: CC0 | Creator: Obsidian Soul | Title: Kare-kare (Philippines) 01.jpg | Search: title
+bibingka.webp: https://commons.wikimedia.org/wiki/File:1048Bibingka_Puto_bumbong_making_Philippines_04.jpg | License: CC0 | Creator: Judgefloro | Title: 1048Bibingka Puto bumbong making Philippines 04.jpg | Search: bibingka
+sinigang.webp: https://commons.wikimedia.org/wiki/File:2949Cuisine_Meals_in_Bulacan_Sinigang_01.jpg | License: CC0 | Creator: Judgefloro | Title: 2949Cuisine Meals in Bulacan Sinigang 01.jpg | Search: sinigang
+tapsilog.webp: https://commons.wikimedia.org/wiki/File:Tapsilog,_Mar_2026.jpg | License: CC BY-SA 4.0 | Creator: Ralff Nestor Nacor | Title: Tapsilog, Mar 2026.jpg | Search: tapsilog

@@ -1,0 +1,11 @@
+Chick'n Rotonda demo - photo credits
+Photos of Chick'n Rotonda and representative Filipino dishes from public listings and editorial coverage. Processed: light sharpen/contrast, WebP q82, long side >= 1600px.
+
+hero.webp: https://www.corner.inc/place/pSVWHz3vxJN4 (https://cdn.corner.inc/place-photo/google-gallery/1293031/aded081f9f473fb5ac0e43ba0d6b904a.jpeg) | Photo by KaLe E via Google Maps / Corner | Title: Boodle feast platter
+storefront.webp: https://www.corner.inc/place/pSVWHz3vxJN4 (https://cdn.corner.inc/place-photo/google-gallery/1293031/47274e6d6ac78bf76bae2e23954255fb.jpeg) | Photo by Patrick Jao via Google Maps / Corner | Title: Chick'n Rotonda storefront
+ube.webp: https://www.corner.inc/place/pSVWHz3vxJN4 (https://cdn.corner.inc/place-photo/google-gallery/1293031/ef7c82ba981d239dcf99a811175cd6f4.jpeg) | Photo by KaLe E via Google Maps / Corner | Title: Ube coconut bar
+wings.webp: https://www.kislap.com/wp-content/uploads/2026/12/16990-gallery-chicken-wings.webp | Source: Kislap.com | Title: Rotonda chicken wings
+tapsilog.webp: https://www.kislap.com/wp-content/uploads/2026/12/16990-gallery-tapsilog.webp | Source: Kislap.com | Title: Tapsilog
+silog.webp: https://www.kislap.com/wp-content/uploads/2026/12/16990-gallery-silog-bowl.webp | Source: Kislap.com | Title: Silog bowl
+halo-halo.webp: https://www.kislap.com/wp-content/uploads/2026/12/16990-gallery-halo-halo.webp | Source: Kislap.com | Title: Halo-halo
+spread.webp: https://www.kislap.com/wp-content/uploads/2026/12/16990-cover-lomi-lumpia-spread.webp | Source: Kislap.com | Title: Lomi and lumpia spread

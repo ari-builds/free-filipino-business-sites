@@ -1,0 +1,11 @@
+Matias Brothers Construction Inc demo - photo credits
+Representative licensed photos of construction and remodeling work (not job photos of Matias Brothers Construction Inc). Processed: light sharpen/contrast, WebP q80-82. Long side >= 1600px.
+
+hero.webp: https://commons.wikimedia.org/wiki/File:Architecture-villa-house-building-home-construction-542165.jpg | License: CC0 | Creator: PxHere contributor | Title: House frame under construction
+kitchen.webp: https://commons.wikimedia.org/wiki/File:2023_Best_Renovation_Universal_Design_Kitchen,_Dubai.jpg | License: CC BY-SA 4.0 | Creator: Celestin bonaventure | Title: Renovated modern kitchen
+framing.webp: https://commons.wikimedia.org/wiki/File:Byggnadsstomme2.jpg | License: CC BY-SA 3.0 | Creator: Entheta | Title: Timber frame house under construction
+exterior.webp: https://commons.wikimedia.org/wiki/File:20070314240DR_Dresden-Loschwitz_Robert-Diez-Stra%C3%9Fe_2a.jpg | License: CC BY-SA 4.0 | Creator: Jorg Blobelt | Title: Modern timber frame home exterior
+interior.webp: https://commons.wikimedia.org/wiki/File:315_%D0%A0%D0%B5%D0%BC%D0%BE%D0%BD%D1%82_%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%83_%D0%BD%D0%B0_%D0%B1%D0%B0%D0%B7%D1%96_%D0%9D%D0%A3%D0%9E_%D0%A5%D0%BE%D1%87%D1%83_%D0%91%D1%83%D0%B4%D1%83_before_1.jpg | License: CC BY-SA 4.0 | Creator: Depzzmtd loga | Title: Interior renovation in progress
+foundation.webp: https://images.unsplash.com/photo-1504307651254-35680f356dfd | License: Unsplash License (https://unsplash.com/license) | Creator: Unsplash contributor | Title: Construction crew working on a reinforced concrete foundation
+carpentry.webp: https://images.unsplash.com/photo-1589939705384-5185137a7f0f | License: Unsplash License (https://unsplash.com/license) | Creator: Unsplash contributor | Title: Carpenter cutting timber on a job site
+site.webp: https://images.unsplash.com/photo-1541888946425-d81bb19240f5 | License: Unsplash License (https://unsplash.com/license) | Creator: Unsplash contributor | Title: Construction crew on a concrete slab

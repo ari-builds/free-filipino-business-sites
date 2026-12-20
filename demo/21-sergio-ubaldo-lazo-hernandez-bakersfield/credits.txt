@@ -1,3 +1,6 @@
-p0.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1541888946425-d81bb19240f5  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1486325212027-8081e485255e  |  License: https://unsplash.com/license
+p0.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd | License: https://unsplash.com/license
+p1.webp: Construction Photography of Workers on Site by Daniel Mekis.jpg | https://commons.wikimedia.org/wiki/File:Construction_Photography_of_Workers_on_Site_by_Construction_Photographer_Daniel_Mekis.jpg | Wikimedia Commons | by Boudoirphotographyguide | License: CC BY 4.0
+p2.webp: A house under construction.jpg | https://commons.wikimedia.org/wiki/File:A_house_under_construction.jpg | Wikimedia Commons | by Goose Green Photography | License: CC0
+p3.webp: Precast concrete house in construction.JPG | https://commons.wikimedia.org/wiki/File:Precast_concrete_house_in_construction.JPG | Wikimedia Commons | License: CC BY-SA 3.0
+p4.webp: 20211211 Valkenburg Construction Site 03.jpg | https://commons.wikimedia.org/wiki/File:20211211_Valkenburg_Construction_Site_03.jpg | Wikimedia Commons | by Flocci Nivis | License: CC BY 4.0
+p5.webp: JCB JS220LC tracked excavator, Veze Brezovec construction site.jpg | https://commons.wikimedia.org/wiki/File:2023-02-20,_JCB_JS220LC_tracked_excavator,_Ve%C5%BEe_Brezovec_construction_site,_Doln%C3%BD_Kub%C3%ADn,_Slovakia.jpg | Wikimedia Commons | by Oto Zapletal | License: CC BY 4.0

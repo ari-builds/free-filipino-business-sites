@@ -1,4 +1,2 @@
-dining.webp: https://commons.wikimedia.org/wiki/File:American_homes_and_gardens_(1910)_(18156185431).jpg | License: No restrictions | Creator: Internet Archive Book Images
-exterior2.webp: https://commons.wikimedia.org/wiki/File:Beath_Dickey_House_Exterior_2018.jpg | License: CC BY-SA 4.0 | Creator: Atlien1996
-hero.webp: https://commons.wikimedia.org/wiki/File:-House_Painter_Wearing_a_Cap_and_Holding_a_Paint_Brush-_MET_DP700199.jpg | License: CC0 | Creator: Unknown authorUnknown author
-prep.webp: https://commons.wikimedia.org/w/index.php?curid=68435701 | License: by-sa | Creator: Madhuribhaduri | License URL: https://creativecommons.org/licenses/by-sa/4.0/
+cabinet.webp: https://www.flickr.com/photos/89484852@N06/8142526823 | License: No restrictions | Creator: Internet Archive Book Images
+interior.webp: https://upload.wikimedia.org/wikipedia/commons/0/08/President_Bill_Clinton_paints_a_wall_with_a_roller_paint_brush_during_the_renovation_of_Cardozo_High_School_in_Washington%2C_DC.jpg | License: Public domain | Creator: White House

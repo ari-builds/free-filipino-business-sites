@@ -1,0 +1,11 @@
+Matias Stofenmacher demo - photo credits
+All photos are licensed representative images of the work types described (not job photos of Matias Stofenmacher). Processed: light sharpen/exposure, WebP q82. Long side >= 1600px.
+
+hero.webp: https://commons.wikimedia.org/wiki/File:Grand_Route_Saint_John_House_Painting_New_Orleans_LA_Dec_2018.jpg | License: CC BY-SA 4.0 | Creator: Infrogmation of New Orleans
+kitchen.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Demo%2BReconstruction_07.jpg | License: CC BY-SA 4.0 | Creator: Stilfehler
+kitchen2.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Demo%2BReconstruction_16.jpg | License: CC BY-SA 4.0 | Creator: Stilfehler
+bath.webp: https://commons.wikimedia.org/wiki/File:Bathroom,_tile,_vanity_TLMWORK,com.jpg | License: CC BY-SA 4.0 | Creator: TLMWork
+framing.webp: https://commons.wikimedia.org/wiki/File:New_construction_framing_and_sheathing_underway.jpg | License: CC BY-SA 4.0 | Creator: Kgacs
+painting.webp: https://commons.wikimedia.org/wiki/File:E_Lansing_House_being_Painted.jpg | License: CC BY 2.0 | Creator: Infrogmation of New Orleans
+renovation.webp: https://commons.wikimedia.org/wiki/File:House_under_renovation_-_geograph.org.uk_-_6255978.jpg | License: CC BY-SA 2.0 | Creator: Richard Sutcliffe
+timber.webp: https://commons.wikimedia.org/wiki/File:Timber_frame_house_under_construction,_New_Zealand.jpg | License: CC BY-SA 4.0 | Creator: L Maule

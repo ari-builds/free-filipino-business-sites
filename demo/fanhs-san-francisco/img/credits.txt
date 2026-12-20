@@ -1,0 +1,6 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:International_Hotel_Facade.jpg | Wikimedia Commons | Dmillard10 | CC BY-SA 4.0
+ihotel.webp: https://commons.wikimedia.org/wiki/File:International_Hotel_Side_View.jpg | Wikimedia Commons | Dmillard10 | CC BY-SA 4.0
+veterans.webp: https://commons.wikimedia.org/wiki/File:Reuniting_Filipino_WWII_Veterans_with_their_families_(27288046450).jpg | Wikimedia Commons | Senate Democrats | CC BY 2.0
+veterans2.webp: https://commons.wikimedia.org/wiki/File:Reuniting_Filipino_WWII_Veterans_with_their_families_(27288046590).jpg | Wikimedia Commons | Senate Democrats | CC BY 2.0
+library.webp: https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Noe_Valley_Branch,_architectural_detail.jpg | Wikimedia Commons | BriefEdits | CC BY-SA 4.0
+community-hall.webp: https://commons.wikimedia.org/wiki/File:Filipino_American_Community_Hall_3.JPG | Wikimedia Commons | Murderbike | Public domain

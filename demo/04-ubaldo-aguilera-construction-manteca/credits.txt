@@ -1,3 +1,6 @@
-p0.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1541888946425-d81bb19240f5  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1486325212027-8081e485255e  |  License: https://unsplash.com/license
+p0.webp: https://commons.wikimedia.org/wiki/File:Light_Framing_Construction_Picture.jpg | Wikimedia Commons | by Nerv3d5053 | License: CC BY-SA 4.0
+p1.webp: https://commons.wikimedia.org/wiki/File:Calumpit_railway_station_June_18_2026_construction_site_18.jpg | Wikimedia Commons | by P1898 | License: CC BY 4.0
+p2.webp: https://commons.wikimedia.org/wiki/File:Calumpit_railway_station_June_18_2026_construction_site_21.jpg | Wikimedia Commons | by P1898 | License: CC BY 4.0
+p3.webp: https://commons.wikimedia.org/wiki/File:NV_Kitchen_%26_Bath_Remodeling_van.jpg | Wikimedia Commons | by Ser Amantio di Nicolao | License: CC BY-SA 4.0
+p4.webp: https://commons.wikimedia.org/wiki/File:Drywall_Repair_Portland_Oregon_Cascade_-_panoramio.jpg | Wikimedia Commons | by Carl Nurmi | License: CC BY 3.0
+p5.webp: https://commons.wikimedia.org/wiki/File:Hanging_Drywall_(9020064).jpg | Wikimedia Commons | by U.S. Navy photo by Petty Officer 3rd Class Thomas Depippo | License: Public domain

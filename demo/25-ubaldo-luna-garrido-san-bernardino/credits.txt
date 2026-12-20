@@ -1,7 +1,0 @@
-p0.webp: https://unsplash.com/photos/photo-1562259949-e8e7689d7828  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1589939705384-5185137a7f0f  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1501183638710-841dd1904471  |  License: https://unsplash.com/license
-
-p3.webp: https://commons.wikimedia.org/wiki/File:E_Lansing_House_being_Painted.jpg | License: CC BY 2.0 | Creator: Infrogmation of New Orleans | Title: E Lansing House being Painted.jpg | Via: Wikimedia Commons
-p4.webp: https://commons.wikimedia.org/wiki/File:A_home_painter_at_work.jpg | License: CC BY-SA 4.0 | Creator: E. Stanley Ukeni | Title: A home painter at work.jpg | Via: Wikimedia Commons
-p5.webp: https://commons.wikimedia.org/wiki/File:Finish_Line_(4477301427).jpg | License: CC BY 2.0 | Creator: James Lee from Chester, NH, USA | Title: Finish Line (4477301427).jpg | Via: Wikimedia Commons

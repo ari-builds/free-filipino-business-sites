@@ -1,0 +1,11 @@
+Ubaldo Luna Garrido demo - photo credits
+Representative licensed photos of painting and decorating work (not job photos of Ubaldo Luna Garrido). Processed: light sharpen/contrast, WebP q78-82. Long side >= 1600px.
+
+hero.webp: https://commons.wikimedia.org/wiki/File:8%D9%87%D9%85%DB%8C%D8%A7%D8%B1%D8%A7%D9%86.jpg | License: CC BY-SA 4.0 | Creator: Shirin | Title: Crew painting an interior room blue
+interior.webp: https://commons.wikimedia.org/wiki/File:Heimwerker_-_Maler_(DIY)_02.jpg | License: CC BY-SA 3.0 | Creator: Oxfordian Kissuth | Title: Painting an interior wall with a roller
+exterior.webp: https://commons.wikimedia.org/wiki/File:Anstreicher_01_(fcm).jpg | License: CC BY-SA 4.0 | Creator: Frank C. Muller | Title: Painters on ladders finishing an exterior wall
+prep.webp: https://commons.wikimedia.org/wiki/File:Malovan%C3%AD_vnit%C5%99n%C3%ADch_prostor%C5%AF,_Sbor_C%C3%ADrkve_bratrsk%C3%A9_v_Ostrav%C4%9B-Porub%C4%9B,_%C5%BDilinsk%C3%A1_ulice,_Ostrava-Poruba,_Moravskoslezsk%C3%BD_kraj,_Horn%C3%AD_Slezsko_01.jpg | License: CC BY-SA 4.0 | Creator: Fry72 (Karel Frydrysek) | Title: Living room protected with drop cloths for painting
+trim.webp: https://commons.wikimedia.org/wiki/File:Malovan%C3%AD_vnit%C5%99n%C3%ADch_prostor%C5%AF,_Sbor_C%C3%ADrkve_bratrsk%C3%A9_v_Ostrav%C4%9B-Porub%C4%9B,_%C5%BDilinsk%C3%A1_ulice,_Ostrava-Poruba,_Moravskoslezsk%C3%BD_kraj,_Horn%C3%AD_Slezsko_03.jpg | License: CC BY-SA 4.0 | Creator: Fry72 (Karel Frydrysek) | Title: Painter rolling an accent wall between trim
+exterior-prep.webp: https://commons.wikimedia.org/wiki/File:Soniat_Street,_Uptown_New_Orleans_22_April_2026_-_1.jpg | License: CC BY-SA 4.0 | Creator: Infrogmation | Title: Scraping and repainting a house exterior
+highwork.webp: https://commons.wikimedia.org/wiki/File:Southafrican_painter.jpg | License: CC BY-SA 4.0 | Creator: Francesco Orlando | Title: Painter working on exterior trim
+roller.webp: https://images.unsplash.com/photo-1562259949-e8e7689d7828 | License: Unsplash License (https://unsplash.com/license) | Creator: Unsplash contributor | Title: Blue paint roller on a white wall

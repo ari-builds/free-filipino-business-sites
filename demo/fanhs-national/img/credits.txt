@@ -1,0 +1,14 @@
+=== Official FANHS National website images (fanhs-national.org, retrieved Dec 20 2026) - credit FANHS National ===
+hero.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/ae64357b-8519-43f4-83c7-51e221588185/larry.png | Credit: FANHS National
+archives.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/930ee7e5-c1ec-405d-88d2-7a7ba6c8616a/manongs-watching-speedy-dado.jpg | Credit: FANHS National
+chapters.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/14a401fb-6346-40cf-8abe-9df34bc64a6d/musical.png | Credit: FANHS National
+journal.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/ff861d29-89d9-4683-91af-cb6c02c0bb75/journal.png | Credit: FANHS National
+oral.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/fe105b01-8ca0-4985-9af2-d64acbe3db83/header-brownie-troop2.jpg | Credit: FANHS National
+news.webp: FANHS National official website | https://images.squarespace-cdn.com/content/v1/668f202897203627d75342b2/545c28f2-f0e7-4f7d-85bc-321e95b4c582/hero.png | Credit: FANHS National
+
+=== Licensed archival photos from Wikimedia Commons (replace with own archive images if preferred) ===
+museum.webp: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Stockton,_California_skyline.jpg | License: CC BY 4.0 | Creator: Quintin Soloviev | Title: Aerial view of Stockton, California skyline.jpg | Search: Stockton California
+agbayani.webp: https://commons.wikimedia.org/wiki/File:Agbayani_Village_at_Forty_Acres.jpg | License: CC BY-SA 4.0 | Creator: Jmelendresmd | Title: Agbayani Village at Forty Acres.jpg | Search: Filipino farm workers California
+ihotel.webp: https://commons.wikimedia.org/wiki/File:International_Hotel_Facade.jpg | License: CC BY-SA 4.0 | Creator: Dmillard10 | Title: International Hotel Facade.jpg | Search: International Hotel San Francisco
+itliong.webp: https://commons.wikimedia.org/wiki/File:Grave_Marker_of_Larry_Itliong_(ea998581-9243-4313-b03e-96687de2cf9c).jpg | License: Public domain | Creator: NPS Photo | Title: Grave Marker of Larry Itliong (ea998581-9243-4313-b03e-96687de2cf9c).jpg | Search: Larry Itliong
+grape.webp: https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Ch%C3%A1vez_with_John_Giumarra_and_others_ending_CA_Grape_Strike.jpg | License: CC BY 4.0 | Creator: John Malmin, Los Angeles Times | Title: César Chávez with John Giumarra and others ending CA Grape Strike.jpg | Search: Delano grape strike

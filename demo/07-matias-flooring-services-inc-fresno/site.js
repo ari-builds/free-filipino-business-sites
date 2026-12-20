@@ -1,16 +1,47 @@
+/* Shared demo site JS: mobile menu, scroll reveal (replays down + up), form stub. */
 (function(){
-var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
-function watch(){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(e.isIntersecting){e.target.classList.add('in')}
-    else{e.target.classList.remove('in')}
-  })},{threshold:.1,rootMargin:'0px 0px -5% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
-if(mq.matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
-else{watch();if(mq.addEventListener)mq.addEventListener('change',watch)}
-document.querySelectorAll('[data-count]').forEach(function(el){var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var end=+el.dataset.count,t0=null,suf=el.dataset.suf||'';function s(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(s)}requestAnimationFrame(s)});o.observe(el)});
-var pr=document.querySelector('.prog');addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-var b=document.querySelector('.burger'),m=document.querySelector('.mobileNav');b&&b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-document.querySelectorAll('form.contact-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'})});
+  var d=document;
+  /* ---- mobile menu ---- */
+  var burger=d.querySelector('.burger'), mnav=d.querySelector('.mnav');
+  if(burger&&mnav){
+    var open=function(o){
+      mnav.classList.toggle('open',o);
+      d.body.classList.toggle('menu-open',o);
+      burger.setAttribute('aria-expanded',o?'true':'false');
+      d.body.style.overflow=o?'hidden':'';
+    };
+    burger.addEventListener('click',function(){open(!mnav.classList.contains('open'))});
+    mnav.querySelector('.scrim').addEventListener('click',function(){open(false)});
+    var x=mnav.querySelector('.x'); if(x)x.addEventListener('click',function(){open(false)});
+    mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){open(false)})});
+    d.addEventListener('keydown',function(e){if(e.key==='Escape'&&mnav.classList.contains('open'))open(false)});
+  }
+  /* ---- reveal: early trigger, replays when a block fully leaves viewport ---- */
+  var els=[].slice.call(d.querySelectorAll('.rv'));
+  if(els.length){
+    if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});
+    }else{
+      var fullyOut=function(el){var r=el.getBoundingClientRect();return r.bottom<=0||r.top>=window.innerHeight};
+      var io=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){e.target.classList.add('in')}
+          else if(fullyOut(e.target)){e.target.classList.remove('in')}
+        });
+      },{threshold:0.1,rootMargin:'0px 0px -5% 0px'});
+      els.forEach(function(e){io.observe(e)});
+      setTimeout(function(){
+        els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)e.classList.add('in')});
+      },0);
+      setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3000);
+    }
+  }
+  /* ---- preview forms: confirm locally, never send ---- */
+  d.querySelectorAll('form').forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var ok=f.querySelector('.ok');
+      if(ok){ok.textContent='Thanks. This is a free preview site, so nothing was sent. Call us and we will help right away.';}
+    });
+  });
 })();

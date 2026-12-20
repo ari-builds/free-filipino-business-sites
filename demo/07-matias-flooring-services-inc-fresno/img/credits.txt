@@ -1,0 +1,10 @@
+
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:CLASSEN_Verlegung_Laminat.jpg | License: CC BY 4.0 | Creator: Raphael Mecke | Title: CLASSEN Verlegung Laminat.jpg | Via: Wikimedia Commons
+laminate.webp: https://commons.wikimedia.org/wiki/File:Laminate_flooring_assembly.JPG | License: CC BY-SA 4.0 | Creator: Wasrts | Title: Laminate flooring assembly.JPG | Via: Wikimedia Commons
+refinish.webp: https://commons.wikimedia.org/wiki/File:Andreas_Sliber_Gulve_med_b%C3%A5ndsliber_-_Stella_Nova_Gulve.jpg | License: CC BY-SA 3.0 | Creator: Alexander Ross | Title: Andreas Sliber Gulve med båndsliber - Stella Nova Gulve.jpg | Via: Wikimedia Commons
+tile.webp: https://commons.wikimedia.org/wiki/File:Carrelage_de_sol_chocolat.jpg | License: CC BY-SA 4.0 | Creator: Terre du Larzac | Title: Carrelage de sol chocolat.jpg | Via: Wikimedia Commons
+vinyl.webp: https://commons.wikimedia.org/wiki/File:Vintage_Vinyl_Tile_Flooring_South_Beach_(45568707481).jpg | License: CC BY 2.0 | Creator: Phillip Pessar | Title: Vintage Vinyl Tile Flooring South Beach (45568707481).jpg | Via: Wikimedia Commons
+prep.webp: https://commons.wikimedia.org/wiki/File:Dopl%C5%88ov%C3%A1n%C3%AD_parket_(003).jpg | License: CC BY-SA 3.0 | Creator: Juandev | Title: Doplňování parket (003).jpg | Via: Wikimedia Commons
+room.webp: https://commons.wikimedia.org/wiki/File:Fischgr%C3%A4t_route_4_fischbacher_living.jpg | License: CC BY-SA 4.0 | Creator: Robert Fischbacher163 | Title: Fischgrät route 4 fischbacher living.jpg | Via: Wikimedia Commons
+room2.webp: https://commons.wikimedia.org/wiki/File:A_wooden_flooring_room_in_Minhou,_Fuzhou,_Fujian,_China.jpg | License: CC BY 3.0 | Creator: Adonis Lin | Title: A wooden flooring room in Minhou, Fuzhou, Fujian, China.jpg | Via: Wikimedia Commons

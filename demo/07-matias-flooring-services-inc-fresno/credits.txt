@@ -1,3 +1,0 @@
-can0.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Floor_Tiles_01.jpg  |  License: CC BY-SA 4.0  |  by Stilfehler
-can1.webp: https://commons.wikimedia.org/wiki/File:California_Kitchen_Floor_Tiles_02.jpg  |  License: CC BY-SA 4.0  |  by Stilfehler
-can2.webp: https://commons.wikimedia.org/w/index.php?curid=99484719  |  License: BY-SA 4.0  |  by BestRugPrices

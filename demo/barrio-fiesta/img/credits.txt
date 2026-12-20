@@ -1,0 +1,11 @@
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:Patio_Filipino_crispy_pata.JPG | License: CC BY-SA 3.0 | Creator: BrokenSphere | Title: Patio Filipino crispy pata.JPG | Via: Wikimedia Commons
+crispy.webp: https://commons.wikimedia.org/wiki/File:Crispy_Pata_Pork.jpg | License: CC BY-SA 4.0 | Creator: Cyapoj | Title: Crispy Pata Pork.jpg | Via: Wikimedia Commons
+kare.webp: https://commons.wikimedia.org/wiki/File:Oxtail_kare-kare_1.JPG | License: CC BY 3.0 | Creator: BrokenSphere | Title: Oxtail kare-kare 1.JPG | Via: Wikimedia Commons
+lechon.webp: https://commons.wikimedia.org/wiki/File:Lechon_Kawali_Chula_Vista.jpg | License: CC BY-SA 4.0 | Creator: RightCowLeftCoast | Title: Lechon Kawali Chula Vista.jpg | Via: Wikimedia Commons
+pancit.webp: https://commons.wikimedia.org/wiki/File:Pancit_bihon_1.jpg | License: CC0 | Creator: Obsidian Soul | Title: Pancit bihon 1.jpg | Via: Wikimedia Commons
+lumpia.webp: https://commons.wikimedia.org/wiki/File:Lumpia_Shanghai,_Dec_2025.jpg | License: CC BY-SA 4.0 | Creator: Ralff Nestor Nacor | Title: Lumpia Shanghai, Dec 2025.jpg | Via: Wikimedia Commons
+adobo.webp: https://commons.wikimedia.org/wiki/File:Adobo_DSCF4391.jpg | License: CC BY-SA 4.0 | Creator: Joy D. Ganaden | Title: Adobo DSCF4391.jpg | Via: Wikimedia Commons
+sinigang.webp: https://commons.wikimedia.org/wiki/File:1591aSinigang_bangus.jpg | License: CC0 | Creator: Judgefloro | Title: 1591aSinigang bangus.jpg | Via: Wikimedia Commons
+kamayan.webp: https://commons.wikimedia.org/wiki/File:Boodle_fight_(kamayan)_01.jpg | License: CC BY-SA 4.0 | Creator: Ej Afable | Title: Boodle fight (kamayan) 01.jpg | Via: Wikimedia Commons
+interior.webp: https://commons.wikimedia.org/wiki/File:Interior_2026-06-15Cabel_Filipino_Heritage_Restaurant_02.jpg | License: CC BY 4.0 | Creator: P1898 | Title: Interior 2026-06-15Cabel Filipino Heritage Restaurant 02.jpg | Via: Wikimedia Commons

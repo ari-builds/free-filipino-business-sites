@@ -1,0 +1,7 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:E_Lansing_House_being_Painted.jpg | License: CC BY 2.0 | Creator: Infrogmation of New Orleans | via Wikimedia Commons
+interior.webp: https://commons.wikimedia.org/wiki/File:Painter_paints_a_room_arp.jpg | License: Public domain | Creator: Adrian Pingstone (Arpingstone) | via Wikimedia Commons
+exterior.webp: https://commons.wikimedia.org/wiki/File:House_painting.jpg | License: CC BY-SA 4.0 | Creator: Kottakkalnet | via Wikimedia Commons
+cabinet.webp: https://commons.wikimedia.org/wiki/File:2014-365-202_Kitchen_Project_Completion_(14714432392).jpg | License: CC BY 2.0 | Creator: cogdogblog | via Wikimedia Commons
+prep.webp: https://commons.wikimedia.org/wiki/File:Tray,_brush,_roller,_paint_(4116925693).jpg | License: CC BY 2.0 | Creator: whereareyousimon | via Wikimedia Commons
+trim.webp: https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg | License: CC BY 2.0 | Creator: Bart Everson | via Wikimedia Commons
+crew.webp: https://commons.wikimedia.org/wiki/File:A_home_painter_at_work.jpg | License: CC BY-SA 4.0 | Creator: E. Stanley Ukeni | via Wikimedia Commons

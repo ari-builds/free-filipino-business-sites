@@ -1,0 +1,6 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:USACE_continues_construction_at_Wiesbaden_High_School_(6162456618).jpg | Wikimedia Commons | U.S. Army Corps of Engineers Europe District | Public domain
+framing.webp: https://commons.wikimedia.org/wiki/File:Installation_of_steel_framing_for_ticket_machines_in_the_future_LIRR_passenger_concourse._(CM014B,_09-24-2018)_(44925115452).jpg | Wikimedia Commons | MTA Capital Construction Mega Projects | CC BY 2.0
+drywall.webp: https://commons.wikimedia.org/wiki/File:Drywall_installation_in_unidentified_home_(10926427913).jpg | Wikimedia Commons | City of Boston Archives | CC BY 2.0
+insulation.webp: https://commons.wikimedia.org/wiki/File:Installation_of_insulation_in_the_future_LIRR_concourse_Customer_Service_Rooms._(CM014B,_3-07-2018)_(26896975778).jpg | Wikimedia Commons | MTA Capital Construction Mega Projects | CC BY 2.0
+tools.webp: https://commons.wikimedia.org/wiki/File:Drywall_and_tools.jpg | Wikimedia Commons | Timothyjosephwood | CC BY-SA 4.0
+commercial.webp: https://commons.wikimedia.org/wiki/File:Passenger_escalator_installation_in_the_west_cavern._(CM007,_10-24-2018)_(44844533314).jpg | Wikimedia Commons | MTA Capital Construction Mega Projects | CC BY 2.0

@@ -1,0 +1,12 @@
+
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:Bayanihan_1.JPG | License: CC BY-SA 3.0 | Creator: Bonvallite | Title: Bayanihan 1.JPG | Via: Wikimedia Commons
+bayanihan2.webp: https://commons.wikimedia.org/wiki/File:Bayanihan_2.JPG | License: CC BY-SA 3.0 | Creator: Bonvallite | Title: Bayanihan 2.JPG | Via: Wikimedia Commons
+bayanihan3.webp: https://commons.wikimedia.org/wiki/File:Bayanihan_3.JPG | License: CC BY-SA 3.0 | Creator: Bonvallite | Title: Bayanihan 3.JPG | Via: Wikimedia Commons
+bayanihan4.webp: https://commons.wikimedia.org/wiki/File:Bayanihan_4.JPG | License: CC BY-SA 3.0 | Creator: Bonvallite | Title: Bayanihan 4.JPG | Via: Wikimedia Commons
+center.webp: https://commons.wikimedia.org/wiki/File:2013,_Filipino_Community_Cultural_Center_-_panoramio.jpg | License: CC BY-SA 3.0 | Creator: Chris English | Title: 2013, Filipino Community Cultural Center - panoramio.jpg | Via: Wikimedia Commons
+march.webp: https://commons.wikimedia.org/wiki/File:Filipino_American_march.jpg | License: Public domain | Creator: Natsirtj at English Wikipedia | Title: Filipino American march.jpg | Via: Wikimedia Commons
+fahm.webp: https://commons.wikimedia.org/wiki/File:Filipino_American_History_Month_Author_Panel_-_Group_photo_5.jpg | License: Public domain | Creator: Azalea J Ebbay | Title: Filipino American History Month Author Panel - Group photo 5.jpg | Via: Wikimedia Commons
+hall.webp: https://commons.wikimedia.org/wiki/File:Filipino_American_Community_Hall_3.JPG | License: Public domain | Creator: Murderbike | Title: Filipino American Community Hall 3.JPG | Via: Wikimedia Commons
+blockparty.webp: https://commons.wikimedia.org/wiki/File:Filipino_American_History_Month_Little_Manila_Block_Party,_Woodside,_Queens_2026.jpg | License: CC BY 4.0 | Creator: CastIronSeasoner | Title: Filipino American History Month Little Manila Block Party, Woodside, Queens 2026.jpg | Via: Wikimedia Commons
+outreach.webp: https://commons.wikimedia.org/wiki/File:MRF-SEA,_Philippine_Service_Members_Support_Filipino_Communities_During_Local_Holiday_Outreach_(9459417).jpg | License: Public domain | Creator: U.S. Marine Corps photo by Lance Cpl. Alexis Ballin | Title: MRF-SEA, Philippine Service Members Support Filipino Communities During Local Holiday Outreach (9459417).jpg | Via: Wikimedia Commons

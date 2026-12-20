@@ -9,7 +9,7 @@ File mapping:
 - commercial.webp: Lanuza Roofing Corporation (12) gallery photo, same company gallery
 - metal.webp: Lanuza Roofing Corporation (14) gallery photo, same company gallery
 - repair.webp: Lanuza Roofing Corporation (23) gallery photo, same company gallery
-- crew.webp: Lanuza Roofing Corporation (2) gallery photo, same company gallery
+- crew.webp: Lanuza Roofing Corporation (17) gallery photo, same company gallery
 - shingle.webp: Lanuza Roofing Corporation (3) gallery photo, same company gallery
 - solarroof.webp: Lanuza Roofing Corporation (24) gallery photo, same company gallery
 Processing: Lanczos upscale to 1600px long side where needed, light unsharp mask and contrast, WebP quality 82.

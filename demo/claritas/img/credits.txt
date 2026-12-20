@@ -1,0 +1,8 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:Lechong_Kawali_at_La_Herencia_Comida.jpg | License: CC BY-SA 4.0 | Creator: Ymirazudis | via Wikimedia Commons
+adobo.webp: https://commons.wikimedia.org/wiki/File:Pork_Adobo_-_11618429074.jpg | License: CC BY 2.0 | Creator: pulaw | via Wikimedia Commons
+lechon.webp: https://commons.wikimedia.org/wiki/File:Lechon_Kawali_Chula_Vista.jpg | License: CC BY-SA 4.0 | Creator: RightCowLeftCoast | via Wikimedia Commons
+sisig.webp: https://commons.wikimedia.org/wiki/File:Sizzling_Sisig.jpg | License: CC BY-SA 4.0 | Creator: Ej Afable | via Wikimedia Commons
+pancit.webp: https://commons.wikimedia.org/wiki/File:Pancit_bihon_(Filipino_rice_noodles).jpg | License: CC0 | Creator: Obsidian Soul | via Wikimedia Commons
+lumpia.webp: https://commons.wikimedia.org/wiki/File:Lumpiang_Shanghai_sa_Bilao.jpg | License: CC BY-SA 4.0 | Creator: ShmilyDigital | via Wikimedia Commons
+turon.webp: https://commons.wikimedia.org/wiki/File:Turon.jpg | License: CC BY 3.0 | Creator: FoxLad at English Wikipedia | via Wikimedia Commons
+halo.webp: https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg | License: CC BY-SA 4.0 | Creator: Herbertkikoy | via Wikimedia Commons

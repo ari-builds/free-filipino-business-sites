@@ -1,0 +1,14 @@
+# Photos from Karilagan Restaurant's own website (karilagan.com) - business-owned
+hero.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Karilagan_Front2.jpg | Business-owned photo from karilagan.com | Original: Karilagan_Front2.jpg
+interior.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Karilagan_interior1.jpg | Business-owned photo from karilagan.com | Original: Karilagan_interior1.jpg
+pancit.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu1.jpg | Business-owned photo from karilagan.com | Original: menu1.jpg
+lechon.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu10.jpg | Business-owned photo from karilagan.com | Original: menu10.jpg
+fried.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu11.jpg | Business-owned photo from karilagan.com | Original: menu11.jpg
+lumpia.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu12.jpg | Business-owned photo from karilagan.com | Original: menu12.jpg
+pinakbet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu13.jpg | Business-owned photo from karilagan.com | Original: menu13.jpg
+beef.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu14.jpg | Business-owned photo from karilagan.com | Original: menu14.jpg
+sinigang.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu7.jpg | Business-owned photo from karilagan.com | Original: menu7.jpg
+sisig.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu8.jpg | Business-owned photo from karilagan.com | Original: menu8.jpg
+fish.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu9.jpg | Business-owned photo from karilagan.com | Original: menu9.jpg
+party.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering4.jpg | Business-owned photo from karilagan.com | Original: Catering4.jpg
+buffet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering9.jpg | Business-owned photo from karilagan.com | Original: Catering9.jpg

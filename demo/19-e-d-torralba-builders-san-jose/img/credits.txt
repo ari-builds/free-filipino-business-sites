@@ -1,0 +1,9 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:Construction-work.jpg | License: CC BY-SA 4.0 | Creator: Sachinshelar486 | Title: File:Construction-work.jpg | Via: Wikimedia Commons
+framing.webp: https://commons.wikimedia.org/wiki/File:House_Construction_01.jpg | License: CC BY-SA 4.0 | Creator: Bukulu Steven | Title: File:House Construction 01.jpg | Via: Wikimedia Commons
+drywall.webp: https://commons.wikimedia.org/wiki/File:Fiberglass_in_Ceiling.JPG | License: CC BY-SA 3.0 | Creator: DanielleLevi | Title: File:Fiberglass in Ceiling.JPG | Via: Wikimedia Commons
+construction.webp: https://commons.wikimedia.org/wiki/File:Bau,_Kossuth_Stra%C3%9Fe_59,_2025_Acsa.jpg | License: CC BY-SA 4.0 | Creator: Globetrotter19 | Title: File:Bau, Kossuth Straße 59, 2025 Acsa.jpg | Via: Wikimedia Commons
+kitchen.webp: https://commons.wikimedia.org/wiki/File:2025-05-08_11_54_00_Kitchen_and_dining_area_within_Playpad_Bucks_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg | License: CC BY-SA 4.0 | Creator: Famartin | Title: File:2025-05-08 11 54 00 Kitchen and dining area within Playpad Bucks in Middletown Township, Bucks County, Pennsylvania.jpg | Via: Wikimedia Commons
+kitchen2.webp: https://commons.wikimedia.org/wiki/File:Azpira.jpg | License: CC BY-SA 3.0 | Creator: Wikimaribarre | Title: File:Azpira.jpg | Via: Wikimedia Commons
+bath.webp: https://commons.wikimedia.org/wiki/File:Badezimmer_02.JPG | License: CC BY-SA 3.0 | Creator: Traumrune | Title: File:Badezimmer 02.JPG | Via: Wikimedia Commons
+exterior.webp: https://commons.wikimedia.org/wiki/File:Coast_Range,_California.jpg | License: CC BY-SA 4.0 | Creator: GIANTPAPAYA | Title: File:Coast Range, California.jpg | Via: Wikimedia Commons
+living.webp: https://commons.wikimedia.org/wiki/File:A_standard_living_room_in_Accra.jpg | License: CC BY-SA 4.0 | Creator: Kwameghana | Title: File:A standard living room in Accra.jpg | Via: Wikimedia Commons

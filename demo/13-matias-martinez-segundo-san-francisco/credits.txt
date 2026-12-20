@@ -1,3 +1,6 @@
-p0.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1541888946425-d81bb19240f5  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1486325212027-8081e485255e  |  License: https://unsplash.com/license
+p0.webp: https://unsplash.com/photos/photo-1504307651254-35680f356dfd | License: https://unsplash.com/license
+p1.webp: Framers (5349291572).jpg | https://commons.wikimedia.org/wiki/File:Framers_(5349291572).jpg | Wikimedia Commons | License: CC BY 2.0
+p2.webp: Residential construction fall arrest (9256410594).jpg | https://commons.wikimedia.org/wiki/File:Residential_construction_fall_arrest_(9256410594).jpg | Wikimedia Commons | License: Public domain
+p3.webp: Bathroom Renovation (15156403963).jpg | https://commons.wikimedia.org/wiki/File:Bathroom_Renovation_(15156403963).jpg | Wikimedia Commons | by marsupium photography | License: CC BY-SA 2.0
+p4.webp: Creative individual working in a modern kitchen reviewing color samples and designs.jpg | https://commons.wikimedia.org/wiki/File:Creative_individual_working_in_a_modern_kitchen_reviewing_color_samples_and_designs.jpg | Wikimedia Commons | by Shixart1985 | License: CC BY 2.0
+p5.webp: Framing fall prevention (9253620155).jpg | https://commons.wikimedia.org/wiki/File:Framing_fall_prevention_(9253620155).jpg | Wikimedia Commons | License: Public domain

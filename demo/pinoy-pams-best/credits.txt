@@ -1,1 +1,19 @@
-p0.webp-p4.webp: real photos from the business's own website https://pinoypamsbest.com/ (wp-content/uploads/2021/04/, business-owned)
+Pinoy Pam's Best - image credits and sources
+Research date: 2026-12-20
+
+Images from the business's own website (pinoypamsbest.com, WordPress media library, 2021/04 uploads):
+- hero.webp: https://pinoypamsbest.com/wp-content/uploads/2021/04/Pinoy-Pams-Best-Lechon.jpg (1920x1080, business-owned)
+- lechon-belly.webp: https://pinoypamsbest.com/wp-content/uploads/2021/04/DSC1986-J-scaled-e1619249764457.jpg (original 1237x800, business-owned; resized to 1600px long side for this preview)
+
+Illustrative licensed dish photos from Wikimedia Commons, matched to items on the Pinoy Pam's Best menu:
+- caldereta.webp: "Beef caldereta.jpg" by sonia, CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Beef_caldereta.jpg
+- menudo.webp: "Pork Menudo, Jun 2024.jpg" by Ralffralff, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Pork_Menudo,_Jun_2024.jpg
+- daing-bangus.webp: "Daing na bangus with egg and rice.jpg" by Aerous, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Daing_na_bangus_with_egg_and_rice.jpg
+- pancit-bihon.webp: "Pancit Bihon Guisado.jpg" by Aerous, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Pancit_Bihon_Guisado.jpg
+- pancit-palabok.webp: "Pancit Palabok (BGC Taguig City) 06.jpg" by SJasminum, CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Pancit_Palabok_(BGC_Taguig_City)_06.jpg
+- bistek.webp: "Bistek Tagalog DSCF3899.jpg" by Joy D. Ganaden (Joysthick), CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bistek_Tagalog_DSCF3899.jpg
+
+Facts sources:
+- https://pinoypamsbest.com/ (home, hours, phones, email, address, best sellers)
+- https://pinoypamsbest.com/story/ (Pamela Perez story, 2009 Laguna Hills Mall Food Court, Dec 2010 closure, Lake Forest relocation, groceries)
+- https://pinoypamsbest.com/menu/ (full menu categories and dish names)

@@ -1,0 +1,9 @@
+p0.webp: https://commons.wikimedia.org/wiki/File:Authentic_Kapampangan_Sisig.jpg | License: CC BY-SA 4.0 | Creator: Joy L. Cruz | Source: Wikimedia Commons | Title: File:Authentic Kapampangan Sisig.jpg | 1920x1509
+p1.webp: https://commons.wikimedia.org/wiki/File:Sizzling_Sisig.jpg | License: CC BY-SA 4.0 | Creator: Ej Afable | Source: Wikimedia Commons | Title: File:Sizzling Sisig.jpg | 1920x1278
+p2.webp: https://commons.wikimedia.org/wiki/File:Kare-Kare_in_La_Herencia_Comida_Restaurant.jpg | License: CC BY-SA 4.0 | Creator: MarvinBikolano | Source: Wikimedia Commons | Title: File:Kare-Kare in La Herencia Comida Restaurant.jpg | 1920x1080
+p3.webp: https://commons.wikimedia.org/wiki/File:Lechon_Kawali_Chula_Vista.jpg | License: CC BY-SA 4.0 | Creator: RightCowLeftCoast | Source: Wikimedia Commons | Title: File:Lechon Kawali Chula Vista.jpg | 1920x1080
+p4.webp: https://commons.wikimedia.org/wiki/File:Bulalo_(Beef_stew_-_Philippines).jpg | License: CC0 | Creator: Obsidian Soul | Source: Wikimedia Commons | Title: File:Bulalo (Beef stew - Philippines).jpg | 1920x1440
+p5.webp: https://commons.wikimedia.org/wiki/File:Pancit_Guisado,_Feb_2024.jpg | License: CC BY-SA 4.0 | Creator: Ralff Nestor Nacor | Source: Wikimedia Commons | Title: File:Pancit Guisado, Feb 2024.jpg | 1920x1357
+p6.webp: https://commons.wikimedia.org/wiki/File:Traditional_Filipino_lumpia.jpg | License: CC BY-SA 4.0 | Creator: Irvin (PH-WC) | Source: Wikimedia Commons | Title: File:Traditional Filipino lumpia.jpg | 1920x1440
+p7.webp: https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg | License: CC BY 2.0 | Creator: dbgg1979 on flickr | Source: Wikimedia Commons | Title: File:Chicken adobo.jpg | 1920x1440
+p8.webp: https://commons.wikimedia.org/wiki/File:Sisig_in_a_Sizzling_Plate.jpg | License: CC BY-SA 4.0 | Creator: MarvinBikolano | Source: Wikimedia Commons | Title: File:Sisig in a Sizzling Plate.jpg | 1920x1080

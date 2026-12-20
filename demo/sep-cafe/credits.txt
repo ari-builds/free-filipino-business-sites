@@ -1,0 +1,9 @@
+p0.webp: SEP Filipino Grocery official banner with store shelves and delivery info | https://sepfilipinogrocery.com/ | SEP Filipino Grocery official website | Own promotional image
+p1.webp: Instant Pancit Canton + Fishball from U.P. Diliman | https://commons.wikimedia.org/wiki/File:Instant_Pancit_Canton_%2B_Fishball_from_U.P._Diliman.jpg | Wikimedia Commons | by Ralff Nestor Nacor | License: CC BY-SA 4.0
+p2.webp: Balut vendor in the Philippines | https://commons.wikimedia.org/wiki/File:EGG_BALUT.jpg | Wikimedia Commons | by Judgefloro | License: CC BY-SA 4.0
+p3.webp: Walking taho street vendor in the Philippines | https://commons.wikimedia.org/wiki/File:1955Walking_taho_street_vendors_in_the_Philippines_03.jpg | Wikimedia Commons | by Judgefloro | License: CC0
+p4.webp: Kapeng Barako | https://commons.wikimedia.org/wiki/File:Kapeng_Barako.jpg | Wikimedia Commons | by Skippy | License: CC BY-SA 3.0
+p5.webp: Bag of pandesal | https://commons.wikimedia.org/wiki/File:Bag_of_pandesal.JPG | Wikimedia Commons | by BrokenSphere | License: CC BY-SA 3.0
+p6.webp: Matcha Bubble Milk Tea | https://commons.wikimedia.org/wiki/File:Matcha_Bubble_Milk_Tea,_Apr_2026.jpg | Wikimedia Commons | by Ralff Nestor Nacor | License: CC BY-SA 4.0
+p7.webp: Isang sari-sari store sa Maynila | https://commons.wikimedia.org/wiki/File:Isang_sari-sari_store_sa_Maynila.jpg | Wikimedia Commons | by Sayubis | License: CC BY-SA 4.0
+p8.webp: Binalot local rice meal in the Philippines | https://commons.wikimedia.org/wiki/File:Binalot-_local_rice_meal_in_the_Philippines.jpg | Wikimedia Commons | by Jerick Parrone | License: CC BY-SA 2.0

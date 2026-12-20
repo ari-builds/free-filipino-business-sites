@@ -1,3 +1,9 @@
-p0.webp: https://unsplash.com/photos/photo-1503387762-592deb58ef4e  |  License: https://unsplash.com/license
-p1.webp: https://unsplash.com/photos/photo-1519710164239-da123dc03ef4  |  License: https://unsplash.com/license
-p2.webp: https://unsplash.com/photos/photo-1486325212027-8081e485255e  |  License: https://unsplash.com/license
+# Photos fetched for this preview (Wikimedia Commons, licensed)
+hero.webp: https://commons.wikimedia.org/wiki/File:Modern_house_view_showing_living_room_and_outdoor_patio_area_with_sliding_glass_doors.jpg | License: CC BY 2.0 | Creator: Shixart1985 | Title: Modern house view showing living room and outdoor patio area with sliding glass doors.jpg | Via: Wikimedia Commons
+shower.webp: https://commons.wikimedia.org/wiki/File:Shower_Door_Installation.jpg | License: CC0 | Creator: Whoisjohngalt | Title: Shower Door Installation.jpg | Via: Wikimedia Commons
+window.webp: https://commons.wikimedia.org/wiki/File:A_joiner_prepares_a_window_for_installation.jpg | License: CC BY-SA 4.0 | Creator: LittleDwangs | Title: A joiner prepares a window for installation.jpg | Via: Wikimedia Commons
+frame.webp: https://commons.wikimedia.org/wiki/File:Glazier_cutting_and_installing_glass_in_Northern_Nigeria_(44).jpg | License: CC BY-SA 4.0 | Creator: Majalam | Title: Glazier cutting and installing glass in Northern Nigeria (44).jpg | Via: Wikimedia Commons
+frame2.webp: https://commons.wikimedia.org/wiki/File:Glazier_cutting_and_installing_glass_in_Northern_Nigeria_(53).jpg | License: CC BY-SA 4.0 | Creator: Majalam | Title: Glazier cutting and installing glass in Northern Nigeria (53).jpg | Via: Wikimedia Commons
+glass.webp: https://commons.wikimedia.org/wiki/File:Glazier_cutting_and_installing_glass_in_Northern_Nigeria_(49).jpg | License: CC BY-SA 4.0 | Creator: Majalam | Title: Glazier cutting and installing glass in Northern Nigeria (49).jpg | Via: Wikimedia Commons
+crew.webp: https://commons.wikimedia.org/wiki/File:Glazier_cutting_and_installing_glass_in_Northern_Nigeria_(36).jpg | License: CC BY-SA 4.0 | Creator: Majalam | Title: Glazier cutting and installing glass in Northern Nigeria (36).jpg | Via: Wikimedia Commons
+patio.webp: https://commons.wikimedia.org/wiki/File:Upvc_Patio_doors.JPG | License: CC0 | Creator: Tucker T | Title: Upvc Patio doors.JPG | Via: Wikimedia Commons

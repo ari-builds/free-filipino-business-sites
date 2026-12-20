@@ -1,0 +1,7 @@
+hero.webp: https://commons.wikimedia.org/wiki/File:Agbayani_Village_at_Forty_Acres.jpg | License: CC BY-SA 4.0 | Creator: Jmelendresmd | via Wikimedia Commons
+board-sapida.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: John Sapida, President
+board-danika.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: Danika Sapida, Secretary
+board-diente.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: Xenia Diente
+board-crowder.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: Lorial Crowder
+board-basaca.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: Melinda Basaca
+board-decicco.webp: https://www.fanhsmetrony.org/board | License: Own public photo, FANHS-MNY official website | Subject: Theresa DeCicco-Dizon

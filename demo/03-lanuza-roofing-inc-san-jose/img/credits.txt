@@ -1,0 +1,16 @@
+All photos on this page are the business's own public project-gallery photos, downloaded from the Lanuza Roofing Corporation website (roofingcor.com) client gallery hosted on the company's Firebase storage and resized/optimized to WebP. No stock or generated photos are used.
+Source pages:
+- https://roofingcor.com/ (home, portfolio and gallery images)
+- https://firebasestorage.googleapis.com/v0/b/genius-tech-crm.appspot.com/o/galleryClientes%2Fc1ae31b9-ebf9-4578-b821-688b6b45554f%2FfotosCliente%2F (Lanuza Roofing Corporation gallery folder, 25 images)
+File mapping:
+- hero.webp: gallery job photo (own/10.jpg), site gallery https://firebasestorage.googleapis.com/v0/b/genius-tech-crm.appspot.com/o/galleryClientes%2Fc1ae31b9-ebf9-4578-b821-688b6b45554f%2FfotosCliente%2F
+- solar.webp: gallery roof-detail photo (own/14.jpg), same company gallery
+- residential.webp: Lanuza Roofing Corporation (9) gallery photo, same company gallery
+- commercial.webp: Lanuza Roofing Corporation (12) gallery photo, same company gallery
+- metal.webp: Lanuza Roofing Corporation (14) gallery photo, same company gallery
+- repair.webp: Lanuza Roofing Corporation (23) gallery photo, same company gallery
+- crew.webp: Lanuza Roofing Corporation (2) gallery photo, same company gallery
+- shingle.webp: Lanuza Roofing Corporation (3) gallery photo, same company gallery
+- solarroof.webp: Lanuza Roofing Corporation (24) gallery photo, same company gallery
+Processing: Lanczos upscale to 1600px long side where needed, light unsharp mask and contrast, WebP quality 82.
+Facts sources: roofingcor.com (services, 39 years, Tesla installer program, service area, email, hours, address, phone), CSLB license lookup / BuildZoom / BBB (license #1043399, Roofing, active), Yelp listing (phone, address), Brave search index of those pages.

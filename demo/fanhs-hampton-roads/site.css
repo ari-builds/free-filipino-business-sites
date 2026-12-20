@@ -97,7 +97,7 @@ section.tight{padding:64px 0}
 /* wide photo band */
 .band{position:relative;min-height:clamp(360px,62vh,560px);display:flex;align-items:flex-end;color:#fff;isolation:isolate}
 .band .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
-.band:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(35,15,8,.04),rgba(35,15,8,.7))}
+.band:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,22,24,.38),rgba(12,22,24,.86))}
 .band .wrap{padding-top:56px;padding-bottom:56px}
 .band h2{max-width:26ch;text-shadow:0 2px 20px rgba(0,0,0,.45)}
 .band p{max-width:58ch;color:#e6eeed;margin-top:10px}

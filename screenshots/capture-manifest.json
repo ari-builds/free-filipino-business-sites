@@ -1,0 +1,236 @@
+[
+  {
+    "site": "04-ubaldo-aguilera-construction-manteca",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/04-ubaldo-aguilera-construction-manteca/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "04-ubaldo-aguilera-construction-manteca",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/04-ubaldo-aguilera-construction-manteca/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "12-sumaya-painting-chula-vista",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/12-sumaya-painting-chula-vista/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "12-sumaya-painting-chula-vista",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/12-sumaya-painting-chula-vista/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "20-gonzaga-painting-design-bakersfield",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/20-gonzaga-painting-design-bakersfield/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "20-gonzaga-painting-design-bakersfield",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/20-gonzaga-painting-design-bakersfield/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "28-a-m-mallari-construction-burbank",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/28-a-m-mallari-construction-burbank/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "28-a-m-mallari-construction-burbank",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/28-a-m-mallari-construction-burbank/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "dnew-aristocrat",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/dnew-aristocrat/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "dnew-aristocrat",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/dnew-aristocrat/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "fanhs-new-jersey",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/fanhs-new-jersey/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "fanhs-new-jersey",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/fanhs-new-jersey/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "grill-21",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/grill-21/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "grill-21",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/grill-21/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "minas-kitchenette",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/minas-kitchenette/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "minas-kitchenette",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/minas-kitchenette/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  },
+  {
+    "site": "rb-filipino-cuisine",
+    "browser": "webkit-iphone13",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/rb-filipino-cuisine/",
+    "screenshots": [
+      "webkit-iphone13-q1.png",
+      "webkit-iphone13-q2.png",
+      "webkit-iphone13-q3.png",
+      "webkit-iphone13-q4.png",
+      "webkit-iphone13-top-again.png",
+      "webkit-iphone13-top.png"
+    ]
+  },
+  {
+    "site": "rb-filipino-cuisine",
+    "browser": "chromium-desktop",
+    "url": "https://ari-builds.github.io/free-filipino-business-sites/demo/rb-filipino-cuisine/",
+    "screenshots": [
+      "chromium-desktop-q1.png",
+      "chromium-desktop-q2.png",
+      "chromium-desktop-q3.png",
+      "chromium-desktop-q4.png",
+      "chromium-desktop-top-again.png",
+      "chromium-desktop-top.png"
+    ]
+  }
+]

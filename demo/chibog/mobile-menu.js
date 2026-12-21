@@ -35,7 +35,7 @@
     // Optional footer note
     note: '',
     // Selector for header element to inject burger into (or null to append to body)
-    headerSelector: 'header nav, header .wrap, header',
+    headerSelector: 'header .wrap, header nav',
     // CSS custom property prefix (for theming)
     cssPrefix: 'nc-'
   };

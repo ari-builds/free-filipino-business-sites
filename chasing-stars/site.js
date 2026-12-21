@@ -74,7 +74,7 @@
         return response.json();
       })
       .then(function() {
-        var confirmation = form.querySelector('.confirmation-message');
+        var confirmation = form.parentElement.querySelector('.confirmation-message');
         if (confirmation) {
           confirmation.style.display = 'block';
           confirmation.scrollIntoView({ behavior: 'smooth', block: 'start' });

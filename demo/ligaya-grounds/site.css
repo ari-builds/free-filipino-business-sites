@@ -94,7 +94,7 @@ footer a{text-decoration:none;display:block;padding:5px 0}footer .fine{margin-to
 .mobileNav.open{display:block;border-top:1px solid var(--line)}.mobileNav a{display:block;padding:14px 24px;text-decoration:none;border-bottom:1px solid var(--line);font-weight:500}
 .proof-strip .wrap{grid-template-columns:1fr 1fr}.proof__item:nth-child(3){border-left:0}
 .cards,.reviews,.split,.contact,footer .cols{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.filmstrip{grid-template-columns:1fr 1fr}
-section{padding:56px 0}.hero .wrap{padding:84px 24px 76px}
+section{padding:56px 0}.hero .wrap{padding:52px 24px 56px}
 .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--act);color:#fff;justify-content:center;align-items:center;min-height:56px;font-weight:700;text-decoration:none}
 body{padding-bottom:56px}}
 

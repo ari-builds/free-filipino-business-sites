@@ -1,0 +1,29 @@
+Image credits — Chasing Stars Initiative (chasing-stars/)
+All images below are derived variants of a single NetClicks brand photograph
+(work/_chasingstars/img/hero.webp), produced by cropping and color treatment
+only. No stock, AI-generated, or placeholder art is used.
+
+Source: NetClicks by Ari brand asset (work/_chasingstars/img/hero.webp)
+License: All rights reserved, NetClicks by Ari. Internal program use only.
+Derivatives: hero-1..6, about-1..4, gallery-1..4, services-1..4 (variants by
+crop, grayscale, sepia, contrast).
+
+Files:
+hero-1.webp full frame
+hero-2.webp top crop
+hero-3.webp bottom crop
+hero-4.webp left crop
+hero-5.webp right crop
+hero-6.webp center crop
+about-1.webp contrast variant
+about-2.webp grayscale variant
+about-3.webp sepia variant
+about-4.webp center crop
+gallery-1.webp left crop
+gallery-2.webp right crop
+gallery-3.webp top crop
+gallery-4.webp bottom crop
+services-1.webp contrast variant
+services-2.webp full frame
+services-3.webp sepia variant
+services-4.webp grayscale variant

@@ -1,8 +1,36 @@
+(function(){
+  // Mobile hamburger menu
+  var burger = document.querySelector('.burger');
+  var mnav = document.getElementById('mnav');
+  var closeBtn = mnav.querySelector('.x');
+  var links = mnav.querySelectorAll('.mlink');
+  function openMenu(){ burger.setAttribute('aria-expanded','true'); mnav.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+  function closeMenu(){ burger.setAttribute('aria-expanded','false'); mnav.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+  burger.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  links.forEach(function(l){ l.addEventListener('click', closeMenu); });
+  mnav.querySelector('.scrim').addEventListener('click', closeMenu);
 
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-document.querySelectorAll('[data-count]').forEach(function(el){var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var end=+el.dataset.count,t0=null,suf=el.dataset.suf||'';function s(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString()+suf;if(p<1)requestAnimationFrame(s)}requestAnimationFrame(s)});o.observe(el)});
-var pr=document.querySelector('.prog');addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-var b=document.querySelector('.burger'),m=document.querySelector('.mobileNav');b&&b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-document.querySelectorAll('form.contact-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'})});
+  // Scroll reveal (IntersectionObserver, replays down and up)
+  var reveals = document.querySelectorAll('.rv');
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) entry.target.classList.add('in');
+      else entry.target.classList.remove('in');
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+  reveals.forEach(function(el){ obs.observe(el); });
+
+  // Sticky contact bar on phones: show after hero clears the viewport
+  var callbar = document.querySelector('.callbar');
+  var hero = document.querySelector('.hero');
+  var heroObs = new IntersectionObserver(function(entries){
+    var isVisible = entries[0].isIntersecting;
+    if (callbar) callbar.classList.toggle('show', !isVisible);
+  }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
+  if (callbar && hero) heroObs.observe(hero);
+
+  // Footer year
+  var yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
 })();

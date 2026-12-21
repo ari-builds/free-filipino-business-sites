@@ -17,7 +17,7 @@
     d.addEventListener('keydown',function(e){if(e.key==='Escape'&&mnav.classList.contains('open'))open(false)});
   }
   /* ---- reveal: early trigger, replays when a block fully leaves viewport ---- */
-  var els=[].slice.call(d.querySelectorAll('.rv'));
+  var els=[].slice.call(d.querySelectorAll('.reveal'));
   if(els.length){
     if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
       els.forEach(function(e){e.classList.add('in')});

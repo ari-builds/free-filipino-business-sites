@@ -1,0 +1,17 @@
+# Image credits — U.S. Lumber, Inc. demo (us-lumber)
+# All photos are real business-sourced images (>=1600px long side, WebP q82).
+# No SVG drawings, no icons-as-photos, no empty/placeholder files.
+# Source: U.S. Lumber, Inc. public site (uslumberinc.com) — business-supplied photos.
+# Facts: family-owned since 1974, 668 South Evergreen Avenue, Woodbury Heights, NJ 08097,
+#        (856) 853-1770, certified MBE/WBE/DBE/SBE/SDB/WOSB.
+
+img/lumber-sky.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/lumber-tunnel.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/lumber-yard.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/plywood-stacks.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/veneer-panels.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/p0.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/p1.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/p2.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/p4.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied
+img/p5.webp | https://uslumberinc.com | U.S. Lumber business photo | business-supplied

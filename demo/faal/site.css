@@ -1,26 +1,87 @@
-/* Filipino American Association of Lowell - Generated unique styles */
-:root { --accent: #e67e22; --soft: #d35400; --muted: #2c3e50; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { font-size: 16px; }
-body { font-family: var(--font-body), system-ui, -apple-system, sans-serif; background: var(--muted); color: #111; min-height: 100vh; line-height: 1.6; }
-a { text-decoration: none; color: inherit; }
-img { max-width: 100%; height: auto; display: block; }
-h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; }
-section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
-@media (min-width: 768px) { section { padding: 5rem 2rem; } }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { font-family: "Outfit", sans-serif; color: #1a1a1a; background: #fff; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; height: auto; border-radius: 10px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.eyebrow { font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: #b35900; font-weight: 700; margin-bottom: 8px; }
+h1, h2, h3 { font-family: "Playfair Display", serif; }
+h2 { font-size: 1.9rem; margin-bottom: 16px; line-height: 1.25; }
+h3 { font-size: 1.25rem; margin-bottom: 8px; }
+p { margin-bottom: 14px; }
+.lead { font-size: 1.1rem; color: #333; max-width: 640px; }
+.btn { display: inline-block; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; }
+.btn-gold { background: #b35900; color: #fff; }
+.btn-line { background: transparent; color: #b35900; border: 2px solid #b35900; margin-left: 10px; }
+.kicker { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b35900; font-weight: 700; display: block; margin-bottom: 6px; }
 
+.site-header { position: sticky; top: 0; background: rgba(255,255,255,0.92); backdrop-filter: blur(6px); border-bottom: 1px solid #eaeaea; z-index: 50; }
+.navrow { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.02em; }
+.logo i { width: 34px; height: 34px; background: #b35900; color: #fff; border-radius: 8px; display: grid; place-items: center; font-weight: 700; font-style: normal; font-size: 1.15rem; }
+.logotxt { line-height: 1.15; }
+.logotxt b { font-size: 1rem; display: block; }
+.logotxt span { font-size: 0.72rem; color: #666; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.desknav { display: none; gap: 26px; }
+.desknav a { font-size: 0.9rem; font-weight: 600; color: #333; }
+.burger { border: none; background: none; width: 40px; height: 40px; display: grid; place-items: center; cursor: pointer; }
+.burger span { display: block; width: 22px; height: 2.5px; background: #1a1a1a; border-radius: 2px; position: relative; }
+.burger span + span { top: 9px; }
+.burger span + span + span { top: 18px; }
 
-/* FANHS New Jersey - East Coast rebuild */
-:root { --font-display: 'Lora', serif; --font-body: 'DM Sans', sans-serif; }
-.chapters { display: flex; flex-direction: column; gap: 1.5rem; }
-.chapter { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); cursor: pointer; perspective: 1000px; }
-.chapter-inner { transition: transform 0.6s; transform-style: preserve-3d; }
-.chapter.flipped .chapter-inner { transform: rotateY(180deg); }
-.chapter-front, .chapter-back { backface-visibility: hidden; }
-.chapter-back { transform: rotateY(180deg); position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; padding: 2rem; background: var(--soft); border-radius: 12px; }
-.chapter h3 { font: 700 1.3rem var(--font-display); color: var(--soft); margin-bottom: 0.5rem; }
-.chapter p { color: #555; }
-button { display: inline-block; padding: 0.85rem 1.75rem; border-radius: 6px; font-weight: 600; transition: transform 0.2s; cursor: pointer; border: none; }
-button:hover { transform: translateY(-2px); }
-.btn--primary { background: var(--accent); color: var(--muted); }
-.btn--ghost { background: transparent; border: 2px solid var(--accent); color: var(--accent); margin-left: 1rem; }
+.mnav { position: fixed; inset: 0; z-index: 90; visibility: hidden; opacity: 0; transition: opacity 0.28s ease, visibility 0.28s ease; background: rgba(0,0,0,0.35); }
+.mnav[aria-hidden="false"] { visibility: visible; opacity: 1; }
+.scrim { position: absolute; inset: 0; }
+.panel { position: absolute; right: 0; top: 0; bottom: 0; width: min(320px, 92vw); background: #fff; border-left: 1px solid #eaeaea; transform: translatex(100%); transition: transform 0.32s cubic-bezier(.2,0,.2,1); display: flex; flex-direction: column; box-shadow: -14px 0 40px rgba(0,0,0,0.12); }
+.mnav[aria-hidden="false"] .panel { transform: translatex(0); }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 20px 22px; border-bottom: 1px solid #eaeaea; }
+.top b { font-size: 1.05rem; }
+.x { border: none; background: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: #666; padding: 0 4px; }
+.mnav nav { padding: 22px 22px; overflow-y: auto; }
+.mnav h4 { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: #999; font-weight: 700; margin-bottom: 14px; }
+.mlink { display: block; padding: 10px 14px; border-radius: 8px; font-size: 0.98rem; font-weight: 600; color: #333; margin-bottom: 6px; }
+.mlink:hover { background: #f5f5f5; color: #b35900; }
+
+.hero { padding: 70px 0 50px; background: linear-gradient(180deg, #fbf6ec 0%, #fff 55%); }
+.hg { display: grid; grid-template-columns: 1fr; gap: 30px; align-items: center; }
+.htxt { max-width: 640px; }
+.hero h1 { font-size: 2.3rem; line-height: 1.15; margin-bottom: 14px; }
+.hero h1 em { font-style: italic; }
+.ctas { display: flex; gap: 10px; margin-top: 18px; }
+.himg { position: relative; }
+.himg img { width: 100%; height: 360px; object-fit: cover; object-position: top; border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,0.16); }
+
+section { padding: 60px 0 40px; }
+.grid2 { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 22px; }
+.cards { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 22px; }
+.card { border: 1px solid #eaeaea; border-radius: 12px; padding: 22px 20px; background: #fff; }
+.card.ev { background: #fbf6ec; }
+.meta { font-size: 0.82rem; color: #b35900; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+.split { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; margin-top: 30px; }
+.split img { width: 100%; height: 300px; object-fit: cover; object-position: top; border-radius: 12px; }
+.gallery-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 22px; }
+.gcell { height: 220px; overflow: hidden; border-radius: 10px; }
+.gcell img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 0; }
+
+.site-footer { border-top: 1px solid #eaeaea; padding: 30px 0; text-align: center; color: #666; font-size: 0.85rem; }
+
+/* --- Sticky contact bar (phones only) --- */
+.callbar { position: fixed; left: 0; right: 0; bottom: 0; background: #1a1a1a; color: #fff; z-index: 60; transform: translatey(100%); transition: transform 0.34s ease; border-top: 1px solid #333; }
+.callbar.show { transform: translatey(0); }
+.callbar .inner { max-width: 1080px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.callbar .txt { font-size: 0.92rem; font-weight: 600; }
+.callbar .btn { background: #b35900; color: #fff; border: none; border-radius: 8px; font-size: 0.9rem; padding: 10px 20px; white-space: nowrap; }
+
+/* --- Scroll reveal --- */
+.rv { opacity: 0; transform: translatey(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+@media (min-width: 768px){
+  .burger { display: none; }
+  .mnav { display: none !important; }
+  .desknav { display: flex; }
+  .hg { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .grid2, .cards { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .callbar { display: none; }
+}

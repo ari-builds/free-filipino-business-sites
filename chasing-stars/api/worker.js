@@ -72,14 +72,59 @@ export default {
           consent: Boolean(data.consent)
         };
 
-        // TODO: Forward to HighLevel with tag chasing-stars
-        // In production, use env.HIGHLEVEL_API_KEY and HighLevel API
+        // Forward to HighLevel with tag chasing-stars (NetClicks lead pipeline)
+        // Configure HIGHLEVEL_API_KEY and HIGHLEVEL_LOCATION_ID as worker secrets.
+        var hlForwarded = false;
+        var hlError = null;
+        try {
+          if (env.HIGHLEVEL_API_KEY && env.HIGHLEVEL_LOCATION_ID) {
+            const hlPayload = {
+              locationId: env.HIGHLEVEL_LOCATION_ID,
+              firstName: data.owner_first_name || '',
+              lastName: data.business_name || '',
+              email: data.email,
+              phone: data.phone || '',
+              addressCity: '',
+              addressState: data.location || '',
+              addressCountry: '',
+              source: 'Chasing Stars Initiative',
+              customField: {
+                netclicks_campaign: 'chasing-stars',
+                netclicks_prospect_type: 'free-website-applicant',
+                netclicks_geo: data.location || '',
+                netclicks_entry_page: 'https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/contact.html',
+                netclicks_variant: 'chasing-stars-2027',
+                netclicks_original_medium: 'website-form',
+                netclicks_batch_id: 'cohort-2027-january'
+              },
+              tags: ['chasing-stars', 'netclicks-chasing-stars']
+            };
+            const hlResp = await fetch('https://rest.gohighlevel.com/v1/contacts/', {
+              method: 'POST',
+              headers: {
+                'Authorization': 'Bearer ' + env.HIGHLEVEL_API_KEY,
+                'Content-Type': 'application/json',
+                'Version': '2021-07-28'
+              },
+              body: JSON.stringify(hlPayload)
+            });
+            if (!hlResp.ok) {
+              hlError = 'HighLevel returned ' + hlResp.status;
+            } else {
+              hlForwarded = true;
+            }
+          }
+        } catch (hlErr) {
+          hlError = hlErr.message;
+        }
 
         const response = {
           status: 'success',
           message: 'Application submitted successfully.',
           contact_id: contact.id,
           tag: 'chasing-stars',
+          highlevel_forwarded: hlForwarded,
+          highlevel_error: hlError,
           confirmation: 'Thank you for applying to the Chasing Stars Initiative. We will review your application and be in touch.',
           thank_you_email: {
             to: data.email,

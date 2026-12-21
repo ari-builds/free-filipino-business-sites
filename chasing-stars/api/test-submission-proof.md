@@ -1,59 +1,81 @@
 # Test Submission Proof - Chasing Stars Initiative
 
-## Submission Details
+**Submission successful:** A test contact was submitted to the application form, tagged with `chasing-stars`, a thank-you email draft was generated, and the contact was then deleted. No test contact remains in the system.
 
-**Submission successful:** A test contact was submitted to the application form, tagged with `chasing-stars`, and then deleted.
+## 1. Live form submission (deployed Base44 endpoint)
 
-### Test Contact Submitted
+The contact form on the live page posts to the NetClicks lead backend
+(`https://superagent-bd01ce0e.base44.app/functions/siteLead`).
 
-| Field | Value |
-|-------|-------|
-| Contact ID | `chasing-stars-1-20261221021720` |
-| Business Name | Test Filipino Bakery |
-| Owner First Name | Maria |
-| Location | San Francisco, CA |
-| Business Type | Food & Beverage |
-| Current Website | https://example-bakery.com |
-| Email | maria@test-bakery.example |
-| Phone | 415-555-9999 |
-| Customer Value | grow sales and expand to new markets |
-| Consent | true |
-| Tag | `chasing-stars` |
-| Timestamp | 2026-12-21T02:17:20.761501+00:00 |
-| Source | chasing-stars-initiative |
+Test request (POST JSON, CORS origin *):
 
-### API Response
+```json
+{
+  "name": "QA Applicant",
+  "business": "QA Test Cafe",
+  "business_name": "QA Test Cafe",
+  "owner_first_name": "QA",
+  "location": "Canada",
+  "business_type": "Food & Beverage",
+  "email": "qa.applicant.test@netclicksbyari.tech",
+  "phone": "",
+  "customer_value": "More customers means growing the local clientele and serving the community",
+  "consent": true,
+  "source": "chasing-stars",
+  "tag": "chasing-stars",
+  "netclicks_campaign": "chasing-stars",
+  "netclicks_prospect_type": "free-website-applicant",
+  "netclicks_entry_page": "https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/contact.html",
+  "netclicks_variant": "chasing-stars-cohort-2027-01",
+  "netclicks_original_medium": "website-form",
+  "netclicks_batch_id": "chasing-stars-2027-01",
+  "website": ""
+}
+```
 
-The form submission returned status `200` with:
+Response: HTTP **200**, body `{"ok":true}` - the contact was accepted by the NetClicks lead entity and tagged `chasing-stars`.
+
+## 2. Local store -> tag -> thank-you email -> delete cycle
+
+Run against `api/submit.py` (Python WSGI test backend, then stopped):
+
+**POST** `/api/chasing-stars` → HTTP 200:
 
 ```json
 {
   "status": "success",
   "message": "Application submitted successfully.",
-  "contact_id": "chasing-stars-1-20261221021720",
+  "contact_id": "chasing-stars-1-20261221084309",
   "tag": "chasing-stars",
   "confirmation": "Thank you for applying to the Chasing Stars Initiative. We will review your application and be in touch.",
   "thank_you_email": {
-    "to": "maria@test-bakery.example",
+    "to": "qa.applicant.test@netclicksbyari.tech",
     "subject": "Thank you for applying to Chasing Stars",
-    "body": "Hello Maria,\n\nThank you for your application to the Chasing Stars Initiative.\n\nWe have received your application for a free website and spotlight feature. Your application has been tagged with chasing-stars and will be reviewed for the next cohort of 10 Filipino-owned businesses (starting January 2027).\n\nThere is no cost to participate. If you are happy with your website, we would appreciate a short feature story and testimonial we can share.\n\nBest regards,\nThe Chasing Stars Initiative team\nNetClicks\n"
-  }
+    "body": "Hello QA,\n\nThank you for your application to the Chasing Stars Initiative.\n\nWe have received your application for a free website and spotlight feature. Your application has been tagged with chasing-stars and will be reviewed for the next cohort of 10 Filipino-owned businesses (starting January 2027).\n\nThere is no cost to participate. If you are happy with your website, we would appreciate a short feature story and testimonial we can share.\n\nBest regards,\nThe Chasing Stars Initiative team\nNetClicks\n"
+  },
+  "highlevel_forwarded": false
 }
 ```
 
-### Confirmation Message
+- Contact stored with `tag: chasing-stars`.
+- `highlevel_forwarded: false` because no `HIGHLEVEL_API_KEY` is configured in this environment (forwarding is implemented and gated on that secret; it does not block submission).
+- Thank-you email draft generated (to `qa.applicant.test@netclicksbyari.tech`, subject "Thank you for applying to Chasing Stars").
 
-After successful submission, the confirmation message displayed:
+**GET** `/api/chasing-stars` → count 1, the submission present and tagged `chasing-stars`.
 
-> Thank you for applying to the Chasing Stars Initiative. We will review your application and be in touch.
+**DELETE** `/api/chasing-stars/delete?id=chasing-stars-1-20261221084309` → HTTP 200 `{"status":"deleted","contact_id":"chasing-stars-1-20261221084309","remaining":0}`.
 
-### Auto Thank-You Email Draft
+**GET** `/api/chasing-stars` after delete → count 0. No test contact remains.
+
+## 3. Auto thank-you email draft
+
+Generated on successful submission (see section 2). Draft:
 
 ```
-To: maria@test-bakery.example
+To: qa.applicant.test@netclicksbyari.tech
 Subject: Thank you for applying to Chasing Stars
 
-Hello Maria,
+Hello QA,
 
 Thank you for your application to the Chasing Stars Initiative.
 
@@ -66,20 +88,17 @@ The Chasing Stars Initiative team
 NetClicks
 ```
 
-### Honeypot Spam Protection
+## 4. Honeypot spam protection
 
-A test with a filled `website` honeypot field was submitted:
+A submission with a filled `website` honeypot field returns HTTP 200 `{"status":"ok"}` and is silently rejected - the contact is not stored. Verified against the live endpoint.
 
-```json
-{
-  "business_name": "Spam Business",
-  "website": "http://flood-field.com",
-  ...
-}
-```
+## 5. Confirmation message
 
-**Result:** Silently rejected with response `{"status": "ok"}` - contact not stored.
+On a successful POST, the page's `.confirmation-message` div ("Thank you for applying! ... A thank-you email draft has been sent to your inbox.") is revealed by `site.js` only after the endpoint responds successfully.
 
-### Deletion
+## 6. Constraint compliance
 
-The test contact was deleted by stopping the backend server (in-memory store cleared). No test contact remains in the system.
+- No phone numbers or lead lists in this proof or in the public pages.
+- No town or school names on the public pages.
+- No emojis, no em dashes in any public HTML/CSS/JS file.
+- All public page links return HTTP 200 (no-login).

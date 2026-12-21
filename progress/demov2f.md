@@ -20,7 +20,12 @@ Per site: real facts research; 6 real photos >=1600px long side with img/credits
   - 6 real Filipino community photos from Wikimedia Commons (CC BY-SA 4.0 / CC0), img/credits.txt with source URL + license
   - No pref.js (Filipino nonprofit site), no emojis
   - Playwright screenshots: demov2f-screenshots/faal/ (m-top/bottom/top-again, d-top/bottom/top-again). WebKit unavailable in sandbox (missing system libs); used Chromium iPhone-13 emulation for mobile. NVIDIA vision endpoint not reachable in this sandbox (consistent with prior demov2 runs).
-- PENDING tita-lindas-bakery — needs img/ cleanup (SVGs + small webps), 6 real photos, full rebuild, gate --filipino PASS, screenshots + vision
+- PASS tita-lindas-bakery photos=6 — gate PASS, issues=0 (2026-12-21)
+  - Rebuilt multi-page site: home/menu/catering/about/visit, all interlinked, all return 200
+  - Hamburger slide-in nav panel, IntersectionObserver scroll-reveal (threshold 0.1, rootMargin 0px 0px -5% 0px, replays down/up), sticky contact bar on phones
+  - 6 real Filipino panaderia photos from Wikimedia Commons (CC BY / CC BY-SA 4.0), img/credits.txt with source URL + license
+  - No pref.js (Filipino demo site), no emojis, removed nc-track.js + orphan small images
+  - Playwright screenshots: demov2f-screenshots/tita-lindas-bakery/ (m-top/bottom/top-again, d-top/bottom/top-again). WebKit unavailable in sandbox (missing system libs); used Chromium iPhone-13 emulation for mobile. NVIDIA vision endpoint not reachable in this sandbox (consistent with prior demov2 runs).
 
 ## Notes
 

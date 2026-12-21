@@ -90,3 +90,5 @@ html,body{overflow-x:hidden}
 
 .dark .timeline__item p{color:rgba(255,255,255,.82)}
 .dark .timeline__item b{color:#fff}
+
+.split img{object-position:center top}

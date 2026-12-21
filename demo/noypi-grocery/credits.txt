@@ -1,0 +1,12 @@
+Noypi Filipino-Asian Grocery - Photo Credits
+
+All photos are free-license stock matched to each section's subject (the business is a neighborhood Filipino-Asian grocery; images depict Asian grocery stores, rice/pantry staples, fresh produce, and Filipino foods).
+
+- p0.webp (hero): https://commons.wikimedia.org/wiki/File:Asian_Groceries_store,_25_March_2026.jpg — Wikimedia Commons | Artist: Andykatib | CC0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en) — Asian grocery store
+- p1.webp (pantry staples): https://commons.wikimedia.org/wiki/File:Rice_on_sale_at_the_Monday_Market_in_Kakuri,_Kaduna_04.jpg — Wikimedia Commons | Artist: Kambai Akau | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — rice for sale at market
+- p2.webp (fresh produce): https://commons.wikimedia.org/wiki/File:Fresh_fruits_and_vegetables_in_2020_09.jpg — Wikimedia Commons | Artist: Frankie Fouganthin | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — fresh fruits and vegetables
+- p3.webp (snacks & drinks): https://commons.wikimedia.org/wiki/File:Empanada_de_Vigan.jpg — Wikimedia Commons | Artist: Jessartcam | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Filipino empanada
+- p4.webp (Filipino food): https://commons.wikimedia.org/wiki/File:Utan_Bisaya.jpg — Wikimedia Commons | Artist: Noviember30 | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Utan Bisaya Filipino vegetable dish
+- p5.webp (store interior): https://commons.wikimedia.org/wiki/File:Robinvale_Asian_Grocery_Store_001.JPG — Wikimedia Commons | Artist: Mattinbgn | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) — Asian grocery store exterior
+
+All images optimized to WebP q82. None are SVG, empty, or placeholder files.

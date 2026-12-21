@@ -1,0 +1,12 @@
+Photo sources (real photos, Wikimedia Commons CC-licensed; no invented/placeholder images)
+
+p0.jpg: https://commons.wikimedia.org/wiki/File:Adobo_Filipino_sa_%27gata%27.jpg | Wikimedia Commons | by Dandy1022 | License: CC BY-SA 3.0
+p1.jpg: https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg | Wikimedia Commons | by dbgg1979 on flickr | License: CC BY 2.0
+p2.jpg: https://commons.wikimedia.org/wiki/File:Dynamite_Chili_Lumpia_(Filipino_Street_Food).jpg | Wikimedia Commons | by Ralff Nestor Nacor | License: CC BY-SA 4.0
+p3.jpg: https://commons.wikimedia.org/wiki/File:Fresh_Lumpia_01.jpg | Wikimedia Commons | by Marife.altabano | License: CC BY-SA 4.0
+p4.jpg: https://commons.wikimedia.org/wiki/File:Fresh_pancit_miki_at_a_Filipino_grocery_store_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+p5.jpg: https://commons.wikimedia.org/wiki/File:Fresh_pancit_miki_at_a_Filipino_grocery_store_02.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+p6.jpg: https://commons.wikimedia.org/wiki/File:Bangus_Sisig.jpg | Wikimedia Commons | by Anißäb | License: CC BY-SA 4.0
+p7.jpg: https://commons.wikimedia.org/wiki/File:Sisig_(Philippines)_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+
+Images resized to WebP/JPEG q82 without cropping heads or stretching people.

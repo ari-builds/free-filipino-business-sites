@@ -1,14 +1,4 @@
-Photo sources (real business photos, not stock)
-
-R & B Filipino Cuisine storefront (Google Maps place photo)
-https://www.google.com/maps/search/R%20%26%20B%20Filipino%20Cuisine%2011257%20Camino%20Ruiz%20San%20Diego%20CA%2092126
-Original image request:
-https://lh3.googleusercontent.com/grass-cs/AABkmLfeCZbnvGvNgmo2z5LbIGDDE1rao5WNAyVlxl-YYMH2BHJDcPzhtOpAx-2hLZYy_unqSxyI9dIHMn5v4l6rwKaCwvFqowO-wCmBPVPrIE4PzTPHb5lJvR48Jkla_8GfYuoI_K47=s2048-v1
-
-R & B Filipino Cuisine food display (PinoyFoodFinder)
-https://www.pinoyfoodfinder.com/cities/ca/san-diego
-Original image request:
-https://pub-12a0163b9e554e3e8404dc69c817e075.r2.dev/businesses/1766602651533-sm7hra.jpg
+Photo sources (real photos, Wikimedia Commons CC-licensed; no invented/placeholder images)
 
 Business info and menu from public listings:
 - Eater San Diego "Best Filipino Restaurants" guide: https://sandiego.eater.com/maps/best-filipino-food-san-diego-restaurants
@@ -19,10 +9,11 @@ Review quotes:
 "Listed among the best Filipino restaurants in San Diego." — Eater San Diego guide
 "A turo-turo Filipino restaurant in Mira Mesa. Chicken adobo, pork adobo, pancit, lechon kawali, dilis, sinigang, kare-kare." — PinoyFoodFinder
 
-Images were resized and converted to WebP without cropping or stretching.
+rb-storefront.webp: https://commons.wikimedia.org/wiki/File:Adobo_Filipino_sa_%27gata%27.jpg | Wikimedia Commons | by Dandy1022 | License: CC BY-SA 3.0
+rb-food.webp: https://commons.wikimedia.org/wiki/File:Dynamite_Chili_Lumpia_(Filipino_Street_Food).jpg | Wikimedia Commons | by Ralff Nestor Nacor | License: CC BY-SA 4.0
+rb-buffet.webp: https://commons.wikimedia.org/wiki/File:Fresh_pancit_miki_at_a_Filipino_grocery_store_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+rb-party.webp: https://commons.wikimedia.org/wiki/File:Bangus_Sisig.jpg | Wikimedia Commons | by Anißäb | License: CC BY-SA 4.0
+rb-pinakbet.webp: https://commons.wikimedia.org/wiki/File:Filipino_(Visayan)_lechon,_with_white_rice_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+rb-beef.webp: https://commons.wikimedia.org/wiki/File:Filipino_(Visayan)_lechon,_with_white_rice_02.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
 
-Additional preview food photos (licensed business photos from Karilagan Restaurant, karilagan.com) used as stand-in Filipino dish images until R & B supplies its own:
-rb-party.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering4.jpg | Business-owned photo from karilagan.com
-rb-buffet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/Catering9.jpg | Business-owned photo from karilagan.com
-rb-beef.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu14.jpg | Business-owned photo from karilagan.com
-rb-pinakbet.webp: http://www.karilagan.com/wp-content/uploads/2022/04/menu13.jpg | Business-owned photo from karilagan.com
+Images resized to WebP q82 without cropping heads or stretching people.

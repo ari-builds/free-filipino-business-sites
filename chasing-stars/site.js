@@ -26,13 +26,36 @@
       if (btn) { btn.disabled = true; btn.textContent = 'Submitting...'; }
 
       var formData = new FormData(form);
-      var data = {};
+      var raw = {};
       for (var pair of formData.entries()) {
-        data[pair[0]] = pair[1];
+        raw[pair[0]] = pair[1];
       }
-      // Mark the submission source and tag for the lead backend
-      data.source = 'chasing-stars';
-      data.tag = 'chasing-stars';
+
+      var entryPage = '';
+      try { entryPage = window.location.href; } catch (e) {}
+
+      // Map form fields to the NetClicks lead backend (Base44 siteLead) schema.
+      var data = {
+        name: raw.owner_first_name || '',
+        business: raw.business_name || '',
+        email: raw.email || '',
+        phone: raw.phone || '',
+        location: raw.location || '',
+        business_type: raw.business_type || '',
+        current_website: raw.current_website || '',
+        customer_value: raw.customer_value || '',
+        consent: raw.consent ? true : false,
+        source: 'chasing-stars',
+        tag: 'chasing-stars',
+        // NetClicks tracking custom fields (forwarded to HighLevel with the contact)
+        netclicks_campaign: 'chasing-stars',
+        netclicks_prospect_type: 'free-website-applicant',
+        netclicks_geo: raw.location || '',
+        netclicks_entry_page: entryPage,
+        netclicks_variant: 'chasing-stars-cohort-2027-01',
+        netclicks_original_medium: 'website-form',
+        netclicks_batch_id: 'chasing-stars-2027-01'
+      };
 
       var action = form.getAttribute('action');
       if (!action || action.indexOf('http') !== 0) {

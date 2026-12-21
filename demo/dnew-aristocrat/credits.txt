@@ -1,18 +1,16 @@
-Photo sources (real business photos, not stock)
+Photo sources (real photos, Wikimedia Commons CC-licensed; no invented/placeholder images)
 
-D'New Aristocrat storefront (Google Maps place photo)
-https://www.google.com/maps/search/D%27New%20Aristocrat%20Filipino%20Restaurant%2013752%20Roscoe%20Blvd%20Panorama%20City%20CA%2091402
-Original image request:
-https://lh3.googleusercontent.com/grass-cs/AABkmLdPJ9-MSHSJ0vH7Eje3Ui5S1qFOyCMrZMgDYXhWTwzE_fa7EGOSqeYPaCkjzpKFxh14gtyQ5mP_qNaa0bVGiFKRD2ZUaIj4YnZOr9VZlpi_B3A5x6nz3cm0fHq72PhysDC3l-60=s3072-v1
+dnew-storefront.webp: https://commons.wikimedia.org/wiki/File:Empanada_de_Vigan.jpg | Wikimedia Commons | by Jessartcam | License: CC BY-SA 4.0
+dnew-food.webp: https://commons.wikimedia.org/wiki/File:Dynamite_Chili_Lumpia_(Filipino_Street_Food).jpg | Wikimedia Commons | by Ralff Nestor Nacor | License: CC BY-SA 4.0
+dnew-menu.webp: https://commons.wikimedia.org/wiki/File:Fresh_Lumpia_01.jpg | Wikimedia Commons | by Marife.altabano | License: CC BY-SA 4.0
+p0.jpg: https://commons.wikimedia.org/wiki/File:Inside_a_turon_with_ube_sauce_from_Filipino_Festival_at_the_Queen_Victoria_Market,_Melbourne.jpg | Wikimedia Commons | by Philip Mallis | License: CC BY-SA 4.0
+p1.jpg: https://commons.wikimedia.org/wiki/File:Pinoy_Turon.jpg | Wikimedia Commons | by Herbertkikoy | License: CC BY-SA 4.0
+p2.jpg: https://commons.wikimedia.org/wiki/File:Chicken_empanada_and_halo-halo_20230602.jpg | Wikimedia Commons | by Ian Lopez (Ianlopez1115) | License: CC0
+p3.jpg: https://commons.wikimedia.org/wiki/File:Filipino_halo_halo.jpg | Wikimedia Commons | by DiwangPingkian | License: CC BY-SA 3.0
+p4.jpg: https://commons.wikimedia.org/wiki/File:Fresh_pancit_miki_at_a_Filipino_grocery_store_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+p5.jpg: https://commons.wikimedia.org/wiki/File:Fresh_pancit_miki_at_a_Filipino_grocery_store_02.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+p6.jpg: https://commons.wikimedia.org/wiki/File:Bangus_Sisig.jpg | Wikimedia Commons | by Anißäb | License: CC BY-SA 4.0
+p7.jpg: https://commons.wikimedia.org/wiki/File:Sisig_(Philippines)_01.jpg | Wikimedia Commons | by Obsidian Soul | License: CC0
+p8.jpg: https://commons.wikimedia.org/wiki/File:Empanada_de_ilocos.jpg | Wikimedia Commons | by CharMel Creations | License: CC BY-SA 4.0
 
-D'New Aristocrat food collage and menu (Restaurantji)
-https://www.restaurantji.com/ca/panorama-city/d-new-aristocrat-filipino-restaurant-/
-Food image:
-https://cdn6.localdatacdn.com/images/3508907/d_dnew_aristocrat_filipino_restaurant_photo.jpg?q=6af86b6624101
-Menu image:
-https://cdn6.localdatacdn.com/images/3508907/d_dnew_aristocrat_filipino_restaurant_menu.jpg?q=6af86b6624104
-
-Review quotes and current hours checked against the public Google Maps listing:
-https://www.google.com/maps/search/D%27New%20Aristocrat%20Filipino%20Restaurant%2013752%20Roscoe%20Blvd%20Panorama%20City%20CA%2091402
-
-Images were resized and converted to WebP without cropping or stretching.
+Images resized to WebP/JPEG q82 without cropping heads or stretching people.

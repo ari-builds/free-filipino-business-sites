@@ -225,7 +225,10 @@
             <h2 id="apply-heading">Apply for Free</h2>
           </header>
           <p class="cta-lead">Tell us about your organization. The form takes about five minutes to complete.</p>
-          <form class="join-form" action="/api/seedling-impact" method="POST" id="application-form">
+          <form class="join-form" action="https://superagent-bd01ce0e.base44.app/functions/siteLead" method="POST" id="application-form">
+            <input type="hidden" name="tag" value="seedling-impact">
+            <input type="hidden" name="source" value="seedling-impact">
+            <input type="hidden" name="netclicks_campaign" value="seedling-impact">
             <div class="form-row">
               <div class="form-group">
                 <label>Organization Name</label>

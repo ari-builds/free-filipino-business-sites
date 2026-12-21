@@ -62,12 +62,44 @@
         return;
       }
 
-      // If we get here, form appears valid
+      // If we get here, form appears valid - submit to the NetClicks lead
+      // backend (HighLevel) with the seedling-impact tag
       var btn = form.querySelector('button[type="submit"]');
+      var msg = form.querySelector('.confirmation-message');
       if (btn) {
         btn.disabled = true;
         btn.textContent = 'Submitting...';
       }
+      var data = {};
+      new FormData(form).forEach(function(value, key) {
+        data[key] = value;
+      });
+      data.tag = 'seedling-impact';
+      data.source = 'seedling-impact';
+      data.netclicks_campaign = 'seedling-impact';
+      data.netclicks_entry_page = window.location.href;
+      fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function(response) {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = 'Submit Application';
+        }
+        if (response.ok && msg) {
+          msg.style.display = 'block';
+          form.reset();
+        } else {
+          alert('Submission failed. Please email info@netclicks.com instead.');
+        }
+      }).catch(function() {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = 'Submit Application';
+        }
+        alert('Submission failed. Please email info@netclicks.com instead.');
+      });
     });
   });
 })();

@@ -81,9 +81,12 @@ footer .fine a{display:inline}
 .header__nav,.site-header .btn--primary{display:none}.burger{display:none}
 .proof-strip .wrap{grid-template-columns:1fr 1fr}.proof__item:nth-child(3){border-left:0}
 .cards,.split,footer .cols{grid-template-columns:1fr}.filmstrip{grid-template-columns:1fr 1fr}
-section{padding:56px 0}.hero .wrap{padding:76px 24px 64px}
+section{padding:56px 0}.hero .wrap{padding:52px 24px 56px}
 .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--act);color:#fff;justify-content:center;align-items:center;min-height:56px;font-weight:700;text-decoration:none}
 body{padding-bottom:56px}}
 html,body{overflow-x:hidden}
 .logo span{overflow-wrap:anywhere}
 .proof__item{min-width:0}.proof__item b{font-size:22px;overflow-wrap:anywhere}
+
+.dark .timeline__item p{color:rgba(255,255,255,.82)}
+.dark .timeline__item b{color:#fff}

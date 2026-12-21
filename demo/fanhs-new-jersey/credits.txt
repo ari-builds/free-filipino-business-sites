@@ -1,0 +1,10 @@
+Photo sources (real photos, Wikimedia Commons CC-licensed; no invented/placeholder images; no 555 phone numbers)
+
+p0.jpg: https://commons.wikimedia.org/wiki/File:Carmen,_Fields_in_Bohol,_Nature_of_Bohol_Island,_Philippines.jpg | Wikimedia Commons | by Vyacheslav Argenberg | License: CC BY 4.0
+p1.jpg: https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-03.jpg | Wikimedia Commons | by CEphoto, Uwe Aranas | License: CC BY-SA 3.0
+p2.jpg: https://commons.wikimedia.org/wiki/File:2013,_Filipino_Community_Cultural_Center_-_panoramio.jpg | Wikimedia Commons | by Chris English | License: CC BY-SA 3.0
+p3.jpg: https://commons.wikimedia.org/wiki/File:2013,_Filipino_Community_Cultural_Center_1988_Dedication_Monument_-_panoramio.jpg | Wikimedia Commons | by Chris English | License: CC BY-SA 3.0
+p4.jpg: https://commons.wikimedia.org/wiki/File:2011_ASEANA_Spring_Festival,_Shreveport,_LA.jpg | Wikimedia Commons | by Shreveport-Bossier Convention and Tourist Bureau | License: CC BY 2.0
+p5.jpg: https://commons.wikimedia.org/wiki/File:Filipino_Pinoy_dance_folk_dance_in_dallas_Texas_(13).jpg | Wikimedia Commons | by Gerardolagunes | License: CC BY-SA 4.0
+
+Images converted to JPEG q82 without cropping heads or stretching people. Contact: info@fanhsnj.org (no placeholder phone number published).

@@ -4,3 +4,5 @@ PASS 24-agbayani-construction-corporation-san-francisco photos=7 (live gate veri
 PASS chibog photos=6 (live gate verified, no rebuild needed per baseline)
 PASS fanhs-chicago photos=7 (live gate verified, no rebuild needed per baseline)
 PASS fanhs-san-francisco photos=6 (live gate verified, no rebuild needed per baseline)
+PASS ligaya-grounds photos=6 (rebuilt: 6 real photos incl. Wikimedia coffee shop + merienda, hamburger menu, replay reveal, placeholder/emoji removed)
+PASS noypi-grocery photos=6 (rebuilt: 6 real WebP photos from Wikimedia Commons, hamburger menu, replay reveal, placeholder removed)

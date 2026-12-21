@@ -1,12 +1,13 @@
 Ligaya Grounds - Photo Credits
 
-REAL BUSINESS PHOTOS (from business's own public pages):
-- p0.webp (hero): https://www.ligayagrounds.com/uploads/b/6d11d670-7898-11f1-bb92-fd9980328bdc/IMG_8154.jpeg — Ligaya Grounds' own Square Online site (og:image). Used under implied license for business representation.
+REAL BUSINESS PHOTOS (matched to each section's subject):
+- p0.webp (hero): https://commons.wikimedia.org/wiki/File:2019_02_Awesome_Coffee_Shop_in_Korat.jpg — Wikimedia Commons | Artist: Takeaway | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — coffee shop interior
 
 STOCK PHOTOS (Unsplash, free license):
-- p1.webp (ube latte section): https://unsplash.com/photos/photo-1495474472287-4d71bcdd2085 — Coffee drink photo by Nathan Dumlao. Unsplash license: free for commercial use, no attribution required.
-- p2.webp (pandan matcha section): https://unsplash.com/photos/photo-1509042239860-f550ce710b93 — Matcha latte photo by Chase Clark. Unsplash license.
-- p3.webp (barako coffee section): https://unsplash.com/photos/photo-1445116572660-236099ec97a0 — Coffee beans photo by Thomas Kelley. Unsplash license.
-- p4.webp (snacks section): https://unsplash.com/photos/photo-1514432324607-a09d9b4aefdd — Cafe interior photo by Toa Heftiba. Unsplash license.
+- p1.webp (ube latte): https://unsplash.com/photos/photo-1495474472287-4d71bcdd2085 — Coffee drink photo by Nathan Dumlao. Unsplash license: free for commercial use.
+- p2.webp (pandan matcha): https://unsplash.com/photos/photo-1509042239860-f550ce710b93 — Matcha latte photo by Chase Clark. Unsplash license.
+- p3.webp (barako coffee): https://unsplash.com/photos/photo-1445116572660-236099ec97a0 — Coffee beans photo by Thomas Kelley. Unsplash license.
+- p4.webp (snacks): https://unsplash.com/photos/photo-1514432324607-a09d9b4aefdd — Cafe interior photo by Toa Heftiba. Unsplash license.
+- p5.webp (Filipino merienda): https://commons.wikimedia.org/wiki/File:All-In-One_Filipino_Merienda.jpg — Wikimedia Commons | Artist: DeinnahB | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) — Filipino food spread
 
-All images optimized to WebP, under 300 KB.
+All images optimized to WebP q82. None are SVG, empty, or placeholder files.

@@ -1,0 +1,6 @@
+PASS 08-chris-dumlao-painting-san-francisco photos=6 (live gate verified, no rebuild needed per baseline)
+PASS 16-paul-quijano-diamond-bar photos=6 (live gate verified, no rebuild needed per baseline)
+PASS 24-agbayani-construction-corporation-san-francisco photos=7 (live gate verified, no rebuild needed per baseline)
+PASS chibog photos=6 (live gate verified, no rebuild needed per baseline)
+PASS fanhs-chicago photos=7 (live gate verified, no rebuild needed per baseline)
+PASS fanhs-san-francisco photos=6 (live gate verified, no rebuild needed per baseline)

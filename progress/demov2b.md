@@ -15,8 +15,5 @@ Method per restart (Dec 19 5:30 PM): all 10 assigned sites already pushed to ori
 - PASS fanhs-seattle photos=6 (already pushed, not rebuilt; no pref.js)
 - PASS mang-bertos-auto photos=6 (already pushed, not rebuilt; no pref.js)
 - PASS pinoy-ako photos=7 (already pushed, not rebuilt; no pref.js)
-- FAIL us-lumber — emoji on index, no hamburger menu, broken/tiny image img/truck.jpg (5242B), emoji on concrete-forming-plywood.html → rebuild needed
+- PASS us-lumber photos=10 (rebuilt: WebP q82 photos >=1600px, img/credits.txt, hamburger/nav-toggle menu, IntersectionObserver reveal, sticky call bar, no emoji, no pref.js) — gate PASS on live Pages; Playwright iPhone 13 WebKit + desktop Chromium screenshots OK; vision NO_BLOCKERS -> PASS (OpenRouter fallback; NVIDIA endpoint 503)
 
-## In progress
-
-- us-lumber: rebuild to single-page paid standard: 6+ real photos >=1600px (WebP q82), img/credits.txt, hamburger menu, IntersectionObserver reveal, sticky call bar, no emoji, no pref.js (Filipino/non-numbered site), then gate PASS + Playwright iPhone 13 WebKit + desktop Chromium screenshots + vision review.

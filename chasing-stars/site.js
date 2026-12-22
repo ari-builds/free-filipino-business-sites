@@ -116,3 +116,66 @@
     });
   });
 })();
+
+// Standing rule: never blank. The inline head script starts a short
+// grace-period timer that shows all .reveal content if this script
+// fails to run. Clear it now that the reveal script is running.
+(function() {
+  if (window.__csRevealTimer) {
+    clearTimeout(window.__csRevealTimer);
+    window.__csRevealTimer = null;
+  }
+
+  var revealElements = document.querySelectorAll('.reveal');
+  if (!revealElements.length) {
+    return;
+  }
+
+  function isInRevealZone(el) {
+    // Fade in early: reveal once the section is within 400px of the viewport.
+    var rect = el.getBoundingClientRect();
+    return rect.top < (window.innerHeight || document.documentElement.clientHeight) + 400;
+  }
+
+  function revealVisible() {
+    revealElements.forEach(function(el) {
+      if (!el.classList.contains('visible') && isInRevealZone(el)) {
+        el.classList.add('visible');
+      }
+    });
+  }
+
+  // Sections already in view (hero first) show immediately.
+  revealVisible();
+
+  // Fade in sections as they approach the viewport.
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -400px 0px' });
+    revealElements.forEach(function(el) {
+      observer.observe(el);
+    });
+  }
+
+  // Catch programmatic or fast scrolls the observer may skip.
+  var scrollTimer = null;
+  window.addEventListener('scroll', function() {
+    revealVisible();
+    if (scrollTimer) { clearTimeout(scrollTimer); }
+    scrollTimer = setTimeout(revealVisible, 200);
+  }, { passive: true });
+
+  // Never-blank backstop: anything still hidden fades in shortly after load,
+  // so no section can be left at opacity 0 regardless of scroll behavior.
+  setTimeout(function() {
+    revealElements.forEach(function(el) {
+      el.classList.add('visible');
+    });
+  }, 700);
+})();

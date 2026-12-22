@@ -109,6 +109,8 @@ section { padding: 5rem 0; }
 /* Reveal Animations */
 .reveal { opacity: 0; transform: translateY(30px); transition: opacity var(--transition-slow), transform var(--transition-slow); }
 .reveal.visible { opacity: 1; transform: translateY(0); }
+/* Standing rule: never blank - reveal content shows even if scripts cannot run */
+.no-js .reveal, noscript .reveal { opacity: 1; transform: none; transition: none; }
 
 /* Pillars */
 .section-pillars { background: var(--white); }

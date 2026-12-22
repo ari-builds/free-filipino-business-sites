@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -32,6 +32,16 @@
       "url": "https://netclicks.com"
     }
   }
+  </script>
+  <script>
+  (function(){
+    var html = document.documentElement;
+    html.classList.remove('no-js');
+    html.classList.add('js-ready');
+    window.__csRevealTimer = setTimeout(function(){
+      try { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); }); } catch(e){}
+    }, 1500);
+  })();
   </script>
 </head>
 <body>
@@ -116,7 +126,7 @@
             <span class="brand-sub">Initiative</span>
           </span>
         </a>
-        <p class="footer-tagline">Free websites for Filipino-owned businesses</p>
+        <p class="footer-tagline">Free websites for Filipino-owned businesses in the US and Canada</p>
         <div class="footer-social">
           <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">Facebook</a>
           <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
@@ -135,6 +145,7 @@
           <h4>Resources</h4>
           <ul>
             <li><a href="gallery.html">Cohort Gallery</a></li>
+            <li><a href="../seedling-impact/index.html">Seedling Impact (nonprofits)</a></li>
             <li><a href="about.html">FAQ</a></li>
           </ul>
         </div>

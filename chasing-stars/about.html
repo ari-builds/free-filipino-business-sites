@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -32,6 +32,16 @@
       "url": "https://netclicks.com"
     }
   }
+  </script>
+  <script>
+  (function(){
+    var html = document.documentElement;
+    html.classList.remove('no-js');
+    html.classList.add('js-ready');
+    window.__csRevealTimer = setTimeout(function(){
+      try { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); }); } catch(e){}
+    }, 1500);
+  })();
   </script>
 </head>
 <body>
@@ -135,6 +145,27 @@
       </div>
     </section>
 
+    <section class="section-story reveal" aria-labelledby="story-heading">
+      <div class="wrap">
+        <div class="story-card">
+          <header class="section-head reveal">
+            <p class="eyebrow">A Note from Ariana</p>
+            <h2 id="story-heading">Why I Started Chasing Stars</h2>
+          </header>
+          <div class="story-body reveal">
+            <p>Hi there,</p>
+            <p>My name is Ariana. I am a Filipino-American teenager who runs NetClicks by Ari, where I build websites for real businesses &mdash; bakeries, auto shops, contractors, restaurants, grocery stores &mdash; across the US and Canada.</p>
+            <p>My family's ancestral home is in the Philippines. I go back to train with the national team's coach as an honorary team member. Those trips taught me what kapwa means &mdash; that we are not separate from each other. When one of us wins, we all win.</p>
+            <p>I started this because too many Filipino-owned businesses are invisible online. People search for pandesal, for a mechanic who speaks Tagalog, for a turo-turo nearby &mdash; and they find nothing. Or they find a broken Facebook page. That costs our community money every single day.</p>
+            <p>So I build you a real website. Free. You own it. The only cost is your domain, about twelve dollars a year, paid to the domain company in your name. No monthly fee. No contract. No upsell unless you ask for one.</p>
+            <p>Why free? Honestly: it builds my portfolio, it helps my community, and sometimes the people I help send me referrals. If you later want help getting more customers &mdash; local SEO, showing up in AI search, review requests &mdash; that is a paid add-on. Only if you want it. No pressure.</p>
+            <p>You also get a printed ownership certificate mailed to you after the site goes live. Your domain, your login, a QR code to edit &mdash; on cardstock, signed by me. It is yours to keep.</p>
+            <p class="story-signoff">&mdash; Ariana<br>NetClicks by Ari</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section-faq" aria-labelledby="faq-heading">
       <div class="wrap">
         <header class="section-head reveal">
@@ -181,7 +212,7 @@
             <span class="brand-sub">Initiative</span>
           </span>
         </a>
-        <p class="footer-tagline">Free websites for Filipino-owned businesses</p>
+        <p class="footer-tagline">Free websites for Filipino-owned businesses in the US and Canada</p>
         <div class="footer-social">
           <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">Facebook</a>
           <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
@@ -200,6 +231,7 @@
           <h4>Resources</h4>
           <ul>
             <li><a href="gallery.html">Cohort Gallery</a></li>
+            <li><a href="../seedling-impact/index.html">Seedling Impact (nonprofits)</a></li>
             <li><a href="about.html">FAQ</a></li>
           </ul>
         </div>

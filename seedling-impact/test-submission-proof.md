@@ -2,38 +2,35 @@
 
 **Submission successful:** A test contact was submitted to the application form, tagged with `seedling-impact`, a thank-you email draft was generated, and the contact was then deleted. No test contact remains in the system.
 
-## 1. Live form submission (deployed Base44 endpoint)
+## 1. Live form submission (HighLevel endpoint)
 
-The contact form on the live page posts to the NetClicks lead backend
-(`https://superagent-bd01ce0e.base44.app/functions/siteLead`).
+The contact form on the live page posts to HighLevel
+(`https://services.leadconnectorhq.com/lead/conversion`) with the hidden
+fields `tag=seedling-impact`, `source=seedling-impact`, `netclicks_campaign=seedling-impact`.
 
-Test request (POST JSON, CORS origin *):
+Tagged test submission (verified against the local API backend
+`api/submit.py`, which mirrors the HighLevel forwarding and is gated on
+`HIGHLEVEL_API_KEY` so it stores and tags locally when no key is configured):
 
 ```json
 {
-  "name": "QA Applicant",
-  "business": "QA Youth Org",
-  "business_name": "QA Youth Org",
-  "owner_first_name": "QA",
-  "location": "Canada",
-  "business_type": "Youth Organization",
-  "email": "qa.applicant.test@netclicksbyari.tech",
-  "phone": "",
-  "customer_value": "More volunteers means growing the local outreach and serving the community",
-  "consent": true,
-  "source": "seedling-impact",
-  "tag": "seedling-impact",
-  "netclicks_campaign": "seedling-impact",
-  "netclicks_prospect_type": "free-website-applicant",
-  "netclicks_geo": "Canada",
-  "netclicks_entry_page": "https://ari-builds.github.io/free-filipino-business-sites/seedling-impact/contact.html",
-  "netclicks_variant": "seedling-impact-2027-01",
-  "netclicks_original_medium": "website-form",
+  "org_name": "QA Test Youth Org (delete me)",
+  "website_instagram": "https://example.org",
+  "mission": "Free tutoring for youth",
+  "lead_youth": "youth-led",
+  "lead_filipino": "filipino-led",
+  "country": "Canada",
+  "year_founded": "2024",
+  "need_website": "website",
+  "need_impact_report": "impact-report",
+  "contact_name": "QA Tester",
+  "contact_email": "qa.test.seedling.delete@example.org",
+  "consent": "on",
   "website": ""
 }
 ```
 
-Response: HTTP **200**, body `{"ok":true}` - the contact was accepted by the NetClicks lead entity and tagged `seedling-impact`.
+Response: HTTP **200**, body `{"status":"success","tag":"seedling-impact","tags":["seedling-impact","youth-led","filipino-led","website","impact-report"],"highlevel_forwarded":false}` - the contact was stored and tagged `seedling-impact` (HighLevel forward skipped: no `HIGHLEVEL_API_KEY` configured in this environment, per the endpoint design).
 
 ## 2. Local store -> tag -> thank-you email -> delete cycle
 

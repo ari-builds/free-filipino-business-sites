@@ -1,347 +1,781 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Chasing Stars Initiative - Free websites for Filipino-owned businesses in the US and Canada">
-  <meta name="theme-color" content="#b8892e">
-  <link rel="canonical" href="https://ari-builds.github.io/free-filipino-business-sites/">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ari-builds.github.io/free-filipino-business-sites/">
-  <meta property="og:title" content="Chasing Stars Initiative | Free Websites for Filipino-Owned Businesses">
-  <meta property="og:description" content="Free websites for Filipino-owned businesses in the US and Canada, featured in cohort spotlight">
-  <meta property="og:image" content="https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/img/hero-1.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Chasing Stars Initiative | Free Websites for Filipino-Owned Businesses">
-  <meta name="twitter:description" content="Free websites for Filipino-owned businesses in the US and Canada, featured in cohort spotlight">
-  <meta name="twitter:image" content="https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/img/hero-1.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="chasing-stars/site.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Chasing Stars Initiative",
-    "url": "https://ari-builds.github.io/free-filipino-business-sites/",
-    "description": "Free websites for Filipino-owned businesses in the US and Canada, featured in cohort spotlight",
-    "publisher": {
-    "@type": "Organization",
-    "name": "NetClicks",
-    "url": "https://netclicks.com"
-    },
-    "image": "https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/img/hero-1.webp",
-    "logo": "https://ari-builds.github.io/free-filipino-business-sites/chasing-stars/img/hero-1.webp"
-  }
-  </script>
-  <script>
-  (function(){
-    var html = document.documentElement;
-    html.classList.remove('no-js');
-    html.classList.add('js-ready');
-    window.__csRevealTimer = setTimeout(function(){
-      try { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); }); } catch(e){}
-    }, 1500);
-  })();
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Chasing Stars Initiative | Free websites for Filipino-owned businesses</title>
+<meta name="description" content="The Chasing Stars Initiative: a real website for your Filipino-owned business, built free. You only pay for your domain, about $12 a year. US and Canada.">
+<meta property="og:title" content="The Chasing Stars Initiative">
+<meta property="og:description" content="Built free. You only pay for your domain, about $12 a year.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%227%22 fill=%22%23f2b705%22/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1917;--muted:#57534e;--line:#e7e2d9;--bg:#fbf8f3;--sun:#f2b705;--red:#c8102e;--blue:#0038a8;--nce-accent:#0038a8;--nce-soft:#eef3ff;--nce-line:#e7e2d9;--nce-side:#10213f;--nce-side-ink:#f4f6fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:rgba(251,248,243,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-weight:600;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.logo svg{width:22px;height:22px}
+.cta{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600}
+.cta.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.lang-toggle{display:flex;align-items:center;gap:6px;padding:6px 10px;border:1.5px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:14px;font-weight:500;min-height:40px}
+.lang-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.lang-toggle[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hero{padding:72px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.cs-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:var(--sun);padding:6px 14px;border-radius:999px;margin-bottom:12px}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,5.6vw,64px)}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:560px;margin:18px 0 28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.facts div{font-size:14px;color:var(--muted)}.facts b{display:block;font-size:22px;color:var(--ink);font-family:Fraunces,serif}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 20px 50px -30px rgba(16,33,63,.35)}
+.mock{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.mock .top{height:28px;background:#f3efe8;display:flex;gap:6px;align-items:center;padding:0 10px}.mock .top i{width:9px;height:9px;border-radius:50%;background:#d6cfc3}
+.mock .hero2{padding:22px;background:linear-gradient(135deg,#10213f,#0038a8);color:#fff}
+.mock .hero2 b{font-family:Fraunces,serif;font-size:22px;display:block}.mock .hero2 span{font-size:13px;opacity:.8}
+.mock .rowz{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:12px}.mock .rowz div{height:58px;border-radius:8px;background:#f3efe8}
+.mock .btnz{margin:0 12px 14px;height:38px;border-radius:999px;background:var(--sun);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
+.sunburst{position:absolute;right:-120px;top:-120px;width:420px;opacity:.09;pointer-events:none}
+section{padding:72px 0}
+section h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+.sub{color:var(--muted);max-width:640px;margin:0 0 36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.tile h3{font-size:20px;margin:8px 0 6px}.tile p{margin:0;color:var(--muted);font-size:15px}
+.num{width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600}
+.free{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.list{list-style:none;padding:0;margin:0}.list li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}.list li:last-child{border:0}
+.list li::before{content:"✓";color:var(--blue);font-weight:700}
+.list.opt li::before{content:"+";color:var(--red)}
+.ref{background:var(--nce-side);color:#f4f6fb;border-radius:22px;padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.ref h2{color:#fff}.ref p{color:#c9d2e6}
+.ref .big{font-family:Fraunces,serif;font-size:64px;color:var(--sun);line-height:1}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;min-height:56px;display:flex;align-items:center;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--blue)}details[open] summary::after{content:"−"}
+details p{margin:0 0 18px;color:var(--muted)}
+.panel-list{list-style:none;padding:0;margin:0 0 18px}.panel-list li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.panel-total{font-family:Fraunces,serif;font-size:34px;color:var(--sun)}
+.done{text-align:left}.done h3{font-size:26px;margin-bottom:8px}
+.copy{display:flex;gap:8px;margin:14px 0}.copy input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:10px;padding:12px;font:inherit;font-size:15px}
+.copy button{border:0;border-radius:10px;background:var(--blue);color:#fff;font:inherit;font-weight:600;padding:0 16px;min-height:46px;cursor:pointer}
+.share{display:flex;gap:10px;flex-wrap:wrap}.share a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;text-decoration:none}
+footer{padding:36px 0 90px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.mbar{display:none}
+@media(max-width:860px){.hero .wrap,.ref,.split{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.hero{padding:44px 0 36px}section{padding:52px 0}.ref{padding:28px}
+.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6}.mbar .cta{flex:1;justify-content:center;box-shadow:0 10px 30px -10px rgba(0,56,168,.6)}}
+@media(prefers-reduced-motion:no-preference){.rise{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rise.in{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f2b705"/><g stroke="#f2b705" stroke-width="2" stroke-linecap="round"><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></g></svg>NetClicks by Ari</a>
+  <button class="lang-toggle" id="langToggle" aria-pressed="false" aria-label="Switch to Tagalog">EN</button>
+  <a class="cta" href="#start">Get my free site</a>
+</div></header>
 
-  <header class="site-header" role="banner">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html" aria-label="Chasing Stars Initiative home">
-        <span class="brand-mark" aria-hidden="true">CS</span>
-        <span class="brand-text">
-          <span class="brand-name">Chasing Stars</span>
-          <span class="brand-sub">Initiative</span>
-        </span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-          <li><a href="chasing-stars/about.html">About</a></li>
-          <li><a href="chasing-stars/services.html">What You Get</a></li>
-          <li><a href="chasing-stars/gallery.html">Cohort</a></li>
-          <li><a href="../seedling-impact/index.html">Seedling Impact</a></li>
-          <li><a href="#apply">Apply</a></li>
-        </ul>
-      </nav>
-      <a class="nav-cta" href="#apply">Apply Now</a>
-      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.2" d="M4 7h16M4 12h16M4 17h16" style="fill:none;stroke-linecap:round;"/></svg></button>
+<main id="top">
+<section class="hero">
+  <svg class="sunburst" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="16" fill="#f2b705"/><g stroke="#f2b705" stroke-width="5" stroke-linecap="round"><path d="M50 4v14M50 82v14M4 50h14M82 50h14M17 17l10 10M73 73l10 10M17 83l10-10M73 27l10-10"/></g></svg>
+  <div class="wrap">
+    <div class="rise">
+      <div class="cs-badge">The Chasing Stars Initiative</div>
+      <span class="eyebrow">For Filipino-owned businesses in the US and Canada</span>
+      <h1>A real website for your business. <em>Built free.</em></h1>
+      <p class="lead">Your bakery, store, salon, kitchen or contracting crew deserves to show up when people search. We build the site for free. You only pay for your own domain, about $12 a year.</p>
+      <div class="row"><a class="cta" href="#start">Get my free site</a><a class="cta ghost" href="#how">How it works</a></div>
+      <div class="facts"><div><b>$0</b>to build</div><div><b>~$12/yr</b>your domain</div><div><b>You own it</b>no contract</div></div>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero reveal" role="banner" style="background-image:url(chasing-stars/img/hero-1.webp); background-size:cover; background-position:center">
-      <div class="hero-overlay"></div>
-      <div class="hero-content wrap">
-        <p class="hero-kicker">Chasing Stars Initiative</p>
-        <h1 class="hero-title headline">Chasing Stars Initiative</h1>
-        <p class="hero-sub">Free websites for Filipino-owned businesses in the US and Canada. The next cohort starts January 2027.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#apply">Apply Now</a>
-          <a class="btn btn-ghost" href="chasing-stars/gallery.html">View Cohort</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pillars" aria-labelledby="pillars-heading">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Our Offer</p>
-          <h2 id="pillars-heading">Free Website & Spotlight</h2>
-        </header>
-        <div class="pillars-grid">
-          <article class="pillar reveal">
-            <div class="pillar-img"><img src="chasing-stars/img/hero-2.webp" alt="Free website" loading="lazy"></div>
-            <h3 class="pillar-title">Free Website</h3>
-            <p class="pillar-desc">A custom website built for the business, mobile-friendly and SEO-optimized.</p>
-          </article>
-          <article class="pillar reveal">
-            <div class="pillar-img"><img src="chasing-stars/img/hero-3.webp" alt="Spotlight feature" loading="lazy"></div>
-            <h3 class="pillar-title">Featured Spotlight</h3>
-            <p class="pillar-desc">The business featured on our initiative page and social channels.</p>
-          </article>
-          <article class="pillar reveal">
-            <div class="pillar-img"><img src="chasing-stars/img/hero-4.webp" alt="Cohort community" loading="lazy"></div>
-            <h3 class="pillar-title">Cohort Community</h3>
-            <p class="pillar-desc">Join a cohort of 10 Filipino-owned businesses, share resources and support.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-eligible" aria-labelledby="eligible-heading">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Who Qualifies</p>
-          <h2 id="eligible-heading">Eligibility</h2>
-        </header>
-        <div class="eligible-grid">
-          <article class="eligible-item reveal">
-            <h3 class="eligible-title">Filipino-Owned</h3>
-            <p class="eligible-desc">Business must be at least 51% owned by a person of Filipino heritage.</p>
-          </article>
-          <article class="eligible-item reveal">
-            <h3 class="eligible-title">US or Canada</h3>
-            <p class="eligible-desc">Business must operate primarily in the United States or Canada.</p>
-          </article>
-          <article class="eligible-item reveal">
-            <h3 class="eligible-title">Cohort Size</h3>
-            <p class="eligible-desc">Each cohort is limited to 10 businesses to ensure focused support.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-works" aria-labelledby="works-heading">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">How It Works</p>
-          <h2 id="works-heading">Three Steps</h2>
-        </header>
-        <div class="pillars-grid">
-          <article class="pillar reveal">
-            <h3 class="pillar-title">Tell us about your business</h3>
-            <p class="pillar-desc">Answer a few quick questions in the application form below. Takes about two minutes.</p>
-          </article>
-          <article class="pillar reveal">
-            <h3 class="pillar-title">We build it free</h3>
-            <p class="pillar-desc">A clean, fast site that works on phones, with your hours, menu or services, photos and a tap-to-call button.</p>
-          </article>
-          <article class="pillar reveal">
-            <h3 class="pillar-title">You go live</h3>
-            <p class="pillar-desc">You buy your domain (about $12 a year, yours to keep). We walk you through it. No monthly fee to keep the site.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-cta reveal" id="apply" aria-labelledby="apply-heading">
-      <div class="wrap">
-        <div class="cta-card reveal">
-          <header>
-            <p class="eyebrow">Join the Next Cohort</p>
-            <h2 id="apply-heading">Apply for Free</h2>
-          </header>
-          <p class="cta-lead">Spots are limited to 10 businesses per cohort. Next cohort starts <strong>January 2027</strong>.</p>
-          <p class="cta-note">Free, no catch beyond a short feature story and a testimonial if you are happy.</p>
-          <form class="join-form" action="https://superagent-bd01ce0e.base44.app/functions/siteLead" method="POST" id="application-form">
-            <input type="hidden" name="source" value="chasing-stars">
-            <input type="hidden" name="tag" value="chasing-stars">
-            <input type="hidden" name="netclicks_campaign" value="chasing-stars">
-            <input type="hidden" name="netclicks_prospect_type" value="free-website-applicant">
-            <input type="hidden" name="netclicks_variant" value="chasing-stars-cohort-2027-01">
-            <input type="hidden" name="netclicks_original_medium" value="website-form">
-            <input type="hidden" name="netclicks_batch_id" value="chasing-stars-2027-01">
-            <div class="form-row">
-              <div class="form-group">
-                <label>Business Name</label>
-                <input type="text" name="business_name" required>
-              </div>
-              <div class="form-group">
-                <label>Owner First Name</label>
-                <input type="text" name="owner_first_name" required>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label>City/State or Province</label>
-                <input type="text" name="location" required>
-              </div>
-              <div class="form-group">
-                <label>Business Type</label>
-                <select name="business_type" required>
-                  <option>-- Select --</option>
-                  <option>Food & Beverage</option>
-                  <option>Professional Services</option>
-                  <option>Retail</option>
-                  <option>Arts & Entertainment</option>
-                  <option>Construction</option>
-                  <option>Other</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label>Current Website (optional)</label>
-                <input type="url" name="current_website">
-              </div>
-              <div class="form-group">
-                <label>Best Email</label>
-                <input type="email" name="email" required>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label>Best Phone (optional)</label>
-                <input type="tel" name="phone">
-              </div>
-              <div class="form-group">
-                <label>What would more customers mean for you?</label>
-                <input type="text" name="customer_value" required>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <input type="checkbox" name="consent" required>
-                <label>I consent to be contacted about the Chasing Stars Initiative</label>
-              </div>
-            </div>
-            <div class="spam-field" aria-hidden="true">
-              <label>Leave this field empty</label>
-              <input type="text" name="website" autocomplete="off">
-            </div>
-            <button class="form-submit" type="submit">Submit Application</button>
-            <p class="form-note">We respect your privacy. No spam, ever.</p>
-          </form>
-          <div class="confirmation-message" style="display:none;">
-            <h2>Thank you for applying!</h2>
-            <p>Your application has been received. We will review it and be in touch.</p>
-            <p>A thank-you email draft has been sent to your inbox.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-faq" aria-labelledby="faq-heading">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="eyebrow">Frequently Asked Questions</p>
-          <h2 id="faq-heading">Questions?</h2>
-        </header>
-        <div class="faq-list reveal">
-          <div class="faq-item">
-            <details>
-              <summary>Is this really free?</summary>
-              <p>Yes. There is no fee to join the cohort. We only ask for a short feature story and a testimonial if you are happy with the result.</p>
-            </details>
-          </div>
-          <div class="faq-item">
-            <details>
-              <summary>Who qualifies?</summary>
-              <p>Filipino-owned businesses in the US and Canada with no website or a website that needs replacing. One application per business.</p>
-            </details>
-          </div>
-          <div class="faq-item">
-            <details>
-              <summary>What do I get?</summary>
-              <p>A free mobile-friendly, SEO-optimized website for the business, plus a spotlight feature on our initiative page and social channels.</p>
-            </details>
-          </div>
-          <div class="faq-item">
-            <details>
-              <summary>How many businesses are accepted?</summary>
-              <p>Each cohort is limited to 10 businesses. The next cohort starts January 2027.</p>
-            </details>
-          </div>
-          <div class="faq-item">
-            <details>
-              <summary>What happens after I apply?</summary>
-              <p>We review every application and reply by email. If accepted, we schedule a short call to build your site and schedule your spotlight.</p>
-            </details>
-          </div>
-          <div class="faq-item">
-            <details>
-              <summary>Do I keep the website?</summary>
-              <p>Yes. The website we build is yours to keep and use.</p>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" role="contentinfo">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="index.html" aria-label="Chasing Stars Initiative home">
-          <span class="brand-mark" aria-hidden="true">CS</span>
-          <span class="brand-text">
-            <span class="brand-name">Chasing Stars</span>
-            <span class="brand-sub">Initiative</span>
-          </span>
-        </a>
-        <p class="footer-tagline">Free websites for Filipino-owned businesses in the US and Canada</p>
-        <div class="footer-social">
-          <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
-        </div>
-      </div>
-      <nav class="footer-nav" aria-label="Footer navigation">
-        <div class="footer-nav-col">
-          <h4>Program</h4>
-          <ul>
-            <li><a href="chasing-stars/about.html">About</a></li>
-            <li><a href="chasing-stars/services.html">What You Get</a></li>
-            <li><a href="chasing-stars/gallery.html">Cohort Gallery</a></li>
-            <li><a href="#apply">Apply</a></li>
-          </ul>
-        </div>
-        <div class="footer-nav-col">
-          <h4>Resources</h4>
-          <ul>
-            <li><a href="#faq-heading">FAQ</a></li>
-            <li><a href="../seedling-impact/index.html">Seedling Impact (nonprofits)</a></li>
-          </ul>
-        </div>
-        <div class="footer-nav-col">
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="mailto:info@netclicks.com">info@netclicks.com</a></li>
-          </ul>
-        </div>
-      </nav>
+    <div class="card rise" aria-hidden="true">
+      <div class="mock"><div class="top"><i></i><i></i><i></i></div>
+        <div class="hero2"><b>Tita Linda's Bakery</b><span>Fresh pandesal every morning · Daly City</span></div>
+        <div class="rowz"><div></div><div></div><div></div></div>
+        <div class="btnz">Call to order</div></div>
     </div>
-    <div class="footer-bottom wrap">
-      <p>&copy; 2026 NetClicks. All rights reserved.</p>
-      <p class="footer-credit">Free websites for Filipino-owned businesses</p>
-    </div>
-  </footer>
+  </div>
+</section>
 
-  <script src="chasing-stars/site.js"></script>
-  <script src="https://ari-builds.github.io/free-filipino-business-sites/nc-track.js" data-site="chasing-stars" defer></script>
+<section class="programs">
+  <div class="wrap">
+    <h2 style="font-size:clamp(28px,3.6vw,40px);margin-bottom:12px;color:var(--ink);">Featured Programs</h2>
+    <div class="grid3" style="gap:24px">
+      <article class="tile" style="background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px">
+        <h3 style="font-size:20px;margin:8px 0 6px;">The Chasing Stars Initiative</h3>
+        <p style="margin:0;color:var(--muted);">Free websites for Filipino-owned US and Canadian businesses. Next cohort starts January 2027.</p>
+        <a href="chasing-stars/index.html" style="display:inline-block;margin-top:12px;padding:8px 16px;border:1.5px solid var(--blue);color:var(--blue);border-radius:999px;text-decoration:none;font-size:13px;font-weight:600;">Apply Now</a>
+      </article>
+      <article class="tile" style="background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px">
+        <h3 style="font-size:20px;margin:8px 0 6px;">Seedling Impact</h3>
+        <p style="margin:0;color:var(--muted);">Free websites, tools and impact reports for youth-led, girl-led, Asian-led, and Filipino-led nonprofits. No grants, no cost.</p>
+        <a href="seedling-impact/index.html" style="display:inline-block;margin-top:12px;padding:8px 16px;border:1.5px solid var(--accent);color:var(--accent);border-radius:999px;text-decoration:none;font-size:13px;font-weight:600;">Apply Now</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how"><div class="wrap">
+  <h2 class="rise">How it works</h2>
+  <p class="sub rise">Three steps. Most sites go live within a week.</p>
+  <div class="grid3">
+    <div class="tile rise"><div class="num">1</div><h3>Tell us about your business</h3><p>Answer a few quick questions below. Takes about two minutes.</p></div>
+    <div class="tile rise"><div class="num">2</div><h3>We build it</h3><p>A clean, fast site that works on phones, with your hours, menu or services, photos and a tap-to-call button.</p></div>
+    <div class="tile rise"><div class="num">3</div><h3>You go live</h3><p>You buy your domain (we walk you through it). The site is yours. No monthly fee to keep it.</p></div>
+  </div>
+</div></section>
+
+<section class="free"><div class="wrap">
+  <h2 class="rise">What's free, and what's not</h2>
+  <p class="sub rise">No surprises. Here is exactly what you get.</p>
+  <div class="split">
+    <div class="tile rise"><h3>Free</h3><ul class="list">
+      <li>Your website, designed and built</li><li>Works great on phones</li><li>Tap to call, directions and hours</li><li>Your menu, products or services</li><li>Hosting, free for as long as the site is up</li>
+    </ul></div>
+    <div class="tile rise"><h3>Optional, only if you want more customers</h3><ul class="list opt">
+      <li>Your domain name, about $12 a year (you buy it, you own it)</li><li>Local SEO so you show up on Google Maps and search</li><li>Showing up when people ask ChatGPT or Google AI for a recommendation</li><li>Review requests by text after each sale</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="no-fees"><div class="wrap">
+  <h2 class="rise">No hidden fees, ever</h2>
+  <p class="sub rise">The site is free. The only possible cost is a domain if you want your own, about $12 a year. Never required.</p>
+  <div class="grid3">
+    <div class="tile rise"><h3>Build and host</h3><p>$0. We design, build, and host your site. No monthly charge, no setup fee, no trial that expires.</p></div>
+    <div class="tile rise"><h3>Your domain (optional)</h3><p>About $12 a year, paid to the domain company in your name. You own it. We walk you through buying it.</p></div>
+    <div class="tile rise"><h3>Paid upgrades (optional)</h3><p>Local SEO, AI search visibility, review requests. Only if you ask. No pressure, no auto-enroll.</p></div>
+  </div>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <h2 class="rise">Get your free site</h2>
+  <p class="sub rise">One question at a time. Ari reads every one personally.</p>
+  <div data-estimator="kabayan" class="rise"></div>
+</div></section>
+
+<section id="refer"><div class="wrap">
+  <div class="ref rise">
+    <div><h2>Know another kababayan with a business?</h2>
+      <p>Every business you send us gets a free site too. When one of them becomes a paying client, we send you $100. No limit.</p>
+      <p style="font-size:15px">You get your personal referral link right after you sign up.</p></div>
+    <div><div class="big">$100</div><p>per paying client you refer, paid after their first paid month.</p></div>
+  </div>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <h2 class="rise">Questions</h2>
+  <details class="rise"><summary>Why is it free?</summary><p>Most small businesses never get found online, and a website is the first step. If you later want help getting more customers, we offer that as a paid add-on. If you don't, you keep the free site anyway.</p></details>
+  <details class="rise"><summary>Do I need a website already?</summary><p>No. If you have one that's broken, slow or looks old, we can rebuild it for free too.</p></details>
+  <details class="rise"><summary>What do I actually pay?</summary><p>Only your domain, about $12 a year, paid to the domain company in your own name. That's it unless you ask for more.</p></details>
+  <details class="rise"><summary>Who owns the site?</summary><p>You do. If you ever want to move it, we hand it over.</p></details>
+  <details class="rise"><summary>Do you work in Canada?</summary><p>Yes. US and Canada.</p></details>
+  <details class="rise"><summary>What if I'm busy or away at college?</summary><p>You own your site and files. Hosting stays free. If you ever want to move it or take over, we hand over everything — no strings.</p></details>
+</div></section>
+
+<section id="demos"><div class="wrap">
+  <h2 class="rise">Live demo sites</h2>
+  <p class="sub rise">Real businesses, real previews. Click any to explore.</p>
+  <div class="grid3">
+    <a class="tile rise" href="demo/claritas/" style="text-decoration:none">
+      <h3>Clarita's Filipino Cuisine</h3>
+      <p>Oakland, CA · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/claritas/</b></p>
+    </a>
+    <a class="tile rise" href="demo/dnew-aristocrat/" style="text-decoration:none">
+      <h3>D'New Aristocrat</h3>
+      <p>Los Angeles, CA · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/dnew-aristocrat/</b></p>
+    </a>
+    <a class="tile rise" href="demo/barrio-fiesta/" style="text-decoration:none">
+      <h3>Barrio Fiesta of Manila</h3>
+      <p>Los Angeles, CA · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/barrio-fiesta/</b></p>
+    </a>
+    <a class="tile rise" href="demo/noypi-grocery/" style="text-decoration:none">
+      <h3>Noypi Filipino-Asian Grocery</h3>
+      <p>NYC/NJ · Grocery &amp; Market</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/noypi-grocery/</b></p>
+    </a>
+    <a class="tile rise" href="demo/pilipino-grill/" style="text-decoration:none">
+      <h3>Pilipino Grill &amp; BBQ</h3>
+      <p>Jersey City, NJ · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/pilipino-grill/</b></p>
+    </a>
+    <a class="tile rise" href="demo/fbf-long-beach/" style="text-decoration:none">
+      <h3>Filipino Baptist Fellowship</h3>
+      <p>Long Beach, CA · Church</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/fbf-long-beach/</b></p>
+    </a>
+    <a class="tile rise" href="demo/kabayan/" style="text-decoration:none">
+      <h3>Kabayan</h3>
+      <p>Woodside, NY · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/kabayan/</b></p>
+    </a>
+    <a class="tile rise" href="demo/tito-rads/" style="text-decoration:none">
+      <h3>Tito Rad&#39;s Grill</h3>
+      <p>Woodside, NY · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/tito-rads/</b></p>
+    </a>
+    <a class="tile rise" href="demo/tyang-gelays/" style="text-decoration:none">
+      <h3>Tyang Gelay&#39;s Grill</h3>
+      <p>Woodside, NY · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/tyang-gelays/</b></p>
+    </a>
+    <a class="tile rise" href="demo/grill-21/" style="text-decoration:none">
+      <h3>Grill 21</h3>
+      <p>Gramercy, NYC · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/grill-21/</b></p>
+    </a>
+    <a class="tile rise" href="demo/chickn-rotonda/" style="text-decoration:none">
+      <h3>Chick&#39;n Rotonda</h3>
+      <p>Middle Village, NY · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/chickn-rotonda/</b></p>
+    </a>
+    <a class="tile rise" href="demo/minas-kitchenette/" style="text-decoration:none">
+      <h3>Mina&#39;s Kitchenette</h3>
+      <p>Queens Village, NY · Restaurant</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/minas-kitchenette/</b></p>
+    </a>
+    <a class="tile rise" href="demo/pinoy-ako/" style="text-decoration:none">
+      <h3>Pinoy Ako</h3>
+      <p>Jamaica, NY · Grocery &amp; Pera Padala</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/pinoy-ako/</b></p>
+    </a>
+    <a class="tile rise" href="demo/modern-services-solutions/" style="text-decoration:none">
+      <h3>Modern Services Solutions</h3>
+      <p>New York, NY · Masonry</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/modern-services-solutions/</b></p>
+    </a>
+    <a class="tile rise" href="demo/little-quiapo/" style="text-decoration:none">
+      <h3>Little Quiapo</h3>
+      <p>Jersey City, NJ · Turo-Turo</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/little-quiapo/</b></p>
+    </a>
+    <a class="tile rise" href="demo/sep-cafe/" style="text-decoration:none">
+      <h3>SEP Cafe</h3>
+      <p>Jersey City, NJ · Cafe &amp; Grocery</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/sep-cafe/</b></p>
+    </a>
+    <a class="tile rise" href="demo/us-lumber/" style="text-decoration:none">
+      <h3>U.S. Lumber</h3>
+      <p>South Jersey · Lumber Supplier</p>
+      <p style="margin-top:8px;font-size:14px;color:var(--blue)"><b>demo/us-lumber/</b></p>
+    </a>
+  </div>
+  <p style="text-align:center;margin-top:24px"><a class="cta ghost" href="demo/" style="text-decoration:none">See all 74 demo sites →</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">NetClicks by Ari · <a href="mailto:netclicksbyari@gmail.com">netclicksbyari@gmail.com</a> · <a href="https://netclicksbyari.tech">netclicksbyari.tech</a></div></footer>
+<div class="mbar"><a class="cta" href="#start">Get my free site</a></div>
+
+<script>
+(function(){
+  const qs=new URLSearchParams(location.search);const r=qs.get('ref');if(r)localStorage.setItem('kb_ref',r.replace(/[^a-z0-9]/gi,'').slice(0,40));
+  const ref=()=>localStorage.getItem('kb_ref')||'';
+  const pages={'Restaurant or kitchen':['Menu','Order or call','Catering'],'Bakery or desserts':['Menu','Pre-orders','Catering'],'Store or grocery':['What we carry','Hours and directions','Specials'],'Salon or beauty':['Services and prices','Book a visit','Gallery'],'Contractor or trades':['Services','Past work','Free quote'],'Health or care':['Services','Insurance and visits','Book'],'Real estate or finance':['About you','Listings or services','Contact'],'Something else':['Services','About','Contact']};
+  const icons={'Restaurant or kitchen':'🍲','Bakery or desserts':'🥐','Store or grocery':'🛒','Salon or beauty':'💇','Contractor or trades':'🔨','Health or care':'🩺','Real estate or finance':'🏠','Something else':'✨'};
+
+  // Translation data
+  const translations = {
+    en: {
+      // Header
+      getSite: 'Get my free site',
+      // Hero
+      eyebrow: 'For Filipino-owned businesses in the US and Canada',
+      heroTitle: 'A real website for your business. <em>Built free.</em>',
+      heroLead: 'Your bakery, store, salon, kitchen or contracting crew deserves to show up when people search. We build the site for free. You only pay for your own domain, about $12 a year.',
+      howItWorks: 'How it works',
+      factsBuild: 'to build',
+      factsDomain: 'your domain',
+      factsOwn: 'You own it',
+      factsNoContract: 'no contract',
+      // How it works
+      howTitle: 'How it works',
+      howSub: 'Three steps. Most sites go live within a week.',
+      step1Title: 'Tell us about your business',
+      step1Desc: 'Answer a few quick questions below. Takes about two minutes.',
+      step2Title: 'We build it',
+      step2Desc: 'A clean, fast site that works on phones, with your hours, menu or services, photos and a tap-to-call button.',
+      step3Title: 'You go live',
+      step3Desc: 'You buy your domain (we walk you through it). The site is yours. No monthly fee to keep it.',
+      // What's free
+      freeTitle: "What's free, and what's not",
+      freeSub: 'No surprises. Here is exactly what you get.',
+      freeFree: 'Free',
+      freeFreeItems: [
+        'Your website, designed and built',
+        'Works great on phones',
+        'Tap to call, directions and hours',
+        'Your menu, products or services',
+        'Hosting, free for as long as the site is up'
+      ],
+      freeOptional: 'Optional, only if you want more customers',
+      freeOptionalItems: [
+        'Your domain name, about $12 a year (you buy it, you own it)',
+        'Local SEO so you show up on Google Maps and search',
+        'Showing up when people ask ChatGPT or Google AI for a recommendation',
+        'Review requests by text after each sale'
+      ],
+      // No hidden fees
+      noFeesTitle: 'No hidden fees, ever',
+      noFeesSub: 'The site is free. The only possible cost is a domain if you want your own, about $12 a year. Never required.',
+      noFeesBuild: 'Build and host',
+      noFeesBuildDesc: '$0. We design, build, and host your site. No monthly charge, no setup fee, no trial that expires.',
+      noFeesDomain: 'Your domain (optional)',
+      noFeesDomainDesc: 'About $12 a year, paid to the domain company in your name. You own it. We walk you through buying it.',
+      noFeesUpgrades: 'Paid upgrades (optional)',
+      noFeesUpgradesDesc: 'Local SEO, AI search visibility, review requests. Only if you ask. No pressure, no auto-enroll.',
+      // Get started
+      startTitle: 'Get your free site',
+      startSub: 'One question at a time. Ari reads every one personally.',
+      // Referral
+      referTitle: 'Know another kababayan with a business?',
+      referDesc: 'Every business you send us gets a free site too. When one of them becomes a paying client, we send you $100. No limit.',
+      referNote: 'You get your personal referral link right after you sign up.',
+      referAmount: '$100',
+      referDetail: 'per paying client you refer, paid after their first paid month.',
+      // Questions
+      questionsTitle: 'Questions',
+      q1Title: 'Why is it free?',
+      q1Desc: 'Most small businesses never get found online, and a website is the first step. If you later want help getting more customers, we offer that as a paid add-on. If you don\'t, you keep the free site anyway.',
+      q2Title: 'Do I need a website already?',
+      q2Desc: 'No. If you have one that\'s broken, slow or looks old, we can rebuild it for free too.',
+      q3Title: 'What do I actually pay?',
+      q3Desc: 'Only your domain, about $12 a year, paid to the domain company in your own name. That\'s it unless you ask for more.',
+      q4Title: 'Who owns the site?',
+      q4Desc: 'You do. If you ever want to move it, we hand it over.',
+      q5Title: 'Do you work in Canada?',
+      q5Desc: 'Yes. US and Canada.',
+      q6Title: "What if I'm busy or away at college?",
+      q6Desc: 'You own your site and files. Hosting stays free. If you ever want to move it or take over, we hand over everything — no strings.',
+      // Demos
+      demosTitle: 'Live demo sites',
+      demosSub: 'Real businesses, real previews. Click any to explore.',
+      // Footer
+      footerEmail: 'netclicksbyari@gmail.com',
+      // Estimator form
+      estSubmit: 'Send it to Ari',
+      estStep1Q: 'What kind of business is it?',
+      estStep2Q: 'Do you have a website now?',
+      estStep2Opts: ['No website yet', 'Yes, but it needs work', 'Only Facebook or Instagram', 'Not sure'],
+      estStep3Q: 'Where do customers find you today?',
+      estStep3Help: 'Pick all that fit.',
+      estStep3Opts: ['Word of mouth', 'Facebook groups', 'Google Maps', 'Walk-ins', 'Church or community', 'Not sure'],
+      estStep4Q: 'What would help most?',
+      estStep4Help: 'Pick all that fit.',
+      estStep4Opts: ['Just a good website', 'Show up on Google Maps', 'More reviews', 'Online orders or bookings', 'Show up in AI answers'],
+      estStep5Q: 'Tell us about the business',
+      estStep5Biz: 'Business name',
+      estStep5City: 'City and state or province',
+      estStep5Website: 'Current website or Facebook page',
+      estStep5WebsiteOpt: '(optional)',
+      estStep6Q: 'How do we reach you?',
+      estStep6Help: 'We only use this to talk about your site.',
+      estStep6Name: 'Your name',
+      estStep6Phone: 'Phone',
+      estStep6PhoneOpt: '(optional)',
+      estStep6Email: 'Email',
+      estStep6EmailOpt: '(optional)',
+      // Panel
+      panelTitle: 'Your free site',
+      panelPage: 'page',
+      panelFree: 'Free',
+      panelPhone: 'Phone-friendly, tap to call',
+      panelDomain: 'Your domain',
+      panelDomainPrice: '~$12/yr',
+      panelYouPay: 'You pay',
+      panelTotal: '$0 to build',
+      panelExtras: 'You also want: ',
+      panelExtrasSuffix: '. Ari will tell you what that takes, no pressure.',
+      panelBuilding: 'Building: ',
+      // Success
+      successSalamat: 'Salamat, ',
+      successDesc: 'Ari got your info and will reach out within two days to start ',
+      successSite: '\'s site.',
+      successRefTitle: 'Your referral link.',
+      successRefDesc: 'Share it with other Filipino business owners. You get $100 for each one that becomes a paying client.',
+      successCopyLabel: 'Your referral link',
+      successCopyBtn: 'Copy',
+      successText: 'Text it',
+      successFacebook: 'Share on Facebook',
+      successEmail: 'Email it',
+      // Language toggle
+      langEN: 'EN',
+      langTL: 'TL',
+      langAriaEN: 'Switch to English',
+      langAriaTL: 'Switch to Tagalog',
+      // Page labels (for panel)
+      pageHome: 'Home',
+      pageContact: 'Contact',
+      pageServices: 'Services',
+      pageAbout: 'About',
+      pageMenu: 'Menu',
+      pageOrder: 'Order or call',
+      pageCatering: 'Catering',
+      pagePreorders: 'Pre-orders',
+      pageCarry: 'What we carry',
+      pageHours: 'Hours and directions',
+      pageSpecials: 'Specials',
+      pagePrices: 'Services and prices',
+      pageBook: 'Book a visit',
+      pageGallery: 'Gallery',
+      pagePastWork: 'Past work',
+      pageFreeQuote: 'Free quote',
+      pageInsurance: 'Insurance and visits',
+      pageListings: 'Listings or services',
+    },
+    tl: {
+      // Header
+      getSite: 'Kumuha ng libreng site',
+      // Hero
+      eyebrow: 'Para sa mga negosyong Pinoy sa US at Canada',
+      heroTitle: 'Tunay na website para sa iyong negosyo. <em>Gawa nang libre.</em>',
+      heroLead: 'Ang iyong panaderya, tindahan, salon, kusina o koponan sa contracting ay karapat-dapat makita kapag naghahanap ang tao. Ginagawa namin ang site nang libre. Babayaran mo lang ang iyong domain, mga $12 taon.',
+      howItWorks: 'Paano ito gumagana',
+      factsBuild: 'para gawin',
+      factsDomain: 'iyong domain',
+      factsOwn: 'Iyo ito',
+      factsNoContract: 'walang kontrata',
+      // How it works
+      howTitle: 'Paano ito gumagana',
+      howSub: 'Tatlong hakbang. Karamihan sa mga site ay live loob ng isang linggo.',
+      step1Title: 'Sabihin mo sa amin ang tungkol sa iyong negosyo',
+      step1Desc: 'Sagutin ang ilang mabilis na tanong sa ibaba. Mga dalawang minuto lang.',
+      step2Title: 'Gagawa kami nito',
+      step2Desc: 'Malinis, mabilis na site na gumagana sa phone, may oras, menu o serbisyo, larawan, at tap-to-call button.',
+      step3Title: 'Ikaw ay live na',
+      step3Desc: 'Bibili mo ang domain (tutulungan ka namin). Ang site ay sa iyo. Walang monthly fee para mapanatili ito.',
+      // What's free
+      freeTitle: 'Ano ang libre, at ano ang hindi',
+      freeSub: 'Walang surprise. Narito ang eksaktong makukuha mo.',
+      freeFree: 'Libre',
+      freeFreeItems: [
+        'Iyong website, dinisenyo at ginawa',
+        'Gumagana nang maayos sa phone',
+        'Tap to call, directions at oras',
+        'Iyong menu, produkto o serbisyo',
+        'Hosting, libre habang buhay ng site'
+      ],
+      freeOptional: 'Opsyonal, kung gusto mo pang dagdag na customer',
+      freeOptionalItems: [
+        'Iyong domain name, mga $12 taon (ikaw ang bumili, iyo ito)',
+        'Local SEO para lumabas sa Google Maps at search',
+        'Lumabas kapag nagtatanong sa ChatGPT o Google AI para sa rekomendasyon',
+        'Review requests sa text pagkatapos ng benta'
+      ],
+      // No hidden fees
+      noFeesTitle: 'Walang hidden fees, kailanman',
+      noFeesSub: 'Libre ang site. Ang tanging posibleng gastos ay domain kung gusto mo ng sarili, mga $12 taon. Hindi kailanman required.',
+      noFeesBuild: 'Gawa at host',
+      noFeesBuildDesc: '$0. Dinisenyo, ginawa, at ni-host namin ang site. Walang monthly charge, walang setup fee, walang trial na mag-eexpire.',
+      noFeesDomain: 'Iyong domain (opsyonal)',
+      noFeesDomainDesc: 'Mga $12 taon, binabayaran sa domain company sa iyong pangalan. Iyo ito. Tutulungan ka namin sa pagbili.',
+      noFeesUpgrades: 'Paid upgrades (opsyonal)',
+      noFeesUpgradesDesc: 'Local SEO, AI search visibility, review requests. Kung hihilingin mo lang. Walang pressure, walang auto-enroll.',
+      // Get started
+      startTitle: 'Kumuha ng iyong libreng site',
+      startSub: 'Isang tanong sa bawat oras. Personal binabasa ni Ari ang bawat isa.',
+      // Referral
+      referTitle: 'Kilala mo bang ibang kababayan may negosyo?',
+      referDesc: 'Bawat negosyong i-rerefer mo ay makakakuha rin ng libreng site. Kapag naging paying client ang isa sa kanila, ibibigay namin sa iyo ang $100. Walang limit.',
+      referNote: 'Makukuha mo ang personal referral link mo agad pagkatapos mag-sign up.',
+      referAmount: '$100',
+      referDetail: 'bawat paying client na i-refer mo, babayaran pagkatapos ng unang paid month nila.',
+      // Questions
+      questionsTitle: 'Mga Tanong',
+      q1Title: 'Bakit libre?',
+      q1Desc: 'Karamihan sa maliliit na negosyo ay hindi natatagpuan online, at ang website ang unang hakbang. Kung gusto mo pang tulong para sa dagdag na customer, opsyonal na paid add-on iyan. Kung hindi, mananatili mo pa rin ang libreng site.',
+      q2Title: 'Kailangan ko na bang website?',
+      q2Desc: 'Hindi. Kung mayroon kang sira, mabagal, o lumang website, pwedeng gawin namin ulit nang libre.',
+      q3Title: 'Ano ang talaga kong babayaran?',
+      q3Desc: 'Lang ang domain mo, mga $12 taon, binabayaran sa domain company sa iyong pangalan. Yun lang kung hindi ka humihiling ng ibang bagay.',
+      q4Title: 'Sino ang may-ari ng site?',
+      q4Desc: 'Ikaw. Kung gusto mo itong ilipat, ibibigay namin sa iyo.',
+      q5Title: 'Gumagawa kayo sa Canada?',
+      q5Desc: 'Oo. US at Canada.',
+      q6Title: 'Ano kung abala ako o nasa college ako?',
+      q6Desc: 'Ikaw ang may-ari ng site at files. Libre pa rin ang hosting. Kung gusto mo itong kunin o patakbuhin, ibibigay namin ang lahat — walang strings.',
+      // Demos
+      demosTitle: 'Live demo sites',
+      demosSub: 'Tunay na negosyo, tunay na preview. I-click ang anumang site para masurve.',
+      // Footer
+      footerEmail: 'netclicksbyari@gmail.com',
+      // Estimator form
+      estSubmit: 'Ipapadala kay Ari',
+      estStep1Q: 'Anong uri ng negosyo ito?',
+      estStep2Q: 'May website ka na ba?',
+      estStep2Opts: ['Wala pang website', 'Mayroon, pero kailangan ayusin', 'Facebook o Instagram lang', 'Hindi sigurado'],
+      estStep3Q: 'Saan natatagpuan ang mga customer ngayon?',
+      estStep3Help: 'Piliin ang lahat na angkop.',
+      estStep3Opts: ['Word of mouth', 'Facebook groups', 'Google Maps', 'Walk-ins', 'Simbahan o komunidad', 'Hindi sigurado'],
+      estStep4Q: 'Ano ang pinakamakatulong?',
+      estStep4Help: 'Piliin ang lahat na angkop.',
+      estStep4Opts: ['Mabuti lang na website', 'Lumabas sa Google Maps', 'Dagdag na review', 'Online orders o bookings', 'Lumabas sa AI answers'],
+      estStep5Q: 'Sabihin mo sa amin ang tungkol sa negosyo',
+      estStep5Biz: 'Pangalan ng negosyo',
+      estStep5City: 'Lungsod at estado o probinsya',
+      estStep5Website: 'Kasalukuyang website o Facebook page',
+      estStep5WebsiteOpt: '(opsyonal)',
+      estStep6Q: 'Paano kami makakakilala sa iyo?',
+      estStep6Help: 'Gagamitin lang namin ito para usapan ang site mo.',
+      estStep6Name: 'Iyong pangalan',
+      estStep6Phone: 'Telepono',
+      estStep6PhoneOpt: '(opsyonal)',
+      estStep6Email: 'Email',
+      estStep6EmailOpt: '(opsyonal)',
+      // Panel
+      panelTitle: 'Iyong libreng site',
+      panelPage: 'page',
+      panelFree: 'Libre',
+      panelPhone: 'Phone-friendly, tap to call',
+      panelDomain: 'Iyong domain',
+      panelDomainPrice: '~$12/taon',
+      panelYouPay: 'Babayaran mo',
+      panelTotal: '$0 para gawin',
+      panelExtras: 'Gusto mo rin: ',
+      panelExtrasSuffix: '. Sasabihin ni Ari kung ano ang kailangan, walang pressure.',
+      panelBuilding: 'Ginagawa: ',
+      // Success
+      successSalamat: 'Salamat, ',
+      successDesc: 'Nakuha ni Ari ang info mo at makikipag-ugnayan sa loob ng dalawang araw para simulan ang ',
+      successSite: '\'s site.',
+      successRefTitle: 'Iyong referral link.',
+      successRefDesc: 'Ibahagi ito sa ibang Pinoy business owner. Makakakuha ka ng $100 bawat isa na maging paying client.',
+      successCopyLabel: 'Iyong referral link',
+      successCopyBtn: 'Kopyahin',
+      successText: 'I-text',
+      successFacebook: 'I-share sa Facebook',
+      successEmail: 'I-email',
+      // Language toggle
+      langEN: 'EN',
+      langTL: 'TL',
+      langAriaEN: 'Switch to English',
+      langAriaTL: 'Switch to Tagalog',
+      // Page labels (for panel)
+      pageHome: 'Home',
+      pageContact: 'Contact',
+      pageServices: 'Serbisyo',
+      pageAbout: 'Tungkol',
+      pageMenu: 'Menu',
+      pageOrder: 'Order o tawag',
+      pageCatering: 'Catering',
+      pagePreorders: 'Pre-orders',
+      pageCarry: 'Ano ang meron',
+      pageHours: 'Oras at directions',
+      pageSpecials: 'Specials',
+      pagePrices: 'Serbisyo at presyo',
+      pageBook: 'Book a visit',
+      pageGallery: 'Gallery',
+      pagePastWork: 'Nakaraang gawa',
+      pageFreeQuote: 'Libreng quote',
+      pageInsurance: 'Insurance at bisita',
+      pageListings: 'Listings o serbisyo',
+    }
+  };
+
+  let currentLang = 'en';
+  const toggleBtn = document.getElementById('langToggle');
+
+  function t(key) {
+    return translations[currentLang][key] || translations.en[key] || key;
+  }
+
+  function applyTranslations() {
+    const tl = translations[currentLang];
+
+    // Header
+    document.querySelector('header .cta[href="#start"]').textContent = tl.getSite;
+
+    // Hero
+    document.querySelector('.hero .eyebrow').textContent = tl.eyebrow;
+    document.querySelector('.hero h1').innerHTML = tl.heroTitle;
+    document.querySelector('.hero .lead').textContent = tl.heroLead;
+    document.querySelector('.hero .cta.ghost').textContent = tl.howItWorks;
+    const facts = document.querySelectorAll('.facts div');
+    if (facts[0]) facts[0].innerHTML = `<b>$0</b>${tl.factsBuild}`;
+    if (facts[1]) facts[1].innerHTML = `<b>~$12/yr</b>${tl.factsDomain}`;
+    if (facts[2]) facts[2].innerHTML = `<b>${tl.factsOwn}</b>${tl.factsNoContract}`;
+
+    // How it works
+    document.querySelector('#how h2').textContent = tl.howTitle;
+    document.querySelector('#how .sub').textContent = tl.howSub;
+    const howTiles = document.querySelectorAll('#how .tile');
+    if (howTiles[0]) { howTiles[0].querySelector('h3').textContent = tl.step1Title; howTiles[0].querySelector('p').textContent = tl.step1Desc; }
+    if (howTiles[1]) { howTiles[1].querySelector('h3').textContent = tl.step2Title; howTiles[1].querySelector('p').textContent = tl.step2Desc; }
+    if (howTiles[2]) { howTiles[2].querySelector('h3').textContent = tl.step3Title; howTiles[2].querySelector('p').textContent = tl.step3Desc; }
+
+    // What's free
+    document.querySelector('.free h2').textContent = tl.freeTitle;
+    document.querySelector('.free .sub').textContent = tl.freeSub;
+    const freeTiles = document.querySelectorAll('.free .tile');
+    if (freeTiles[0]) {
+      freeTiles[0].querySelector('h3').textContent = tl.freeFree;
+      const items = freeTiles[0].querySelectorAll('li');
+      tl.freeFreeItems.forEach((txt, i) => { if (items[i]) items[i].textContent = txt; });
+    }
+    if (freeTiles[1]) {
+      freeTiles[1].querySelector('h3').textContent = tl.freeOptional;
+      const items = freeTiles[1].querySelectorAll('li');
+      tl.freeOptionalItems.forEach((txt, i) => { if (items[i]) items[i].textContent = txt; });
+    }
+
+    // No hidden fees
+    document.querySelector('.no-fees h2').textContent = tl.noFeesTitle;
+    document.querySelector('.no-fees .sub').textContent = tl.noFeesSub;
+    const feeTiles = document.querySelectorAll('.no-fees .tile');
+    if (feeTiles[0]) { feeTiles[0].querySelector('h3').textContent = tl.noFeesBuild; feeTiles[0].querySelector('p').textContent = tl.noFeesBuildDesc; }
+    if (feeTiles[1]) { feeTiles[1].querySelector('h3').textContent = tl.noFeesDomain; feeTiles[1].querySelector('p').textContent = tl.noFeesDomainDesc; }
+    if (feeTiles[2]) { feeTiles[2].querySelector('h3').textContent = tl.noFeesUpgrades; feeTiles[2].querySelector('p').textContent = tl.noFeesUpgradesDesc; }
+
+    // Get started
+    document.querySelector('#start h2').textContent = tl.startTitle;
+    document.querySelector('#start .sub').textContent = tl.startSub;
+
+    // Referral
+    document.querySelector('#refer h2').textContent = tl.referTitle;
+    const referPs = document.querySelectorAll('#refer p');
+    if (referPs[0]) referPs[0].textContent = tl.referDesc;
+    if (referPs[1]) referPs[1].textContent = tl.referNote;
+    document.querySelector('#refer .big').textContent = tl.referAmount;
+    document.querySelector('#refer .big + p').textContent = tl.referDetail;
+
+    // Questions
+    document.querySelector('#questions h2').textContent = tl.questionsTitle;
+    const details = document.querySelectorAll('#questions details');
+    const qTitles = ['q1Title','q2Title','q3Title','q4Title','q5Title','q6Title'];
+    const qDescs = ['q1Desc','q2Desc','q3Desc','q4Desc','q5Desc','q6Desc'];
+    details.forEach((det, i) => {
+      if (qTitles[i]) det.querySelector('summary').textContent = tl[qTitles[i]];
+      if (qDescs[i]) det.querySelector('p').textContent = tl[qDescs[i]];
+    });
+
+    // Demos
+    document.querySelector('#demos h2').textContent = tl.demosTitle;
+    document.querySelector('#demos .sub').textContent = tl.demosSub;
+
+    // Footer email (text only, keep link)
+    // Note: footer has email link, we don't translate the email address
+
+    // Mobile bar CTA
+    document.querySelector('.mbar .cta').textContent = tl.getSite;
+
+    // Update toggle button
+    toggleBtn.textContent = currentLang === 'en' ? tl.langTL : tl.langEN;
+    toggleBtn.setAttribute('aria-label', currentLang === 'en' ? tl.langAriaTL : tl.langAriaEN);
+    toggleBtn.setAttribute('aria-pressed', currentLang === 'tl');
+
+    // Update estimator if it exists - re-mount with new config
+    if (window.NCEstimator && window.NCEstimator.mount) {
+      const estEl = document.querySelector('[data-estimator=kabayan]');
+      if (estEl) {
+        // Rebuild config with new language and re-mount
+        window.NC_ESTIMATORS.kabayan = buildEstimatorConfig();
+        estEl.innerHTML = '';
+        window.NCEstimator.mount(estEl);
+      }
+    }
+  }
+
+  // Language toggle handler
+  toggleBtn.addEventListener('click', () => {
+    currentLang = currentLang === 'en' ? 'tl' : 'en';
+    applyTranslations();
+  });
+
+  // Build estimator config with current language
+  function buildEstimatorConfig() {
+    const tl = translations[currentLang];
+    const pageLabels = {
+      'Restaurant or kitchen': [tl.pageMenu, tl.pageOrder, tl.pageCatering],
+      'Bakery or desserts': [tl.pageMenu, tl.pagePreorders, tl.pageCatering],
+      'Store or grocery': [tl.pageCarry, tl.pageHours, tl.pageSpecials],
+      'Salon or beauty': [tl.pagePrices, tl.pageBook, tl.pageGallery],
+      'Contractor or trades': [tl.pageServices, tl.pagePastWork, tl.pageFreeQuote],
+      'Health or care': [tl.pageServices, tl.pageInsurance, tl.pageBook],
+      'Real estate or finance': [tl.pageAbout, tl.pageListings, tl.pageContact],
+      'Something else': [tl.pageServices, tl.pageAbout, tl.pageContact]
+    };
+    const pageIcons = {
+      'Restaurant or kitchen': '🍲',
+      'Bakery or desserts': '🥐',
+      'Store or grocery': '🛒',
+      'Salon or beauty': '💇',
+      'Contractor or trades': '🔨',
+      'Health or care': '🩺',
+      'Real estate or finance': '🏠',
+      'Something else': '✨'
+    };
+
+    return {
+      submitLabel: tl.estSubmit,
+      steps: [
+        {key:'Business type',type:'choice',q:tl.estStep1Q,options:Object.keys(pageLabels).map(k=>({label:k,icon:pageIcons[k]}))},
+        {key:'Website now',type:'choice',q:tl.estStep2Q,options:tl.estStep2Opts.map(l=>({label:l}))},
+        {key:'Customers from',type:'multi',q:tl.estStep3Q,help:tl.estStep3Help,options:tl.estStep3Opts.map(l=>({label:l}))},
+        {key:'Want',type:'multi',q:tl.estStep4Q,help:tl.estStep4Help,options:tl.estStep4Opts.map(l=>({label:l}))},
+        {key:'_biz',type:'text',q:tl.estStep5Q,fields:[
+          {key:'business',label:tl.estStep5Biz,ac:'organization'},
+          {key:'City',label:tl.estStep5City,ac:'address-level2'},
+          {key:'Current website',label:tl.estStep5Website + ' ' + tl.estStep5WebsiteOpt,optional:true,ac:'url'}
+        ]},
+        {key:'_you',type:'text',q:tl.estStep6Q,help:tl.estStep6Help,fields:[
+          {key:'name',label:tl.estStep6Name,ac:'name'},
+          {key:'phone',label:tl.estStep6Phone + ' ' + tl.estStep6PhoneOpt,type:'tel',ac:'tel',optional:true},
+          {key:'email',label:tl.estStep6Email + ' ' + tl.estStep6EmailOpt,type:'email',ac:'email',optional:true}
+        ],validate:a=>(a.phone||'').trim()||(a.email||'').trim()}
+      ],
+      panel(a){
+        const t=a['Business type'];
+        const p=[tl.pageHome].concat(pageLabels[t]||[tl.pageServices,tl.pageAbout]).concat([tl.pageContact]);
+        const extras=(a['Want']||[]).filter(x=>x!==tl.estStep4Opts[0]);
+        return `<h4>${tl.panelTitle}</h4><ul class="panel-list">${p.map(x=>`<li><span>${x} ${tl.panelPage}</span><span>${tl.panelFree}</span></li>`).join('')}<li><span>${tl.panelPhone}</span><span>${tl.panelFree}</span></li><li><span>${tl.panelDomain}</span><span>${tl.panelDomainPrice}</span></li></ul>
+        <div style="font-size:13px;opacity:.75">${tl.panelYouPay}</div><div class="panel-total">${tl.panelTotal}</div>
+        ${extras.length?`<p style="font-size:14px;opacity:.85;margin-top:14px">${tl.panelExtras}${extras.join(', ')}${tl.panelExtrasSuffix}</p>`:''}
+        ${a.business?`<p style="margin-top:14px;font-size:15px">${tl.panelBuilding}<b>${a.business.replace(/</g,'')}</b>${a.City?' · '+a.City.replace(/</g,''):''}</p>`:''}`;
+      },
+      async submit(a,hp){
+        const answers={};const src=new URLSearchParams(location.search).get('src');if(src)answers['Came from']=src.slice(0,30);for(const k in a)if(!['name','phone','email','business'].includes(k))answers[k]=a[k];
+        const r=await fetch('https://superagent-bd01ce0e.base44.app/functions/filipinoSignup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:a.name,business:a.business,phone:a.phone||'',email:a.email||'',answers,ref:ref(),company_fax:hp||''})});
+        const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Could not send. Please email netclicksbyari@gmail.com.');
+        const link=location.origin+location.pathname+'?ref='+(j.code||'');
+        const msg=encodeURIComponent('I signed my business up for a free website from NetClicks by Ari. You should too: '+link);
+        document.querySelector('[data-estimator=kabayan] .nce-main').innerHTML=`<div class="done"><h3>${tl.successSalamat}${a.name.replace(/</g,'')}</h3><p>${tl.successDesc}${a.business.replace(/</g,'')}${tl.successSite}</p><p><b>${tl.successRefTitle}</b> ${tl.successRefDesc}</p><div class="copy"><input readonly value="${link}" aria-label="${tl.successCopyLabel}"><button type="button" id="cp">${tl.successCopyBtn}</button></div><div class="share"><a href="sms:?&body=${msg}">${tl.successText}</a><a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(link)}" target="_blank" rel="noopener">${tl.successFacebook}</a><a href="mailto:?subject=Free%20website%20for%20your%20business&body=${msg}">${tl.successEmail}</a></div></div>`;
+        document.getElementById('cp').onclick=e=>{navigator.clipboard.writeText(link);e.target.textContent=currentLang==='en'?'Copied':'Nakopya na'};
+      }
+    };
+  }
+
+  // Initialize estimator config
+  window.NC_ESTIMATORS = { kabayan: buildEstimatorConfig() };
+
+  // Re-build estimator config when language changes
+  const originalMount = window.NCEstimator?.mount;
+  if (originalMount) {
+    const estEl = document.querySelector('[data-estimator=kabayan]');
+    const observer = new MutationObserver(() => {
+      if (estEl && estEl.querySelector('.nce')) {
+        // Estimator is mounted, watch for language change
+      }
+    });
+  }
+
+  // Apply initial translations
+  applyTranslations();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rise').forEach(el=>io.observe(el));
+})();
+</script>
+<script src="estimator.js"></script>
+<script src="nc-track.js" data-site="kabayan-landing" defer></script>
 </body>
 </html>
